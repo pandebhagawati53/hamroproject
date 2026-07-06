@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Nepal Travel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/home.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="home.html">
+            <img src="assets/Images/logo.png" alt="Nepal Travel Logo" height="45">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+         <div class="collapse navbar-collapse justify-content-end" id="navbarNav"></div>
+
+            <ul class="navbar-nav gap-4 text-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">HOME</a>
+                </li>
+
+                <!-- TREK DROPDOWN -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link d-flex align-items-center gap-1" href="#">
+                        TREK <span class="chevron"></span>
+                    </a>
+
+                    <ul class="dropdown-menu">
+
+                        <!-- Annapurna -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="annapurna.html">
+                                Annapurna Range <span class="submenu-arrow"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="anna1.html">Annapurna base camp trek</a></li>
+                                <li><a class="dropdown-item" href="gorepani.html">Ghorepani Poonhill Trek</a></li>
+                                <li><a class="dropdown-item" href="anna3.html">Annapurna Discovery Trek</a></li>
+                                <li><a class="dropdown-item" href="anna_circuit.html">Annapurna circuit trek</a></li>
+                                <li><a class="dropdown-item" href="anna_half_circuit.html">Annapurna half circuit trek</a></li>
+                                <li><a class="dropdown-item" href="anna-luxury.html">Annapurna luxury trek</a></li>
+                                <li><a class="dropdown-item" href="jomsom-muktinath.html">Jomsom Muktinath trek</a></li>
+                                <li><a class="dropdown-item" href="mardi-himal.html">Mardi Himal trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Everest -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="everest.html">
+                                Everest Range <span class="submenu-arrow"></span>
+                            </a>
+                           <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="everest1.html">Everest circuit & The Chola & Kalapattar</a></li>
+                                <li><a class="dropdown-item" href="everest2.html">Everest base camp trek</a></li>
+                                <li><a class="dropdown-item" href="everest3.html">Everest High Passes Trek</a></li>
+                                <li><a class="dropdown-item" href="everest4.html">Gokyo and the Renjola Trek</a></li>
+                                <li><a class="dropdown-item" href="everest5.html">Everest and Gokyo Ri Trek</a></li>
+                                <li><a class="dropdown-item" href="everest6.html">Everest trek</a></li>
+                                <li><a class="dropdown-item" href="everest7.html">Amadablam basecamp trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Langtang -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="langtang.html">
+                                Langtang Range <span class="submenu-arrow"></span>
+                            </a>
+                           <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="langtang1.html">Tamang heritage trek</a></li>
+                                <li><a class="dropdown-item" href="langtang2.html">Langtang Valley Trek with Ganja la Pass</a></li>
+                                <li><a class="dropdown-item" href="langtang3.html">Langtang valley trek</a></li>
+                                <li><a class="dropdown-item" href="langtang4.html">Langtang, Gosainkunda and Helambu Trek</a></li>
+                                <li><a class="dropdown-item" href="langtang5.html">Helambu trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Other -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="others.html">
+                                Other <span class="submenu-arrow"></span>
+                            </a>
+                           <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="other1.html">Kanchanjunga trek</a></li>
+                                <li><a class="dropdown-item" href="other3.html">Upper Dolpo trek</a></li>
+                                <li><a class="dropdown-item" href="other2.html">Lower Dolpo trek</a></li>
+                                <li><a class="dropdown-item" href="other4.html">Tsum Valley trek</a></li>
+                                <li><a class="dropdown-item" href="other5.html">Narphu Valley trek</a></li>
+                                <li><a class="dropdown-item" href="other6.html">Manaslu trek</a></li>
+                                <li><a class="dropdown-item" href="other7.html">Upper Mustang trek</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </li>
+
+             <!-- TOUR DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        TOUR <span class="chevron"></span>
+    </a>
+
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Bardia Jungle Safari Tour</a></li>
+        <li><a class="dropdown-item" href="#">Buddhist Cultural Tour</a></li>
+        <li><a class="dropdown-item" href="#">Chitwan Jungle Safari Tour</a></li>
+        <li><a class="dropdown-item" href="#">Highlights of Kathmandu and Pokhara</a></li>
+        <li><a class="dropdown-item" href="#">Nepal's Golden Triangle Tour</a></li>
+    </ul>
+</li>
+
+               <!-- PACKAGES DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        PACKAGES <span class="chevron"></span>
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#popular-packages">Everest Base Camp Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Annapurna Circuit Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Pokhara Adventure & Lakes</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Chitwan Jungle Safari</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Lumbini Pilgrimage Tour</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Bandipur & Tanahun Hills</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Ilam Tea Gardens Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Kathmandu & Patan Durbar Squares</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Rara & Gosaikunda Lakes</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Upper Mustang Trek</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#travel-guides">TRAVEL GUIDE</a>
+                </li>
+
+               <!-- ABOUT DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        ABOUT <span class="chevron"></span>
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#about-us">About Us</a></li>
+        <li><a class="dropdown-item" href="#about-nepal">About Nepal</a></li>
+        <li><a class="dropdown-item" href="#terms-conditions">Terms & Conditions</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">CONTACT US</a>
+                </li>
+
+                <!-- LOGOUT -->
+<li class="nav-item">
+    <a class="nav-link text-white" href="index.html">LOGOUT</a>
+</li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- ANNAPURNA HERO SECTION -->
+<section class="annapurna-section d-flex align-items-center justify-content-center text-center">
+
+    <div class="annapurna-overlay"></div>
+
+    <div class="container position-relative text-white">
+        <h1 class="display-4 fw-bold">Annapurna Range</h1>
+    </div>
+
+</section>
+
+
+<section class="annapurna-details-section py-5">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="home.html" class="text-decoration-none">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Annapurna Range</li>
+            </ol>
+        </nav>
+
+        <div class="row justify-content-center mt-4">
+            <div class="col-lg-10">
+                <p class="annapurna-text">
+                    The Annapurna Massif is a sanctuary of towering peaks and diverse ecosystems, 
+                    offering one of the most profound trekking experiences on earth. From the legendary 
+                    ascent of Annapurna I—the first 8,000m peak ever conquered—to the vibrant 
+                    rhododendron forests of the lower trails, this region blends high-altitude 
+                    adventure with rich cultural heritage. Whether you are navigating the 
+                    challenging Thorong La Pass or soaking in the sunrise from Poon Hill, 
+                    the Annapurna range remains a timeless destination for explorers seeking 
+                    the soul of the Himalayas.
+                </p>
+                
+                <p class="annapurna-text mt-3">
+                    Beyond the rugged trails, the region is home to a tapestry of Gurung and Magar 
+                    villages, where ancient traditions are still woven into daily life. As you trek 
+                    through the deep Kali Gandaki Gorge—the deepest in the world—or stand amidst 
+                    the natural amphitheater of the Annapurna Base Camp, you are surrounded by 
+                    a 360-degree view of ice-capped giants. This journey is not just a physical 
+                    challenge but a spiritual immersion into a landscape that has inspired 
+                    wanderers for generations.
+                </p>
+
+                <div class="section-divider my-5 text-center">
+                    <span class="divider-title text-uppercase">Select A Destination Below</span>
+                </div>
+            </div>
+        </div>
+
+ <div class="row g-4">
+
+    <!-- GHOREPANI -->
+  <div class="col-12 px-lg-5 mb-4">
+    <div class="trek-banner-card" data-bs-toggle="modal" data-bs-target="#ghorepaniModal">
+        <img src="assets/Images/poonhill_gorepani.jpg" class="img-fluid w-100 rounded-2" alt="Ghorepani Trek">
+        
+        <div class="banner-overlay">
+            
+            <h2 class="banner-title">GHOREPANI POONHILL TREK</h2>
+            
+            <div class="banner-info-box">
+                <p class="description">
+                    Ghorepani is the viewpoint that greets you with a magnificent view of early morning sun rays striking Annapurna range, Dhaulagiri, Machhapuchhre and 20 other towering peaks.
+                </p>
+                <div class="btn-find-more">
+                    <span>FIND OUT MORE</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+                    </svg>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>
+
+    <!-- ABC -->
+    <div class="col-12 px-lg-5 mb-4">
+    <div class="trek-banner-card" data-bs-toggle="modal" data-bs-target="#abcModal">
+        <img src="assets/Images/annapurna_trek.webp" class="img-fluid w-100 rounded-2" alt="Annapurna Base Camp">
+        
+        <div class="banner-overlay">
+            
+            <h2 class="banner-title text-white">ANNAPURNA BASE CAMP TREK</h2>
+            
+            <div class="banner-info-box">
+                <p class="description">
+                    The Annapurna Base Camp Trek is a legendary journey to the heart of the Himalayas, offering a 360-degree view of Annapurna I, Machhapuchhre, and Hiunchuli from a natural mountain amphitheater.
+                </p>
+                <div class="btn-find-more">
+                    <span>FIND OUT MORE</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+                    </svg>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>
+
+    <!-- JOMSOM -->
+   <div class="col-12 px-lg-5 mb-4">
+    <div class="trek-banner-card" data-bs-toggle="modal" data-bs-target="#jomsomModal">
+        <img src="assets/Images/jomsom.jpg" class="img-fluid w-100 rounded-2" alt="Jomsom Muktinath">
+        
+        <div class="banner-overlay">
+            
+            <h2 class="banner-title text-white">JOMSOM MUKTINATH TREK</h2>
+            
+            <div class="banner-info-box">
+                <p class="description">
+                    Journey through the windy Kali Gandaki valley to the sacred temple of Muktinath. Experience the unique Tibetan-like landscape, ancient monasteries, and the stark beauty of the Mustang region.
+                </p>
+                <div class="btn-find-more">
+                    <span>FIND OUT MORE</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+                    </svg>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>
+
+    <!-- MARDI -->
+   <div class="col-12 px-lg-5 mb-4">
+    <div class="trek-banner-card" data-bs-toggle="modal" data-bs-target="#mardiModal">
+        <img src="assets/Images/mardi.jpg" class="img-fluid w-100 rounded-2" alt="Mardi Himal">
+        
+        <div class="banner-overlay">
+            
+            <h2 class="banner-title text-white">MARDI HIMAL TREK</h2>
+            
+            <div class="banner-info-box">
+                <p class="description">
+                    A hidden gem in the Annapurna region, the Mardi Himal Trek takes you along narrow ridges with breathtaking, face-to-face views of Machhapuchhre and the Annapurna Massif.
+                </p>
+                <div class="btn-find-more">
+                    <span>FIND OUT MORE</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+                    </svg>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>
+
+    <!-- CIRCUIT -->
+  <div class="col-12 px-lg-5 mb-4">
+    <div class="trek-banner-card" data-bs-toggle="modal" data-bs-target="#circuitModal">
+        <img src="assets/Images/ana_circuit.jpg" class="img-fluid w-100 rounded-2" alt="Annapurna Circuit">
+        
+        <div class="banner-overlay">
+            
+            <h2 class="banner-title text-white">ANNAPURNA CIRCUIT TREK</h2>
+            
+            <div class="banner-info-box">
+                <p class="description">
+                    Cross the world’s highest trekking pass, Thorong La (5,416m), on this epic journey through diverse landscapes—from lush jungles and terraced fields to the high-altitude desert of Mustang.
+                </p>
+                <div class="btn-find-more">
+                    <span>FIND OUT MORE</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+                    </svg>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>
+
+    <!-- LUXURY -->
+  <div class="col-12 px-lg-5 mb-4">
+    <div class="trek-banner-card" data-bs-toggle="modal" data-bs-target="#luxuryModal">
+        <img src="assets/Images/ana_luxury.webp" class="img-fluid w-100 rounded-2" alt="Annapurna Luxury Trek">
+        
+        <div class="banner-overlay">
+            
+            <h2 class="banner-title text-white">ANNAPURNA LUXURY TREK</h2>
+            
+            <div class="banner-info-box">
+                <p class="description">
+                    Experience the Himalayas without compromising on comfort. Stay in the finest mountain lodges, enjoy gourmet meals, and witness breathtaking views of the Annapurna range with premium hospitality.
+                </p>
+                <div class="btn-find-more">
+                    <span>EXPLORE LUXURY</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+                    </svg>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>
+
+    <!-- DISCOVERY -->
+  <div class="col-12 px-lg-5 mb-4">
+    <div class="trek-banner-card" data-bs-toggle="modal" data-bs-target="#discoveryModal">
+        <img src="assets/Images/ana_discovery.jpg" class="img-fluid w-100 rounded-2" alt="Annapurna Discovery">
+        
+        <div class="banner-overlay">
+            
+            <h2 class="banner-title text-white">ANNAPURNA DISCOVERY TREK</h2>
+            
+            <div class="banner-info-box">
+                <p class="description">
+                    Discover the untrodden paths and hidden culture of the Annapurna foothills. This trek blends majestic mountain panoramas with authentic local experiences in the traditional Gurung and Magar villages.
+                </p>
+                <div class="btn-find-more">
+                    <span>DISCOVER MORE</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+                    </svg>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>
+</section>
+
+
+
+<!-- FOOTER -->
+<footer class="footer-section py-4">
+    <div class="container">
+        <div class="row text-center text-md-start">
+
+            <!-- Navigation Links -->
+            <div class="col-md-4 mb-3">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-md-4 mb-3">
+                <h5>Contact</h5>
+                <p class="mb-1"><i class="bi bi-envelope-fill"></i> info@nepaltravels.com</p>
+                <p class="mb-1"><i class="bi bi-telephone-fill"></i> +977-9841708209, +977-9841255236</p>
+                <p class="mb-0">Saraswatinagar, Boudha-6, Kathmandu</p>
+            </div>
+
+            <!-- Social Media -->
+            <div class="col-md-4 mb-3">
+                <h5>Follow Us</h5>
+                <div class="d-flex justify-content-center justify-content-md-start gap-3">
+                    <a href="https://facebook.com" target="_blank" class="social-icon"><i class="bi bi-facebook"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://youtube.com" target="_blank" class="social-icon"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="text-center mt-2" style="font-size: 14px;">
+            &copy; 2023 Nepal Travels. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap Icons (for social icons) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+    window.addEventListener("scroll", function() {
+        let nav = document.querySelector(".navbar");
+        if (window.scrollY > 50) { nav.classList.add("scrolled"); } 
+        else { nav.classList.remove("scrolled"); }
+        reveal();
+    });
+
+    function reveal() {
+        var reveals = document.querySelectorAll(".reveal");
+        for (var i = 0; i < reveals.length; i++) {
+            var windowHeight = window.innerHeight;
+            var elementTop = reveals[i].getBoundingClientRect().top;
+            if (elementTop < windowHeight - 100) {
+                reveals[i].classList.add("active");
+            }
+        }
+    }
+    document.addEventListener("DOMContentLoaded", reveal);
+</script>
+
+</body>
+</html>

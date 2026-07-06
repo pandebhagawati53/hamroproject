@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Nepal Travel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="assets/css/annapurna_details_places.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="home.html">
+            <img src="assets/Images/logo.png" alt="Nepal Travel Logo" height="45">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+         <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+
+            <ul class="navbar-nav gap-4 text-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">HOME</a>
+                </li>
+
+                <!-- TREK DROPDOWN -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link d-flex align-items-center gap-1" href="#">
+                        TREK <span class="chevron"></span>
+                    </a>
+
+                    <ul class="dropdown-menu">
+
+                        <!-- Annapurna -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="annapurna.html">
+                                Annapurna Range <span class="submenu-arrow"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="anna1.html">Annapurna base camp trek</a></li>
+                                <li><a class="dropdown-item" href="gorepani.html">Ghorepani Poonhill Trek</a></li>
+                                <li><a class="dropdown-item" href="anna3.html">Annapurna Discovery Trek</a></li>
+                                <li><a class="dropdown-item" href="anna_circuit.html">Annapurna circuit trek</a></li>
+                                <li><a class="dropdown-item" href="anna_half_circuit.html">Annapurna half circuit trek</a></li>
+                                <li><a class="dropdown-item" href="anna-luxury.html">Annapurna luxury trek</a></li>
+                                <li><a class="dropdown-item" href="jomsom-muktinath.html">Jomsom Muktinath trek</a></li>
+                                <li><a class="dropdown-item" href="mardi-himal.html">Mardi Himal trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Everest -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="everest.html">
+                                Everest Range <span class="submenu-arrow"></span>
+                            </a>
+                           <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="everest1.html">Everest circuit & The Chola & Kalapattar</a></li>
+                                <li><a class="dropdown-item" href="everest2.html">Everest base camp trek</a></li>
+                                <li><a class="dropdown-item" href="everest3.html">Everest High Passes Trek</a></li>
+                                <li><a class="dropdown-item" href="everest4.html">Gokyo and the Renjola Trek</a></li>
+                                <li><a class="dropdown-item" href="everest5.html">Everest and Gokyo Ri Trek</a></li>
+                                <li><a class="dropdown-item" href="everest6.html">Everest trek</a></li>
+                                <li><a class="dropdown-item" href="everest7.html">Amadablam basecamp trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Langtang -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="langtang.html">
+                                Langtang Range <span class="submenu-arrow"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="langtang1.html">Tamang heritage trek</a></li>
+                                <li><a class="dropdown-item" href="langtang2.html">Langtang Valley Trek with Ganja la Pass</a></li>
+                                <li><a class="dropdown-item" href="langtang3.html">Langtang valley trek</a></li>
+                                <li><a class="dropdown-item" href="langtang4.html">Langtang, Gosainkunda and Helambu Trek</a></li>
+                                <li><a class="dropdown-item" href="langtang5.html">Helambu trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Other -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="others.html">
+                                Other <span class="submenu-arrow"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="other1.html">Kanchanjunga trek</a></li>
+                                <li><a class="dropdown-item" href="other3.html">Upper Dolpo trek</a></li>
+                                <li><a class="dropdown-item" href="other2.html">Lower Dolpo trek</a></li>
+                                <li><a class="dropdown-item" href="other4.html">Tsum Valley trek</a></li>
+                                <li><a class="dropdown-item" href="other5.html">Narphu Valley trek</a></li>
+                                <li><a class="dropdown-item" href="other6.html">Manaslu trek</a></li>
+                                <li><a class="dropdown-item" href="other7.html">Upper Mustang trek</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </li>
+
+             <!-- TOUR DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        TOUR <span class="chevron"></span>
+    </a>
+
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Bardia Jungle Safari Tour</a></li>
+        <li><a class="dropdown-item" href="#">Buddhist Cultural Tour</a></li>
+        <li><a class="dropdown-item" href="#">Chitwan Jungle Safari Tour</a></li>
+        <li><a class="dropdown-item" href="#">Highlights of Kathmandu and Pokhara</a></li>
+        <li><a class="dropdown-item" href="#">Nepal's Golden Triangle Tour</a></li>
+    </ul>
+</li>
+
+               <!-- PACKAGES DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        PACKAGES <span class="chevron"></span>
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#popular-packages">Everest Base Camp Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Annapurna Circuit Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Pokhara Adventure & Lakes</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Chitwan Jungle Safari</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Lumbini Pilgrimage Tour</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Bandipur & Tanahun Hills</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Ilam Tea Gardens Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Kathmandu & Patan Durbar Squares</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Rara & Gosaikunda Lakes</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Upper Mustang Trek</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#travel-guides">TRAVEL GUIDE</a>
+                </li>
+
+               <!-- ABOUT DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        ABOUT <span class="chevron"></span>
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#about-us">About Us</a></li>
+        <li><a class="dropdown-item" href="#about-nepal">About Nepal</a></li>
+        <li><a class="dropdown-item" href="#terms-conditions">Terms & Conditions</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">CONTACT US</a>
+                </li>
+
+                <!-- LOGOUT -->
+<li class="nav-item">
+    <a class="nav-link text-white" href="index.html">LOGOUT</a>
+</li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- EVEREST TREK HERO SECTION -->
+<section class="everest-section d-flex align-items-center justify-content-center text-center">
+
+    <div class="everest-overlay"></div>
+
+    <div class="container position-relative text-white">
+        
+        <h1 class="display-4 fw-bold">
+            Everest Trek
+        </h1>
+
+        <p class="lead mt-3">
+            The Everest Trek is one of the most iconic trekking adventures in the Himalayas of Nepal. 
+            This incredible journey takes travelers through the beautiful Khumbu region, traditional 
+            Sherpa villages, ancient monasteries, and breathtaking alpine landscapes. Trekkers can enjoy 
+            stunning views of Mount Everest, Lhotse, Nuptse, Ama Dablam, and many other magnificent peaks 
+            while experiencing the unique culture and lifestyle of the Himalayan people.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- BREADCRUMB BOX (EVEREST TREK) -->
+<div class="breadcrumb-box">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item">
+                    <a href="home.html" class="text-decoration-none">Home</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="everest.html" class="text-decoration-none">Everest Region</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    Everest Trek
+                </li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+<!-- TREK INFO BAR -->
+<section class="trek-info-bar">
+    <div class="container">
+        <div class="row align-items-center text-center text-md-start">
+
+            <div class="col-md-3">
+                <p class="small-title">Best Season</p>
+                <h5>MAR TO MAY<br>SEP TO NOV</h5>
+            </div>
+
+            <div class="col-md-2">
+                <h2>12</h2>
+                <p>Days</p>
+            </div>
+
+            <div class="col-md-3 text-md-center">
+                <a href="assets/pdf/everest-trek.pdf" 
+                   class="btn btn-outline-light" 
+                   target="_blank">
+                    DOWNLOAD PDF
+                </a>
+            </div>
+
+            <div class="col-md-3 text-md-end">
+                <a href="#" class="btn book-btn">BOOK NOW</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<br>
+<br>
+
+
+    <main class="container">
+        
+      <div class="tabs">
+
+<button class="tab-link active" data-tab="overview">OVERVIEW</button>
+
+<button class="tab-link" data-tab="itinerary">ITINERARY</button>
+
+<button class="tab-link" data-tab="inclusions">INCLUSIONS</button>
+
+</div>
+
+ <section id="overview" class="content-section">
+    <h2>Overview</h2>
+
+    <p>
+The Everest Trek is one of the most famous trekking adventures in the Everest (Khumbu) region of Nepal. This incredible journey takes trekkers through stunning Himalayan landscapes, traditional Sherpa villages, ancient monasteries, and beautiful mountain trails. Along the way, travelers cross thrilling suspension bridges, walk through pine and rhododendron forests, and experience the unique culture and hospitality of the Sherpa community.
+
+During the trek, visitors can enjoy breathtaking views of some of the world’s highest mountains including Mount Everest, Lhotse, Nuptse, Ama Dablam, and Thamserku. The trail also passes through popular Himalayan settlements such as Namche Bazaar, Tengboche, and other scenic mountain villages that showcase the natural beauty of the Everest region.
+
+Although the trek reaches high altitude areas, it is considered moderately challenging and suitable for trekkers with good physical fitness and proper acclimatization. Overall, the Everest Trek offers an unforgettable experience filled with adventure, culture, and spectacular views of the majestic Himalayas.
+    </p>
+
+</section>
+
+  <section id="itinerary" class="itinerary-section">
+    <h2>Itinerary</h2>
+
+
+<!-- DAY 1 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 1: Arrival in Kathmandu (1,400m)</h5>
+    <p>
+        Welcome to Nepal! Upon arrival at Tribhuvan International Airport in Kathmandu, our representative will greet you and transfer you to your hotel. After check-in, you can rest and relax. In the evening, there will be a trek briefing and preparation session. Overnight stay in Kathmandu.
+    </p>
+</div>
+
+<!-- DAY 2 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 2: Fly to Lukla (2,860m) and Trek to Phakding (2,610m)</h5>
+    <p>
+        Early in the morning, you will take a scenic flight from Kathmandu to Lukla, one of the most exciting mountain airports in the world. After landing, the trek begins with a gentle walk through beautiful Sherpa villages and along the Dudh Koshi River. Overnight stay in Phakding.
+    </p>
+</div>
+
+<!-- DAY 3 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 3: Trek from Phakding to Namche Bazaar (3,440m)</h5>
+    <p>
+        Today’s trek follows the Dudh Koshi River and crosses several suspension bridges. The trail gradually climbs through pine forests and small villages before entering Sagarmatha National Park. After a steady uphill climb, you will reach Namche Bazaar, the vibrant Sherpa town and main trading center of the Everest region.
+    </p>
+</div>
+
+<!-- DAY 4 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 4: Acclimatization Day at Namche Bazaar</h5>
+    <p>
+        To adjust to the higher altitude, today is an acclimatization day in Namche Bazaar. You can explore the local market, visit the Everest View Hotel for panoramic mountain views, or hike to nearby viewpoints. This day helps your body adapt to the altitude before continuing the trek. Overnight stay in Namche Bazaar.
+    </p>
+</div>
+
+<!-- DAY 5 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 5: Trek from Namche Bazaar to Tengboche (3,860m)</h5>
+    <p>
+        The trail from Namche offers stunning views of Everest, Lhotse, and Ama Dablam. After descending through forests and crossing the Dudh Koshi River, the trail climbs up to Tengboche. Here you can visit the famous Tengboche Monastery, the largest monastery in the Everest region.
+    </p>
+</div>
+
+<!-- DAY 6 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 6: Trek from Tengboche to Dingboche (4,410m)</h5>
+    <p>
+        Today’s trek continues through alpine landscapes and small Sherpa settlements. The trail passes through beautiful valleys with incredible views of Ama Dablam and other Himalayan peaks. After several hours of trekking, you will reach Dingboche, a peaceful mountain village surrounded by spectacular scenery.
+    </p>
+</div>
+
+<!-- DAY 7 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 7: Acclimatization Day at Dingboche</h5>
+    <p>
+        Today is another important acclimatization day to help your body adjust to the high altitude. You can take a short hike to nearby viewpoints for spectacular views of Ama Dablam, Lhotse, and other Himalayan peaks. After exploring the area, return to the lodge and relax. Overnight stay in Dingboche.
+    </p>
+</div>
+
+<!-- DAY 8 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 8: Trek from Dingboche to Lobuche (4,940m)</h5>
+    <p>
+        The trail gradually climbs through alpine terrain with stunning mountain views. Along the way, trekkers pass memorial sites dedicated to climbers who lost their lives on Everest. After a steady trek through rocky landscapes, you will arrive at Lobuche, a small settlement surrounded by towering Himalayan peaks.
+    </p>
+</div>
+
+<!-- DAY 9 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 9: Trek from Lobuche to Everest Base Camp (5,364m) and Return to Gorakshep (5,164m)</h5>
+    <p>
+        Today is one of the most exciting days of the trek. After reaching Gorakshep, you will continue hiking towards Everest Base Camp across the Khumbu Glacier. Enjoy the incredible views and celebrate reaching this iconic destination before returning to Gorakshep for an overnight stay.
+    </p>
+</div>
+
+<!-- DAY 10 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 10: Hike to Kala Patthar (5,545m) and Trek to Pheriche (4,240m)</h5>
+    <p>
+        Early in the morning, hike up to Kala Patthar for one of the best sunrise views of Mount Everest and the surrounding Himalayan giants. After enjoying the breathtaking panorama and taking photographs, descend back and continue trekking down to Pheriche for overnight stay.
+    </p>
+</div>
+
+<!-- DAY 11 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 11: Trek from Pheriche to Namche Bazaar</h5>
+    <p>
+        Today the trail descends through beautiful valleys, forests, and Sherpa villages. Enjoy the fresh mountain air and scenic landscapes while returning along the familiar route back to Namche Bazaar, where you can relax and celebrate the successful trek.
+    </p>
+</div>
+
+<!-- DAY 12 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 12: Trek to Lukla and Fly Back to Kathmandu</h5>
+    <p>
+        On the final day of the trek, you will walk back to Lukla following the Dudh Koshi River and passing through several charming villages. After reaching Lukla, take a scenic flight back to Kathmandu where the trekking journey concludes with wonderful memories of the Everest region.
+    </p>
+</div>
+
+
+</section>
+<!-- INCLUSIONS SECTION START -->
+<section id="inclusions" class="inclusions-section py-5">
+    <div class="container">
+        <h2 class="mb-4 text-center">Package Inclusions</h2>
+
+        <!-- Airport Transfers -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">✈️</div>
+            <div class="inclusion-details">
+                <h4>Airport Transfers</h4>
+                <ul>
+                    <li>Airport pick-up and drop-off in Kathmandu</li>
+                    <li>Private vehicle transfers between airport and hotel</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Flights -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">🛩️</div>
+            <div class="inclusion-details">
+                <h4>Domestic Flights</h4>
+                <ul>
+                    <li>Roundtrip scenic flight: Kathmandu – Lukla – Kathmandu</li>
+                    <li>All domestic airport taxes included</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Accommodation -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">🏨</div>
+            <div class="inclusion-details">
+                <h4>Accommodation</h4>
+                <ul>
+                    <li>2 nights hotel accommodation in Kathmandu with breakfast</li>
+                    <li>Comfortable teahouse/lodge accommodation during the trek</li>
+                    <li>Twin-sharing rooms during trekking days</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Meals -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">🍽️</div>
+            <div class="inclusion-details">
+                <h4>Meals During Trek</h4>
+                <ul>
+                    <li>Breakfast, Lunch, and Dinner during trekking days</li>
+                    <li>Freshly prepared meals at local teahouses</li>
+                    <li>Tea/coffee served with meals</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Guide & Porter -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">🧭</div>
+            <div class="inclusion-details">
+                <h4>Guide & Porter</h4>
+                <ul>
+                    <li>Experienced and licensed English-speaking trekking guide</li>
+                    <li>Porter service (1 porter for 2 trekkers)</li>
+                    <li>Guide and porter salary, insurance, food, and accommodation</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Permits -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">📜</div>
+            <div class="inclusion-details">
+                <h4>Trekking Permits</h4>
+                <ul>
+                    <li>Sagarmatha National Park entry permit</li>
+                    <li>Khumbu Pasang Lhamu Rural Municipality permit</li>
+                    <li>All government taxes and service charges included</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- INCLUSIONS SECTION END -->
+
+
+  </main>
+     
+   
+
+   
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-section py-4">
+    <div class="container">
+        <div class="row text-center text-md-start">
+
+            <!-- Navigation Links -->
+            <div class="col-md-4 mb-3">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-md-4 mb-3">
+                <h5>Contact</h5>
+                <p class="mb-1"><i class="bi bi-envelope-fill"></i> info@nepaltravels.com</p>
+                <p class="mb-1"><i class="bi bi-telephone-fill"></i> +977-9841708209, +977-9841255236</p>
+                <p class="mb-0">Saraswatinagar, Boudha-6, Kathmandu</p>
+            </div>
+
+            <!-- Social Media -->
+            <div class="col-md-4 mb-3">
+                <h5>Follow Us</h5>
+                <div class="d-flex justify-content-center justify-content-md-start gap-3">
+                    <a href="https://facebook.com" target="_blank" class="social-icon"><i class="bi bi-facebook"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://youtube.com" target="_blank" class="social-icon"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="text-center mt-2" style="font-size: 14px;">
+            &copy; 2023 Nepal Travels. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap Icons (for social icons) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+    // ===============================
+// NAVBAR SCROLL EFFECT
+// ===============================
+window.addEventListener("scroll", function () {
+    const nav = document.querySelector(".navbar");
+
+    if (window.scrollY > 50) {
+        nav.classList.add("scrolled");
+    } else {
+        nav.classList.remove("scrolled");
+    }
+
+    revealOnScroll();
+});
+
+
+// ===============================
+// HERO ANIMATION
+// ===============================
+document.addEventListener("DOMContentLoaded", function () {
+
+const heroSections = document.querySelectorAll(
+    ".annapurna-section .container, " +
+    ".everest-section .container, " +
+    ".everest-basecamp-section .container, " +
+    ".everest-circuit-section .container, " +
+    ".everest-high-passes-section .container, " +
+    ".everest-gokyo-section .container, " +
+    ".gokyo-renjola-section .container, " +   
+    ".ghorepani-section .container, " +
+    ".annapurna-discovery-section .container, " +
+    ".annapurna-circuit-section .container, " +
+    ".annapurna-half-circuit-section .container, " +
+    ".annapurna-luxury-section .container, " +
+    ".jomsom-muktinath-section .container, " +
+    ".mardi-himal-section .container"
+);
+
+    function showHero() {
+        heroSections.forEach(section => {
+            if (!section) return;
+
+            const windowHeight = window.innerHeight;
+            const elementTop = section.getBoundingClientRect().top;
+
+            if (elementTop < windowHeight - 100) {
+                section.classList.add("show");
+            }
+        });
+    }
+
+    window.addEventListener("scroll", showHero);
+    showHero();
+});
+
+
+// ===============================
+// TAB SYSTEM (Overview / Itinerary / Inclusions)
+// ===============================
+document.addEventListener("DOMContentLoaded", function () {
+
+    const tabs = document.querySelectorAll(".tab-link");
+    const sections = document.querySelectorAll("main section");
+
+    if (tabs.length > 0) {
+
+        tabs.forEach(tab => {
+
+            tab.addEventListener("click", function () {
+
+                // Remove active class from all tabs
+                tabs.forEach(btn => btn.classList.remove("active"));
+
+                // Add active to clicked tab
+                this.classList.add("active");
+
+                // Hide all sections
+                sections.forEach(sec => {
+                    sec.style.display = "none";
+                });
+
+                // Show selected section
+                const target = document.getElementById(this.dataset.tab);
+                if (target) {
+                    target.style.display = "block";
+                }
+
+            });
+        });
+
+        // Show only first section initially
+        sections.forEach((sec, index) => {
+            sec.style.display = index === 0 ? "block" : "none";
+        });
+    }
+
+});
+
+
+// ===============================
+// SCROLL REVEAL EFFECT
+// (If you use .reveal class anywhere)
+// ===============================
+function revealOnScroll() {
+    const reveals = document.querySelectorAll(".reveal");
+
+    reveals.forEach(element => {
+
+        const windowHeight = window.innerHeight;
+        const elementTop = element.getBoundingClientRect().top;
+
+        if (elementTop < windowHeight - 80) {
+            element.classList.add("active");
+        }
+    });
+}
+
+document.addEventListener("DOMContentLoaded", revealOnScroll);
+
+</script>
+
+</body>
+</html>

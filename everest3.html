@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Nepal Travel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="assets/css/annapurna_details_places.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="home.html">
+            <img src="assets/Images/logo.png" alt="Nepal Travel Logo" height="45">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+         <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+
+            <ul class="navbar-nav gap-4 text-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">HOME</a>
+                </li>
+
+                <!-- TREK DROPDOWN -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link d-flex align-items-center gap-1" href="#">
+                        TREK <span class="chevron"></span>
+                    </a>
+
+                    <ul class="dropdown-menu">
+
+                        <!-- Annapurna -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="annapurna.html">
+                                Annapurna Range <span class="submenu-arrow"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="anna1.html">Annapurna base camp trek</a></li>
+                                <li><a class="dropdown-item" href="gorepani.html">Ghorepani Poonhill Trek</a></li>
+                                <li><a class="dropdown-item" href="anna3.html">Annapurna Discovery Trek</a></li>
+                                <li><a class="dropdown-item" href="anna_circuit.html">Annapurna circuit trek</a></li>
+                                <li><a class="dropdown-item" href="anna_half_circuit.html">Annapurna half circuit trek</a></li>
+                                <li><a class="dropdown-item" href="anna-luxury.html">Annapurna luxury trek</a></li>
+                                <li><a class="dropdown-item" href="jomsom-muktinath.html">Jomsom Muktinath trek</a></li>
+                                <li><a class="dropdown-item" href="mardi-himal.html">Mardi Himal trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Everest -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="everest.html">
+                                Everest Range <span class="submenu-arrow"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="everest1.html">Everest circuit & The Chola & Kalapattar</a></li>
+                                <li><a class="dropdown-item" href="everest2.html">Everest base camp trek</a></li>
+                                <li><a class="dropdown-item" href="everest3.html">Everest High Passes Trek</a></li>
+                                <li><a class="dropdown-item" href="everest4.html">Gokyo and the Renjola Trek</a></li>
+                                <li><a class="dropdown-item" href="everest5.html">Everest and Gokyo Ri Trek</a></li>
+                                <li><a class="dropdown-item" href="everest6.html">Everest trek</a></li>
+                                <li><a class="dropdown-item" href="everest7.html">Amadablam basecamp trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Langtang -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="langtang.html">
+                                Langtang Range <span class="submenu-arrow"></span>
+                            </a>
+                             <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="langtang1.html">Tamang heritage trek</a></li>
+                                <li><a class="dropdown-item" href="langtang2.html">Langtang Valley Trek with Ganja la Pass</a></li>
+                                <li><a class="dropdown-item" href="langtang3.html">Langtang valley trek</a></li>
+                                <li><a class="dropdown-item" href="langtang4.html">Langtang, Gosainkunda and Helambu Trek</a></li>
+                                <li><a class="dropdown-item" href="langtang5.html">Helambu trek</a></li>
+                            </ul>
+                           
+                        </li>
+
+                        <!-- Other -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="others.html">
+                                Other <span class="submenu-arrow"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="other1.html">Kanchanjunga trek</a></li>
+                                <li><a class="dropdown-item" href="other3.html">Upper Dolpo trek</a></li>
+                                <li><a class="dropdown-item" href="other2.html">Lower Dolpo trek</a></li>
+                                <li><a class="dropdown-item" href="other4.html">Tsum Valley trek</a></li>
+                                <li><a class="dropdown-item" href="other5.html">Narphu Valley trek</a></li>
+                                <li><a class="dropdown-item" href="other6.html">Manaslu trek</a></li>
+                                <li><a class="dropdown-item" href="other7.html">Upper Mustang trek</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </li>
+
+             <!-- TOUR DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        TOUR <span class="chevron"></span>
+    </a>
+
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Bardia Jungle Safari Tour</a></li>
+        <li><a class="dropdown-item" href="#">Buddhist Cultural Tour</a></li>
+        <li><a class="dropdown-item" href="#">Chitwan Jungle Safari Tour</a></li>
+        <li><a class="dropdown-item" href="#">Highlights of Kathmandu and Pokhara</a></li>
+        <li><a class="dropdown-item" href="#">Nepal's Golden Triangle Tour</a></li>
+    </ul>
+</li>
+
+               <!-- PACKAGES DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        PACKAGES <span class="chevron"></span>
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#popular-packages">Everest Base Camp Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Annapurna Circuit Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Pokhara Adventure & Lakes</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Chitwan Jungle Safari</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Lumbini Pilgrimage Tour</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Bandipur & Tanahun Hills</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Ilam Tea Gardens Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Kathmandu & Patan Durbar Squares</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Rara & Gosaikunda Lakes</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Upper Mustang Trek</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#travel-guides">TRAVEL GUIDE</a>
+                </li>
+
+               <!-- ABOUT DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        ABOUT <span class="chevron"></span>
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#about-us">About Us</a></li>
+        <li><a class="dropdown-item" href="#about-nepal">About Nepal</a></li>
+        <li><a class="dropdown-item" href="#terms-conditions">Terms & Conditions</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">CONTACT US</a>
+                </li>
+
+                <!-- LOGOUT -->
+<li class="nav-item">
+    <a class="nav-link text-white" href="index.html">LOGOUT</a>
+</li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- EVEREST HIGH PASSES TREK HERO SECTION -->
+<section class="everest-high-passes-section d-flex align-items-center justify-content-center text-center">
+
+    <div class="everest-high-passes-overlay"></div>
+
+    <div class="container position-relative text-white">
+        
+        <h1 class="display-4 fw-bold">
+            Everest High Passes Trek
+        </h1>
+
+        <p class="lead mt-3">
+            The Everest High Passes Trek is one of the most challenging and adventurous 
+            trekking routes in the Everest region. This ultimate Himalayan journey 
+            crosses three famous high passes — Kongma La (5,535m), Cho La (5,420m), 
+            and Renjo La (5,360m) — offering a complete exploration of the Khumbu region.
+
+            The trek combines stunning viewpoints, including Everest Base Camp, 
+            Kala Patthar, and the beautiful Gokyo Lakes. Along the route, trekkers 
+            experience dramatic glaciers, remote valleys, traditional Sherpa villages, 
+            ancient monasteries, and breathtaking panoramic mountain views.
+
+            With incredible scenery of Mount Everest, Lhotse, Makalu, Cho Oyu, 
+            and many other peaks, this trek is perfect for experienced and 
+            physically fit trekkers seeking a true high-altitude adventure 
+            in the heart of the Himalayas.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- BREADCRUMB BOX (EVEREST HIGH PASSES) -->
+<div class="breadcrumb-box">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item">
+                    <a href="home.html" class="text-decoration-none">Home</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="everest.html" class="text-decoration-none">Everest Range</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    Everest High Passes Trek
+                </li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+<!-- TREK INFO BAR -->
+<section class="trek-info-bar">
+    <div class="container">
+        <div class="row align-items-center text-center text-md-start">
+
+            <div class="col-md-3">
+                <p class="small-title">Best Season</p>
+                <h5>MAR TO MAY<br>SEP TO NOV</h5>
+            </div>
+
+            <div class="col-md-2">
+                <h2>21</h2>
+                <p>Days</p>
+            </div>
+
+            <div class="col-md-3 text-md-center">
+                <a href="assets/pdf/everest-high-passes-trek.pdf" 
+                   class="btn btn-outline-light" 
+                   target="_blank">
+                    DOWNLOAD PDF
+                </a>
+            </div>
+
+            <div class="col-md-3 text-md-end">
+                <a href="#" class="btn book-btn">BOOK NOW</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+  
+<br>
+<br>
+
+
+    <main class="container">
+        
+      <div class="tabs">
+
+<button class="tab-link active" data-tab="overview">OVERVIEW</button>
+
+<button class="tab-link" data-tab="itinerary">ITINERARY</button>
+
+<button class="tab-link" data-tab="inclusions">INCLUSIONS</button>
+
+</div>
+
+  <section id="overview" class="content-section">
+    <h2>Overview</h2>
+
+    <p>
+The Everest High Passes Trek is one of the most challenging and adventurous trekking routes in the Everest (Khumbu) region of Nepal. This ultimate Himalayan journey combines stunning mountain views, remote valleys, and the crossing of three high mountain passes — Kongma La (5,535m), Cho La (5,420m), and Renjo La (5,360m).
+
+The trek takes you deep into the heart of the Everest region, passing through traditional Sherpa villages, ancient monasteries, glaciers, and dramatic high-altitude landscapes. Along the way, trekkers experience the culture of the local communities while enjoying spectacular views of Mount Everest, Lhotse, Nuptse, Makalu, Cho Oyu, Ama Dablam, and many other peaks.
+
+This route connects the Everest Base Camp area with the Gokyo Valley, offering diverse scenery including the famous Gokyo Lakes and the breathtaking Gokyo Ri viewpoint. From Gokyo Ri and Kala Patthar, trekkers can enjoy some of the best panoramic views in the entire Himalaya.
+
+Due to its high altitude, long trekking days, and challenging terrain, the Everest High Passes Trek is recommended for experienced and physically fit trekkers. Proper acclimatization and professional guidance are highly important for safety.
+
+Overall, the Everest High Passes Trek is a complete Himalayan adventure that combines extreme trekking challenges, glacier crossings, cultural exploration, and unforgettable mountain scenery.
+    </p>
+
+</section>
+
+  <section id="itinerary" class="itinerary-section">
+    <h2>Itinerary</h2>
+
+
+<!-- DAY 1 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 1: Arrival in Kathmandu (1,400m)</h5>
+    <p>
+        Welcome to Nepal! Upon arrival at Tribhuvan International Airport in Kathmandu, our representative will greet you and transfer you to your hotel. After check-in, you can rest and relax. In the evening, there will be a trek briefing and preparation session. Overnight stay in Kathmandu.
+    </p>
+</div>
+
+<!-- DAY 2 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 2: Kathmandu Sightseeing & Trek Preparation</h5>
+    <p>
+        Today is reserved for exploring Kathmandu’s UNESCO World Heritage Sites such as Pashupatinath Temple, Boudhanath Stupa, and Patan Durbar Square. This day also allows time for final trek preparations and equipment checking. Overnight stay in Kathmandu.
+    </p>
+</div>
+
+<!-- DAY 3 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 3: Fly to Lukla (2,860m) & Trek to Phakding (2,610m)</h5>
+    <p>
+        Early morning scenic flight to Lukla, the gateway to the Everest region. After meeting the trekking crew, begin your trek towards Phakding along the Dudh Koshi River, passing small villages and suspension bridges. Overnight stay in Phakding.
+    </p>
+</div>
+
+<!-- DAY 4 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 4: Phakding to Namche Bazaar (3,440m)</h5>
+    <p>
+        Trek through beautiful pine forests and cross several suspension bridges inside Sagarmatha National Park. The trail gradually climbs to Namche Bazaar, the main trading hub of the Khumbu region. Overnight stay in Namche.
+    </p>
+</div>
+
+<!-- DAY 5 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 5: Acclimatization Day at Namche Bazaar</h5>
+    <p>
+        Acclimatization day to help your body adjust to higher altitude. Optional hike to Everest View Hotel or Khumjung village for stunning views of Everest, Lhotse, and Ama Dablam. Explore the local market and Sherpa culture. Overnight stay in Namche Bazaar.
+    </p>
+</div>
+
+<!-- DAY 6 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 6: Namche Bazaar to Tengboche (3,860m)</h5>
+    <p>
+        After breakfast, trek along scenic trails with beautiful views of Everest, Ama Dablam, and surrounding peaks. Visit the famous Tengboche Monastery, the largest monastery in the Khumbu region. Overnight stay in Tengboche.
+    </p>
+</div>
+
+<!-- DAY 7 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 7: Tengboche to Dingboche (4,410m)</h5>
+    <p>
+        Continue trekking through rhododendron forests and open valleys with magnificent Himalayan views. Dingboche is a peaceful village ideal for acclimatization. Overnight stay in Dingboche.
+    </p>
+</div>
+
+<!-- DAY 8 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 8: Acclimatization Day in Dingboche</h5>
+    <p>
+        Rest day for altitude adjustment. Optional hike to Nagarjun Hill for panoramic views of Makalu, Lhotse, and Island Peak. This helps prepare for higher elevations ahead. Overnight stay in Dingboche.
+    </p>
+</div>
+
+<!-- DAY 9 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 9: Dingboche to Chhukung (4,730m)</h5>
+    <p>
+        Trek gradually towards Chhukung, a small settlement near Island Peak. This area is important for preparation before crossing the high passes. Overnight stay in Chhukung.
+    </p>
+</div>
+
+<!-- DAY 10 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 10: Cross Kongma La Pass (5,535m) & Trek to Lobuche</h5>
+    <p>
+        Today you cross Kongma La Pass, the highest and most challenging pass of the trek. The trail includes steep ascents and dramatic glacier views. After crossing, descend towards Lobuche for overnight stay.
+    </p>
+</div>
+
+<!-- DAY 11 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 11: Lobuche to Everest Base Camp (5,364m) & Return to Gorak Shep</h5>
+    <p>
+        Trek to Everest Base Camp, the highlight of the journey. Enjoy incredible glacier scenery and mountain views. After exploring and taking photos, return to Gorak Shep for overnight stay.
+    </p>
+</div>
+
+<!-- DAY 12 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 12: Hike to Kala Patthar (5,545m) & Trek to Dzongla</h5>
+    <p>
+        Early morning hike to Kala Patthar for the best panoramic sunrise view of Mount Everest and surrounding peaks. After enjoying the view, descend back to Gorak Shep and continue trekking to Dzongla for overnight stay.
+    </p>
+</div>
+
+<!-- DAY 13 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 13: Cross Cho La Pass (5,420m) & Trek to Thagnak</h5>
+    <p>
+        Today you cross the challenging Cho La Pass, which includes glacier sections and steep climbs. After crossing the pass safely, descend to Thagnak for overnight stay.
+    </p>
+</div>
+
+<!-- DAY 14 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 14: Thagnak to Gokyo (4,790m)</h5>
+    <p>
+        Trek towards the beautiful Gokyo Valley, famous for its turquoise lakes and stunning mountain scenery. Enjoy views of the Ngozumpa Glacier along the way. Overnight stay in Gokyo.
+    </p>
+</div>
+
+<!-- DAY 15 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 15: Hike to Gokyo Ri (5,357m)</h5>
+    <p>
+        Early morning hike to Gokyo Ri for breathtaking views of Everest, Lhotse, Makalu, and Cho Oyu. After exploring the viewpoint, return to Gokyo for rest. Overnight stay in Gokyo.
+    </p>
+</div>
+
+<!-- DAY 16 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 16: Cross Renjo La Pass (5,360m) & Trek to Lungden</h5>
+    <p>
+        Cross the spectacular Renjo La Pass, offering incredible panoramic mountain views. After descending from the pass, trek towards Lungden for overnight stay. This completes the three high passes section of the trek.
+    </p>
+</div>
+
+<!-- DAY 17 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 17: Lungden to Namche Bazaar (3,440m)</h5>
+    <p>
+        After breakfast, trek downhill from Lungden towards Namche Bazaar, passing through beautiful valleys, suspension bridges, and traditional Sherpa villages. Arrive in Namche Bazaar for overnight stay and enjoy the bustling mountain town atmosphere.
+    </p>
+</div>
+
+<!-- DAY 18 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 18: Namche Bazaar to Lukla (2,860m)</h5>
+    <p>
+        Trek from Namche Bazaar to Lukla, descending through forests and charming villages. Celebrate the completion of the high passes section. Overnight stay in Lukla, preparing for the flight to Kathmandu the next day.
+    </p>
+</div>
+
+<!-- DAY 19 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 19: Fly Lukla to Kathmandu (1,400m)</h5>
+    <p>
+        Take an early morning scenic flight from Lukla to Kathmandu, offering breathtaking aerial views of the Himalayas. Upon arrival in Kathmandu, transfer to your hotel and enjoy a free evening exploring the city or resting. Overnight stay in Kathmandu.
+    </p>
+</div>
+
+<!-- DAY 20 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 20: Kathmandu Sightseeing & Leisure</h5>
+    <p>
+        Spend the day exploring Kathmandu’s cultural and historical landmarks, including Pashupatinath Temple, Boudhanath Stupa, Patan Durbar Square, or Bhaktapur. This day also allows you to relax, shop, or enjoy local cuisine. Overnight stay in Kathmandu.
+    </p>
+</div>
+
+<!-- DAY 21 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 21: Departure from Kathmandu</h5>
+    <p>
+        After breakfast, transfer to Tribhuvan International Airport for your onward flight. Bid farewell to Nepal with memories of a lifetime from the Everest High Passes Trek.
+    </p>
+</div>
+
+
+
+</section>
+
+<!-- INCLUSIONS SECTION START -->
+<section id="inclusions" class="inclusions-section py-5">
+    <div class="container">
+        <h2 class="mb-4 text-center">Package Inclusions</h2>
+
+        <!-- Airport Transfers -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">✈️</div>
+            <div class="inclusion-details">
+                <h4>Airport Transfers</h4>
+                <ul>
+                    <li>Pick-up and drop-off at Tribhuvan International Airport, Kathmandu</li>
+                    <li>Hotel transfers within Kathmandu for convenience</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Transportation -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">🛩️</div>
+            <div class="inclusion-details">
+                <h4>Transportation</h4>
+                <ul>
+                    <li>Roundtrip flight: Kathmandu – Lukla – Kathmandu</li>
+                    <li>All ground transportation as per the itinerary</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Accommodation -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">🏨</div>
+            <div class="inclusion-details">
+                <h4>Accommodation</h4>
+                <ul>
+                    <li>2 nights in comfortable hotels in Kathmandu with breakfast</li>
+                    <li>Teahouse/lodge accommodation during trekking days</li>
+                    <li>Quality lodges in the Everest region ensuring comfort and hygiene</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Meals -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">🍽️</div>
+            <div class="inclusion-details">
+                <h4>Meals</h4>
+                <ul>
+                    <li>Daily breakfast in Kathmandu</li>
+                    <li>Full board (Breakfast, Lunch & Dinner) during trekking</li>
+                    <li>Fresh, hygienic meals prepared at teahouses</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Guide & Support -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">🧭</div>
+            <div class="inclusion-details">
+                <h4>Professional Guide & Support</h4>
+                <ul>
+                    <li>Experienced, licensed Everest trekking guide</li>
+                    <li>Porter service (1 porter per 2 trekkers)</li>
+                    <li>All necessary permits: Sagarmatha National Park & TIMS</li>
+                    <li>First aid and basic medical kit available</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Safety & Services -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">🩺</div>
+            <div class="inclusion-details">
+                <h4>Safety & Services</h4>
+                <ul>
+                    <li>Comprehensive pre-trek briefing</li>
+                    <li>24/7 customer support throughout the trek</li>
+                    <li>All government taxes and service charges included</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- INCLUSIONS SECTION END -->
+
+
+  </main>
+     
+   
+
+   
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-section py-4">
+    <div class="container">
+        <div class="row text-center text-md-start">
+
+            <!-- Navigation Links -->
+            <div class="col-md-4 mb-3">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-md-4 mb-3">
+                <h5>Contact</h5>
+                <p class="mb-1"><i class="bi bi-envelope-fill"></i> info@nepaltravels.com</p>
+                <p class="mb-1"><i class="bi bi-telephone-fill"></i> +977-9841708209, +977-9841255236</p>
+                <p class="mb-0">Saraswatinagar, Boudha-6, Kathmandu</p>
+            </div>
+
+            <!-- Social Media -->
+            <div class="col-md-4 mb-3">
+                <h5>Follow Us</h5>
+                <div class="d-flex justify-content-center justify-content-md-start gap-3">
+                    <a href="https://facebook.com" target="_blank" class="social-icon"><i class="bi bi-facebook"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://youtube.com" target="_blank" class="social-icon"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="text-center mt-2" style="font-size: 14px;">
+            &copy; 2023 Nepal Travels. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap Icons (for social icons) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+    // ===============================
+// NAVBAR SCROLL EFFECT
+// ===============================
+window.addEventListener("scroll", function () {
+    const nav = document.querySelector(".navbar");
+
+    if (window.scrollY > 50) {
+        nav.classList.add("scrolled");
+    } else {
+        nav.classList.remove("scrolled");
+    }
+
+    revealOnScroll();
+});
+
+
+// ===============================
+// HERO ANIMATION
+// ===============================
+document.addEventListener("DOMContentLoaded", function () {
+
+   const heroSections = document.querySelectorAll(
+    ".annapurna-section .container, " +
+    ".everest-basecamp-section .container, " +
+    ".everest-circuit-section .container, " +
+    ".everest-high-passes-section .container, " +
+    ".ghorepani-section .container, " +
+    ".annapurna-discovery-section .container, " +
+    ".annapurna-circuit-section .container, " +
+    ".annapurna-half-circuit-section .container, " +
+    ".annapurna-luxury-section .container, " +
+    ".jomsom-muktinath-section .container, " +
+    ".mardi-himal-section .container"
+);
+
+    function showHero() {
+        heroSections.forEach(section => {
+            if (!section) return;
+
+            const windowHeight = window.innerHeight;
+            const elementTop = section.getBoundingClientRect().top;
+
+            if (elementTop < windowHeight - 100) {
+                section.classList.add("show");
+            }
+        });
+    }
+
+    window.addEventListener("scroll", showHero);
+    showHero();
+});
+
+
+// ===============================
+// TAB SYSTEM (Overview / Itinerary / Inclusions)
+// ===============================
+document.addEventListener("DOMContentLoaded", function () {
+
+    const tabs = document.querySelectorAll(".tab-link");
+    const sections = document.querySelectorAll("main section");
+
+    if (tabs.length > 0) {
+
+        tabs.forEach(tab => {
+
+            tab.addEventListener("click", function () {
+
+                // Remove active class from all tabs
+                tabs.forEach(btn => btn.classList.remove("active"));
+
+                // Add active to clicked tab
+                this.classList.add("active");
+
+                // Hide all sections
+                sections.forEach(sec => {
+                    sec.style.display = "none";
+                });
+
+                // Show selected section
+                const target = document.getElementById(this.dataset.tab);
+                if (target) {
+                    target.style.display = "block";
+                }
+
+            });
+        });
+
+        // Show only first section initially
+        sections.forEach((sec, index) => {
+            sec.style.display = index === 0 ? "block" : "none";
+        });
+    }
+
+});
+
+
+// ===============================
+// SCROLL REVEAL EFFECT
+// (If you use .reveal class anywhere)
+// ===============================
+function revealOnScroll() {
+    const reveals = document.querySelectorAll(".reveal");
+
+    reveals.forEach(element => {
+
+        const windowHeight = window.innerHeight;
+        const elementTop = element.getBoundingClientRect().top;
+
+        if (elementTop < windowHeight - 80) {
+            element.classList.add("active");
+        }
+    });
+}
+
+document.addEventListener("DOMContentLoaded", revealOnScroll);
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,2012 @@
+ body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* NAVBAR */
+ 
+.navbar {
+    background-color: transparent !important; 
+    padding: 0.6rem 2rem;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand img {
+    height: 70px;
+    width: auto;
+}
+
+@media (max-width: 768px) {
+    .navbar-brand img {
+        height: 50px;
+    }
+}
+
+
+        .navbar-brand img:hover {
+            transform: scale(1.05);
+        }
+
+        .navbar-nav .nav-link {
+            color: white !important;
+            font-weight: 500;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        .navbar-nav .nav-link:hover {
+            color: #FFD700 !important;
+            transform: translateY(-2px);
+        }
+        .navbar-nav .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            width: 0%;
+            height: 2px;
+            background-color: #FFD700;
+            transition: width 0.3s ease;
+        }
+        .navbar-nav .nav-link:hover::after {
+            width: 100%;
+        }
+
+.navbar.scrolled {
+    background-color: #2c3e50 !important; 
+    padding: 0.5rem 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+        /* LOGOUT link */
+        .navbar-nav .nav-link.text-white {
+            color: red !important;  /* red color for logout */
+        }
+        .navbar-nav .nav-link {
+    color: white !important;
+}
+
+        .navbar-nav .nav-link.text-white:hover {
+            color: #FFD700 !important; /* hover yellow */
+            transform: translateY(-2px);
+        }
+        .navbar-nav .nav-link.text-white::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            width: 0%;
+            height: 2px;
+            background-color: #FFD700;
+            transition: width 0.3s ease;
+        }
+        .navbar-nav .nav-link.text-white:hover::after {
+            width: 100%;
+        }
+
+        .navbar-toggler-icon {
+            filter: invert(1); /* white hamburger icon */
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            position: relative;
+            overflow: hidden;
+        }
+        .carousel, .carousel-inner, .carousel-item {
+            height: 100vh;
+        }
+        .carousel-item img {
+            width: 100%;
+            height: 100vh;
+            object-fit: cover;
+            filter: brightness(75%);
+            transition: transform 0.5s ease;
+        }
+        .carousel-item img:hover {
+            transform: scale(1.05);
+        }
+
+        .hero-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 2;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 700;
+            color: #FFD700;
+            margin-bottom: 15px;
+        }
+        .hero .lead {
+            font-size: 20px;
+            font-weight: 400;
+            margin-bottom: 25px;
+        }
+
+        .hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.4));
+    z-index: 1;
+}
+
+
+        .btn-custom {
+            background-color: #20c997;
+            color: white;
+            padding: 10px 25px;
+            font-weight: 500;
+            border-radius: 5px;
+            border: none;
+            transition: all 0.3s ease;
+        }
+        .btn-custom:hover {
+            background-color: #1ca682;
+            transform: translateY(-2px);
+        }
+
+        /* =========================
+   WELCOME SECTION
+========================= */
+
+.welcome-section {
+    background: linear-gradient(180deg, #f8f9fa, #ffffff);
+    padding: 90px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* subtle background shape */
+.welcome-section::before {
+    content: "";
+    position: absolute;
+    top: -120px;
+    left: -120px;
+    width: 280px;
+    height: 280px;
+    background: rgba(255, 215, 0, 0.12);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.welcome-section::after {
+    content: "";
+    position: absolute;
+    bottom: -120px;
+    right: -120px;
+    width: 280px;
+    height: 280px;
+    background: rgba(32, 201, 151, 0.15);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.welcome-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.welcome-title {
+    font-size: 38px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+/* underline animation */
+.welcome-title::after {
+    content: "";
+    width: 90px;
+    height: 3px;
+    background: linear-gradient(90deg, #FFD700, #20c997);
+    display: block;
+    margin: 14px auto 0;
+    border-radius: 2px;
+    transition: width 0.4s ease;
+}
+
+.welcome-section:hover .welcome-title::after {
+    width: 140px;
+}
+
+/* =========================
+   PARAGRAPH
+========================= */
+
+.welcome-text {
+    font-size: 16.5px;
+    color: #555;
+    max-width: 900px;
+    margin: 0 auto 35px;
+    line-height: 1.9;
+}
+
+/* =========================
+   BUTTON ANIMATION
+========================= */
+
+.welcome-section .btn-custom {
+    position: relative;
+    background: linear-gradient(135deg, #20c997, #1ca682);
+    color: #fff;
+    padding: 12px 34px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 50px;
+    border: none;
+    overflow: hidden;
+    transition: all 0.35s ease;
+    box-shadow: 0 10px 25px rgba(32, 201, 151, 0.35);
+}
+
+/* shine effect */
+.welcome-section .btn-custom::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -75%;
+    width: 60%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.35);
+    transform: skewX(-25deg);
+    transition: 0.5s;
+}
+
+.welcome-section .btn-custom:hover::before {
+    left: 130%;
+}
+
+/* hover motion */
+.welcome-section .btn-custom:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(32, 201, 151, 0.45);
+    background: linear-gradient(135deg, #1ca682, #20c997);
+}
+
+/* click effect */
+.welcome-section .btn-custom:active {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(32, 201, 151, 0.35);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+    .welcome-title {
+        font-size: 30px;
+    }
+
+    .welcome-text {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+}
+
+/* SCROLL ANIMATION */
+.reveal {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================
+   TRAVEL SIGNATURES
+========================= */
+
+.signatures-section {
+    background-color: #ffffff;
+    padding: 90px 0;
+}
+
+.signatures-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.signatures-subtitle {
+    font-size: 16px;
+    color: #666;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* CARD DESIGN */
+.signature-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s ease;
+    height: 100%;
+}
+
+.signature-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.signature-card .card-content {
+    padding: 25px;
+    text-align: center;
+}
+
+.signature-card h4 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.signature-card p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.7;
+}
+
+/* HOVER EFFECT */
+.signature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 22px 45px rgba(0, 0, 0, 0.15);
+}
+
+.signature-card:hover img {
+    transform: scale(1.1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .signatures-title {
+        font-size: 30px;
+    }
+
+    .signature-card img {
+        height: 200px;
+    }
+}
+
+/* =========================
+   TRAVEL SIGNATURES
+========================= */
+.signatures-section {
+    background-color: #ffffff;
+    padding: 90px 0;
+}
+
+.signatures-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.signatures-subtitle {
+    font-size: 16px;
+    color: #666;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* CARD DESIGN */
+.signature-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s ease;
+    height: 100%;
+}
+
+.signature-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.signature-card .card-content {
+    padding: 25px;
+    text-align: center;
+}
+
+.signature-card h4 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+/* HOVER EFFECT */
+.signature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 22px 45px rgba(0, 0, 0, 0.15);
+}
+
+.signature-card:hover img {
+    transform: scale(1.1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .signatures-title {
+        font-size: 30px;
+    }
+
+    .signature-card img {
+        height: 200px;
+    }
+}
+
+/* WHY SECTION */
+.why-section {
+    background: #f8f9fa;
+    padding: 90px 0;
+}
+
+.why-title {
+    font-size: 34px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 35px;
+}
+
+/* Tabs */
+.why-tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.tab-btn {
+    padding: 10px 22px;
+    border-radius: 30px;
+    border: 2px solid #2ec4b6;
+    background: transparent;
+    color: #2ec4b6;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tab-btn:hover {
+    background: #2ec4b6;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.tab-btn.active {
+    background: #2ec4b6;
+    color: white;
+}
+
+/* Content */
+.tab-content {
+    max-width: 850px;
+    margin: auto;
+    font-size: 16px;
+    color: #555;
+    line-height: 1.8;
+    animation: fadeIn 0.5s ease forwards;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* FULL VIDEO SECTION */
+.full-video-section {
+    position: relative;
+    height: 100vh;
+background: url('../Images/mount_everest.webp') center center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Dark overlay on image */
+.video-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4); /* lighter black overlay for better image visibility */
+}
+
+/* Play Button */
+.play-btn {
+    position: relative;
+    z-index: 2;
+    width: 150px;       /* bigger size */
+    height: 150px;      /* bigger size */
+    background: rgba(255,255,255,0.9); /* semi-white for contrast */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.play-btn span {
+    font-size: 60px;    /* bigger triangle */
+    color:  orangered;
+}
+
+.play-btn:hover {
+    transform: scale(1.2);
+}
+
+/* Video Popup Slide (right side, fixed image-size) */
+
+/* Video Popup (Perfect 16:9) */
+.video-popup {
+    position: fixed;
+    top: 50%;
+    right: -100%;
+    transform: translateY(-50%);
+    width: 90%;
+    max-width: 550px;
+    background: black;
+    transition: right 0.5s ease;
+    z-index: 9999;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+.video-popup.active {
+    right: 20px;
+}
+
+/* 16:9 wrapper */
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;   /* 16:9 ratio */
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Close Button */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+.team-section {
+    padding: 120px 0;
+    background: linear-gradient(to bottom, #ffffff, #f3f4f6);
+    text-align: center;
+    overflow: hidden;
+}
+
+.team-title {
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 80px;
+    color: #222;
+    position: relative;
+}
+
+.team-title::after {
+    content: "";
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(90deg, #ff6600, #20c997);
+    display: block;
+    margin: 15px auto 0;
+    border-radius: 3px;
+}
+
+/* Wrapper */
+.team-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    flex-wrap: wrap;
+}
+
+/* Member Card */
+.team-member {
+    text-align: center;
+    transform: translateY(60px);
+    opacity: 0;
+    animation: fadeUp 1s ease forwards;
+}
+
+.team-member:nth-child(1) {
+    animation-delay: 0.2s;
+}
+.team-member:nth-child(2) {
+    animation-delay: 0.4s;
+}
+.team-member:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+/* Image Box */
+.img-box {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    transition: 0.5s ease;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: 0.5s ease;
+}
+
+/* Hover Effects */
+.team-member:hover .img-box img {
+    filter: grayscale(0%);
+    transform: scale(1.1);
+}
+
+.team-member:hover .img-box {
+    transform: translateY(-15px) rotate(2deg);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+}
+
+/* Name */
+.team-member h4 {
+    margin-top: 25px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #222;
+}
+
+/* Role */
+.team-member p {
+    font-size: 15px;
+    color: #777;
+    margin-top: 5px;
+}
+
+/* Floating Animation */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0px); }
+}
+
+.team-member:hover {
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Fade Up Animation */
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .img-box {
+        width: 220px;
+        height: 220px;
+    }
+}
+
+.gallery-section {
+    padding: 120px 0;
+    background: linear-gradient(to bottom, #f8f9fa, #ffffff);
+    text-align: center;
+    overflow: hidden;
+}
+
+.gallery-title {
+    font-size: 34px;
+    font-weight: 700;
+    max-width: 900px;
+    margin: 0 auto 70px;
+    color: #222;
+    position: relative;
+}
+
+.gallery-title::after {
+    content: "";
+    width: 120px;
+    height: 3px;
+    background: linear-gradient(90deg, #ff6600, #20c997);
+    display: block;
+    margin: 20px auto 0;
+    border-radius: 3px;
+}
+
+/* Grid Layout */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Gallery Item */
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    transform: translateY(40px);
+    opacity: 0;
+    animation: fadeUp 1s ease forwards;
+}
+
+/* Stagger Animation */
+.gallery-item:nth-child(1) { animation-delay: 0.2s; }
+.gallery-item:nth-child(2) { animation-delay: 0.3s; }
+.gallery-item:nth-child(3) { animation-delay: 0.4s; }
+.gallery-item:nth-child(4) { animation-delay: 0.5s; }
+.gallery-item:nth-child(5) { animation-delay: 0.6s; }
+.gallery-item:nth-child(6) { animation-delay: 0.7s; }
+
+.gallery-item img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    transition: 0.6s ease;
+}
+
+/* Hover Animation */
+.gallery-item:hover img {
+    transform: scale(1.15);
+}
+
+.gallery-item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.5), transparent);
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+.gallery-item:hover::before {
+    opacity: 1;
+}
+
+/* Fade Up Animation */
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .gallery-title {
+        font-size: 26px;
+        padding: 0 15px;
+    }
+
+    .gallery-item img {
+        height: 220px;
+    }
+}
+
+.footer-section {
+    background-color: #2c3e50; /* darker grey, not pure black */
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+}
+
+
+
+.footer-section h5 {
+    font-weight: 600;
+    font-size: 16px;
+    color: #FFD700;
+    margin-bottom: 15px;
+}
+
+.footer-section a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s, transform 0.3s;
+    font-weight: 500;
+}
+
+.footer-section a:hover {
+    color: #20c997;
+    transform: translateY(-2px);
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section ul li a::before {
+    content: "• ";
+    color: #20c997;
+}
+
+.footer-section hr {
+    border: 0;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin: 15px 0;
+}
+
+.social-icon {
+    font-size: 18px;
+    color: #fff;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.social-icon:hover {
+    color: #20c997;
+    transform: scale(1.2);
+}
+
+.custom-navbar {
+    background: rgba(0,0,0,0.85);
+    backdrop-filter: blur(10px);
+}
+
+.nav-link {
+    color: #fff !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #ff9800 !important;
+}
+
+/* Show dropdown on hover */
+.nav-item.dropdown:hover > .dropdown-menu {
+    display: block;
+}
+
+/* Dropdown style */
+.dropdown-menu {
+    background: #2b2b2b;
+    border: none;
+    min-width: 250px;
+}
+
+.dropdown-item {
+    color: #fff;
+    padding: 10px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dropdown-item:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* Submenu */
+.dropdown-submenu {
+    position: relative;
+}
+
+.dropdown-submenu .dropdown-menu {
+    top: 0;
+    left: 100%;
+    display: none;
+}
+
+.dropdown-submenu:hover > .dropdown-menu {
+    display: block;
+}
+
+/* Arrow */
+.arrow {
+    font-size: 18px;
+}
+
+/* ===== NAVBAR ARROWS ONLY (SAFE TO ADD) ===== */
+
+/* TREK ^ arrow */
+.chevron {
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 7px solid #fff;
+    display: inline-block;
+    margin-left: 6px;
+    transition: transform 0.3s ease;
+}
+
+.nav-item.dropdown:hover .chevron {
+    transform: rotate(180deg);
+}
+
+/* Submenu arrow */
+.submenu-arrow {
+    width: 7px;
+    height: 7px;
+    border-right: 2px solid #fff;
+    border-bottom: 2px solid #fff;
+    transform: rotate(-45deg);
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.dropdown-submenu:hover > a .submenu-arrow {
+    transform: rotate(135deg);
+}
+
+/* yo chai annapurna.html ko css haii ya bata  */
+
+/* ============================= */
+/* ANNAPURNA HERO SECTION */
+/* ============================= */
+
+/* Tapaiko CSS ma yo thau herera edit garnuhos */
+.annapurna-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3); /* 0.55 lai 0.3 banaunuhos */
+    z-index: 1;
+}
+
+.annapurna-section {
+    height: 100vh;
+    /* Image lai pura screen ma clear dekhauna yo thapnuhos */
+    background: url("../Images/anna_bac.webp") no-repeat center center/cover;
+    background-attachment: fixed; /* Yesle scroll garda parallax effect dincha, juna premium dekhinchha */
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+
+
+/* Content Styling */
+.annapurna-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Heading */
+.annapurna-section h1 {
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* Paragraph */
+.annapurna-section p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+/* Button */
+.annapurna-section .btn-warning {
+    background-color: #ffb703;
+    border: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.annapurna-section .btn-warning:hover {
+    background-color: #e09f00;
+    transform: translateY(-3px);
+}
+
+/* Breadcrumb Styling */
+.breadcrumb-item a:hover {
+    color: #ffb703 !important;
+}
+
+.breadcrumb-item.active {
+    font-size: 0.95rem;
+}
+
+/* Description Text Styling */
+.annapurna-text {
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: #333;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+/* Custom Divider */
+.section-divider {
+    position: relative;
+    border-top: 1px solid #ddd;
+}
+
+.divider-title {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+    padding: 0 20px;
+    font-weight: 700;
+    color: #555;
+    letter-spacing: 2px;
+}
+
+/* Trek Banner Card (Screenshot jastai) */
+.trek-banner-card {
+    position: relative;
+    height: 400px; /* Card ko height */
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.trek-banner-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3); /* Halka dark filter */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.4s ease;
+}
+
+.banner-title {
+    color: #fff;
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-shadow: 2px 4px 10px rgba(0,0,0,0.4);
+}
+
+/* Hover Effects */
+.trek-banner-card:hover img {
+    transform: scale(1.1);
+}
+
+.trek-banner-card:hover .banner-overlay {
+    background: rgba(0, 0, 0, 0.45);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .banner-title {
+        font-size: 1.5rem;
+        letter-spacing: 2px;
+    }
+    .trek-banner-card {
+        height: 250px;
+    }
+}
+
+/* Breadcrumb spacing */
+.breadcrumb {
+    font-size: 15px;
+    background: transparent;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: ">"; /* Screenshot jastai symbol */
+    color: #6c757d;
+}
+
+/* Description Text */
+.annapurna-description {
+    font-size: 1.15rem;
+    line-height: 2;
+    color: #444;
+    font-style: italic;
+    font-weight: 400;
+}
+
+/* Wide Image Card (Screenshot style) */
+.trek-banner-card {
+    height: 450px;
+    margin-bottom: 50px;
+    cursor: pointer;
+}
+
+.trek-banner-card img {
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.trek-banner-card:hover img {
+    transform: scale(1.08);
+}
+
+.banner-content {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25); /* Transparent dark overlay */
+    transition: background 0.3s ease;
+}
+
+.trek-banner-card:hover .banner-content {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.banner-content h2 {
+    letter-spacing: 4px;
+    text-shadow: 2px 4px 15px rgba(0,0,0,0.5);
+}
+
+.annapurna-text {
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: #444;
+    text-align: justify; /* Text lai book ko jastai milauna */
+    margin-bottom: 20px;
+}
+
+.section-divider {
+    border-top: 1px solid #ddd;
+    position: relative;
+    margin-top: 60px !important;
+}
+
+.divider-title {
+    background: #fff;
+    padding: 0 20px;
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-weight: 700;
+    color: #333;
+    letter-spacing: 2px;
+}
+
+/* Scroll Reveal Animation को लागि अनिवार्य CSS */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Navbar Scrolled State */
+.navbar.scrolled {
+    background-color: #2c3e50 !important; 
+    padding: 0.5rem 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Dropdown Menu styling (यदि सेतो बक्स नआएमा) */
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.modal-content {
+    border-radius: 15px;
+    overflow: hidden;
+    border: none;
+}
+.modal-body h3 {
+    color: #ffc107; /* Nepal Travel theme yellow */
+}
+
+/* Container styling */
+.trek-banner-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.trek-banner-card img {
+    transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Background Overlay */
+.banner-overlay {
+    position: absolute;
+    inset: 0; /* shortcut for top/left/right/bottom: 0 */
+    background: rgba(0, 0, 0, 0.2); /* Subtle dimming */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.5s ease;
+    padding: 20px;
+}
+
+/* Default Title Styling */
+.banner-title {
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    transition: all 0.5s ease;
+    text-align: center;
+    margin: 0;
+}
+
+/* The Navy Info Box (Glassmorphism) */
+.banner-info-box {
+    position: absolute;
+    background: rgba(15, 32, 63, 0.85); /* Deep Navy Blue */
+    backdrop-filter: blur(10px); /* Blurs the image behind the box */
+    -webkit-backdrop-filter: blur(10px);
+    color: white;
+    padding: 40px;
+    max-width: 600px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    
+    /* Animation start state */
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+}
+
+.description {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-weight: 300;
+}
+
+/* Stylish Find Out More Button */
+.btn-find-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-find-more svg {
+    transition: transform 0.3s ease;
+}
+
+/* --- HOVER EFFECTS --- */
+
+/* 1. Zoom the image slightly */
+.trek-banner-card:hover img {
+    transform: scale(1.1);
+}
+
+/* 2. Hide the Title */
+.trek-banner-card:hover .banner-title {
+    opacity: 0;
+    transform: translateY(-20px);
+}
+
+/* 3. Show the Navy Box */
+.trek-banner-card:hover .banner-info-box {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* 4. Find Out More Hover - Moves the arrow */
+.btn-find-more:hover {
+    color: #ffcc00; /* Subtle gold accent */
+    border-color: #ffcc00;
+}
+
+.btn-find-more:hover svg {
+    transform: translateX(8px);
+}
+
+/* Darken overall overlay on hover */
+.trek-banner-card:hover .banner-overlay {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+
+
+
+/* Container */
+.trek-banner-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    border-radius: 8px;
+    background: #000; /* Dark base for better image contrast */
+}
+
+/* Image Zoom Effect */
+.trek-banner-card img {
+    transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    display: block;
+}
+
+/* Overlay Layer */
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3); /* Initial dim */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.5s ease;
+    padding: 25px;
+}
+
+/* Title Styling */
+.banner-title {
+    font-weight: 800;
+    font-size: 2.2rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: all 0.4s ease;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.6);
+}
+
+/* Navy Blue Description Box (Glassmorphism) */
+.banner-info-box {
+    position: absolute;
+    background: rgba(10, 25, 47, 0.88); /* Deep Navy Blue */
+    backdrop-filter: blur(12px); /* Premium Blur Effect */
+    -webkit-backdrop-filter: blur(12px);
+    color: #fff;
+    padding: 35px;
+    max-width: 550px;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    
+    /* Animation: Hidden State */
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.description {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Find Out More Link */
+.btn-find-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #fff;
+    padding-bottom: 4px;
+    transition: all 0.3s ease;
+}
+
+/* --- HOVER ACTIONS --- */
+
+.trek-banner-card:hover img {
+    transform: scale(1.08); /* Slow Zoom */
+}
+
+.trek-banner-card:hover .banner-title {
+    opacity: 0;
+    transform: scale(0.9); /* Slight shrink effect when disappearing */
+}
+
+.trek-banner-card:hover .banner-info-box {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.trek-banner-card:hover .banner-overlay {
+    background: rgba(0, 0, 0, 0.5); /* Darken slightly more */
+}
+
+.btn-find-more:hover {
+    color: #ffcc00;
+    border-color: #ffcc00;
+}
+
+.btn-find-more:hover svg {
+    transform: translateX(5px);
+}
+
+@media (max-width: 768px) {
+    .banner-title {
+        font-size: 1.5rem; /* Smaller title for small screens */
+    }
+    .banner-info-box {
+        padding: 15px;
+        width: 90%;
+    }
+    .description {
+        font-size: 0.9rem;
+        margin-bottom: 10px;
+    }
+}
+
+
+
+/* Aaba chai everest.html ko css start vako la ya bata  */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* =========================
+   EVEREST HERO SECTION
+========================= */
+
+.everest-section {
+    height: 100vh;
+    width: 100%;
+    background: url('../Images/everest_range.jpg') no-repeat center center;
+    background-size: cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.everest-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.everest-section h1 {
+    position: relative;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 3px;
+    z-index: 2;
+}
+
+
+/* =========================
+   DETAILS TEXT
+========================= */
+
+.annapurna-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+}
+
+.section-divider {
+    position: relative;
+}
+
+.divider-title {
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 14px;
+    color: #002147;
+}
+
+
+/* =========================
+   TREK BANNER CARD
+========================= */
+
+.trek-banner-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+.trek-banner-card img {
+    width: 100%;
+    transition: transform 0.7s ease;
+}
+
+.trek-banner-card:hover img {
+    transform: scale(1.08);
+}
+
+.banner-overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 40px;
+    background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+    color: white;
+}
+
+.banner-title {
+    font-weight: 700;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.banner-info-box {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.4s ease;
+}
+
+.trek-banner-card:hover .banner-info-box {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.description {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.btn-find-more {
+    margin-top: 15px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+
+/* =========================
+   STICKY IMAGE SECTION
+========================= */
+
+.sticky-image {
+    position: sticky;
+    top: 120px;
+}
+
+.sticky-image img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+
+/* =========================
+   RESPONSIVE FIX
+========================= */
+
+@media (max-width: 768px) {
+
+    .everest-section {
+        height: 80vh;
+    }
+
+    .banner-overlay {
+        padding: 20px;
+    }
+
+    .banner-title {
+        font-size: 18px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .sticky-image {
+        position: relative;
+        top: 0;
+        margin-bottom: 30px;
+    }
+
+}
+
+
+/*  aaba ya bata langtang range ko lagi css ho haii  */
+
+
+/* ============================= */
+/* LANGTANG HERO SECTION */
+/* ============================= */
+
+.langtang-section {
+    height: 100vh;
+    background: url("../Images/langtang_hero.jpg") no-repeat center center/cover;
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+}
+
+.langtang-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    top: 0;
+    left: 0;
+}
+
+/* Hero Text */
+.langtang-section h1 {
+    font-size: 3.5rem;
+    letter-spacing: 2px;
+}
+
+/* ============================= */
+/* DETAILS TEXT SECTION */
+/* ============================= */
+
+.langtang-details-section {
+    background-color: #ffffff;
+}
+
+.langtang-text {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* Section Divider */
+
+.section-divider {
+    position: relative;
+}
+
+.divider-title {
+    font-weight: 600;
+    font-size: 18px;
+    color: #1a1a1a;
+    background: #fff;
+    padding: 0 15px;
+}
+
+.section-divider:before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: #ddd;
+    z-index: -1;
+}
+
+/* ============================= */
+/* TREK BANNER CARD */
+/* ============================= */
+
+.trek-banner-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.trek-banner-card img {
+    transition: transform 0.5s ease;
+}
+
+.trek-banner-card:hover img {
+    transform: scale(1.08);
+}
+
+/* Dark Overlay */
+
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px;
+    transition: background 0.4s ease;
+}
+
+.trek-banner-card:hover .banner-overlay {
+    background: rgba(0,0,0,0.65);
+}
+
+/* Title */
+
+.banner-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* Description Box */
+
+.banner-info-box {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+}
+
+.trek-banner-card:hover .banner-info-box {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.description {
+    font-size: 15px;
+    color: #f1f1f1;
+    margin-bottom: 15px;
+}
+
+/* Find Out Button */
+
+.btn-find-more span {
+    display: inline-block;
+    padding: 8px 18px;
+    border: 1px solid #fff;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.btn-find-more span:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+    .langtang-section h1 {
+        font-size: 2.3rem;
+    }
+
+    .banner-title {
+        font-size: 18px;
+    }
+
+}
+
+
+/* aaba ya bata chai others range ko lagi css la  */
+
+
+/* ============================= */
+/* OTHER HERO SECTION */
+/* ============================= */
+
+
+.other-section {
+    width: 100%;
+    height: 100vh;   /* full screen height */
+    background-image: url("../Images/other.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+.other-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.other-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.other-section h1 {
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #fff;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+/* ============================= */
+/* OTHER DETAILS SECTION */
+/* ============================= */
+
+.other-details-section {
+    background: linear-gradient(to bottom, #ffffff, #f5f7fa);
+    padding-bottom: 80px;
+}
+
+.other-text {
+    font-size: 1.08rem;
+    line-height: 1.9;
+    color: #444;
+    text-align: justify;
+}
+
+/* Divider */
+.section-divider {
+    position: relative;
+    border-top: 1px solid #ddd;
+}
+
+.divider-title {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+    padding: 0 20px;
+    font-weight: 700;
+    color: #333;
+    letter-spacing: 2px;
+}
+
+/* ============================= */
+/* TREK BANNER CARD ENHANCEMENT */
+/* ============================= */
+
+/* Slightly taller for Other page */
+.other-details-section .trek-banner-card {
+    height: 420px;
+    margin-bottom: 50px;
+    border-radius: 14px;
+}
+
+/* Image Enhancement */
+.other-details-section .trek-banner-card img {
+    filter: brightness(85%);
+}
+
+/* Title Enhancement */
+.other-details-section .banner-title {
+    font-size: 2.3rem;
+    letter-spacing: 3px;
+}
+
+/* Glass Box Premium Feel */
+.other-details-section .banner-info-box {
+    background: rgba(15, 23, 42, 0.9); /* Dark navy */
+    backdrop-filter: blur(14px);
+    padding: 45px;
+    border-radius: 18px;
+    max-width: 650px;
+}
+
+/* Description Text */
+.other-details-section .description {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #e0e0e0;
+}
+
+/* Find Out More Styling */
+.other-details-section .btn-find-more {
+    font-size: 0.95rem;
+    border-bottom: 2px solid #fff;
+}
+
+.other-details-section .btn-find-more:hover {
+    color: #ffc107;
+    border-color: #ffc107;
+}
+
+/* ============================= */
+/* HOVER PREMIUM EFFECT */
+/* ============================= */
+
+.other-details-section .trek-banner-card:hover img {
+    transform: scale(1.12);
+    filter: brightness(70%);
+}
+
+.other-details-section .trek-banner-card:hover .banner-overlay {
+    background: rgba(0,0,0,0.6);
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 992px) {
+    .other-section h1 {
+        font-size: 36px;
+    }
+
+    .other-details-section .banner-title {
+        font-size: 1.6rem;
+    }
+
+    .other-details-section .trek-banner-card {
+        height: 300px;
+    }
+}
+
+@media (max-width: 576px) {
+    .other-section {
+        height: 50vh;
+    }
+
+    .other-section h1 {
+        font-size: 28px;
+    }
+
+    .other-details-section .trek-banner-card {
+        height: 250px;
+    }
+}
+
+
+
+
+

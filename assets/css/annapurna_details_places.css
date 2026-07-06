@@ -1,0 +1,2169 @@
+/* ==========================
+   ANNAPURNA BASE CAMP TREK CSS
+========================== */
+
+/* HERO SECTION */
+.annapurna-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/annapurna_trek.webp") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.annapurna-overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.45);
+}
+
+.annapurna-section h1{
+    font-size:60px;
+    letter-spacing:2px;
+    text-shadow:0 5px 20px rgba(0,0,0,0.6);
+}
+
+.annapurna-section p{
+    max-width:700px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.6;
+    text-shadow:0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* HERO ANIMATION */
+.annapurna-section .container{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all 1s ease;
+}
+
+.annapurna-section .container.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+
+/* BREADCRUMB */
+.breadcrumb-box{
+    background:#f5f5f5;
+    padding:18px 0;
+    border-bottom:1px solid #ddd;
+}
+
+.breadcrumb{
+    margin:0;
+}
+
+.breadcrumb a{
+    color:#555;
+    text-decoration:none;
+}
+
+.breadcrumb-item.active{
+    color:#000;
+    font-weight:500;
+}
+
+
+/* TREK INFO BAR */
+
+.trek-info-bar{
+    background:#4b4b4b;
+    color:white;
+    padding:20px 0;
+    border-bottom:4px solid #ff2b7a;
+}
+
+.trek-info-bar h5{
+    font-size:14px;
+    margin:0;
+}
+
+.trek-info-bar h2{
+    font-size:30px;
+    margin:0;
+}
+
+.small-title{
+    font-size:13px;
+    opacity:0.8;
+}
+
+/* BUTTON */
+
+.book-btn{
+    border:2px solid #ffb400;
+    color:#ffb400;
+    padding:6px 18px;
+    transition:0.3s ease;
+}
+
+.book-btn:hover{
+    background:#ffb400;
+    color:black;
+}
+
+.btn-outline-light{
+    padding:6px 18px;
+}
+
+
+/* TABS SECTION */
+
+.trek-tabs{
+    padding:60px 0;
+}
+
+/* NAV TABS */
+
+.nav-tabs{
+    border:none;
+    gap:40px;
+}
+
+.nav-tabs .nav-link{
+    border:none;
+    color:#555;
+    font-weight:500;
+    position:relative;
+    transition:0.3s;
+}
+
+/* ACTIVE TAB */
+
+.nav-tabs .nav-link.active{
+    color:#000;
+}
+
+/* UNDERLINE EFFECT */
+
+.nav-tabs .nav-link.active::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:100%;
+    height:3px;
+    background:#444;
+    border-radius:4px;
+}
+
+
+/* TAB CONTENT */
+
+.tab-content{
+    margin-top:30px;
+}
+
+
+/* HEADINGS */
+
+.trek-tabs h2{
+    margin-bottom:20px;
+    font-weight:600;
+    font-size:28px;
+}
+
+
+/* PARAGRAPH */
+
+.trek-tabs p{
+    line-height:1.8;
+    color:#444;
+}
+
+
+/* LIST */
+
+.trek-tabs ul{
+    padding-left:20px;
+}
+
+.trek-tabs ul li{
+    margin-bottom:10px;
+}
+
+.trek-tabs {
+    position: relative;
+    z-index: 10;
+    background: white; /* Content clear dekhuna ko lagi */
+    min-height: 400px; /* Suru mai thau hos vanna ko lagi */
+}
+
+/* TAB ANIMATION */
+
+.tab-pane{
+    animation:fadeUp 0.5s ease;
+}
+
+
+
+/* KEYFRAME */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* Overview section ko text lai black banauna */
+.tab-content {
+    display: block !important; /* Home CSS ko 'display: none' lai override garna */
+    color: #333 !important;    /* Text color black banauna */
+}
+
+.tab-pane h2, 
+.tab-pane p, 
+.tab-pane li {
+    color: #333 !important; /* Sabai headings ra paragraphs black banauna */
+}
+
+/* Tabs ko link color pani black banauna */
+.nav-tabs .nav-link {
+    color: #555 !important; /* Unselected tabs ko color */
+}
+
+.nav-tabs .nav-link.active {
+    color: #000 !important; /* Selected tab ko color black */
+    font-weight: bold;
+}
+
+
+/* MAIN CONTAINER */
+main.container{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ---------------- TABS ---------------- */
+
+.tabs{
+    display:flex;
+    gap:20px;
+    border-bottom:2px solid #eee;
+    margin-bottom:30px;
+}
+
+.tab-link{
+    background:none;
+    border:none;
+    font-size:15px;
+    font-weight:600;
+    padding:12px 0;
+    cursor:pointer;
+    color:#666;
+    position:relative;
+    transition:0.3s;
+}
+
+.tab-link:hover{
+    color:#000;
+}
+
+.tab-link.active{
+    color:#000;
+}
+
+.tab-link.active::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-2px;
+    width:100%;
+    height:3px;
+    background:#f5a623;
+}
+
+/* CONTENT SECTIONS */
+
+.content-section{
+    line-height:1.8;
+    font-size:15px;
+    color:#444;
+}
+
+.content-section h2{
+    font-size:26px;
+    margin-bottom:15px;
+    font-weight:700;
+}
+
+/* ---------------- ITINERARY ---------------- */
+
+.itinerary-section h2{
+    font-size:26px;
+    margin-bottom:25px;
+    font-weight:700;
+}
+
+.itinerary-day{
+    background:#fff;
+    border-radius:8px;
+    padding:20px 25px;
+    border:1px solid #eee;
+    transition:0.3s;
+}
+
+.itinerary-day:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.itinerary-day h5{
+    font-weight:600;
+    margin-bottom:10px;
+    color:#222;
+}
+
+.itinerary-day p{
+    font-size:14px;
+    line-height:1.7;
+    color:#555;
+}
+
+/* ---------------- INCLUSIONS ---------------- */
+
+.inclusions-section h2{
+    font-size:26px;
+    margin-bottom:25px;
+    font-weight:700;
+}
+
+.inclusion-row{
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+    padding:20px;
+    border:1px solid #eee;
+    border-radius:8px;
+    margin-bottom:20px;
+    transition:0.3s;
+}
+
+.inclusion-row:hover{
+    box-shadow:0 8px 18px rgba(0,0,0,0.08);
+}
+
+/* ICON */
+
+.inclusion-icon{
+    font-size:28px;
+    color:#f5a623;
+    min-width:40px;
+}
+
+/* DETAILS */
+
+.inclusion-details h3{
+    font-size:18px;
+    margin-bottom:10px;
+    font-weight:600;
+}
+
+.inclusion-details ul{
+    padding-left:18px;
+}
+
+.inclusion-details li{
+    margin-bottom:6px;
+    font-size:14px;
+    color:#555;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media(max-width:768px){
+
+.tabs{
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.tab-link{
+    font-size:14px;
+}
+
+.inclusion-row{
+    flex-direction:column;
+}
+
+}
+
+/*  ya bata gorepani poon hill ko lagi haii  */
+/* ================= GHOREPANI HERO ================= */
+
+.ghorepani-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/ghorepani.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ghorepani-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.ghorepani-section .container {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.ghorepani-section h1 {
+    font-size: 55px;
+    font-weight: 700;
+}
+
+.ghorepani-section p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+/* ================= TABS ================= */
+
+.tabs {
+    display: flex;
+    gap: 25px;
+    border-bottom: 2px solid #eee;
+    margin-bottom: 30px;
+}
+
+.tab-link {
+    background: none;
+    border: none;
+    font-weight: 600;
+    padding: 12px 0;
+    cursor: pointer;
+    color: #666;
+    position: relative;
+}
+
+.tab-link.active {
+    color: #000;
+}
+
+.tab-link.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 100%;
+    height: 3px;
+    background: #f5a623;
+}
+
+/* ================= CONTENT ================= */
+
+.content-section {
+    display: none;
+    line-height: 1.8;
+    font-size: 15px;
+    color: #444;
+}
+
+/* ===============================
+   ANNAPURNA DISCOVERY TREK HERO
+================================ */
+
+.annapurna-discovery-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/ana_discovery.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.annapurna-discovery-overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.45);
+}
+
+.annapurna-discovery-section .container{
+    position:relative;
+    z-index:2;
+    text-align:center;
+}
+
+/* TEXT STYLE */
+
+.annapurna-discovery-section h1{
+    font-size:60px;
+    letter-spacing:2px;
+    text-shadow:0 5px 20px rgba(0,0,0,0.6);
+}
+
+.annapurna-discovery-section p{
+    max-width:750px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.7;
+    text-shadow:0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* HERO ANIMATION */
+
+.annapurna-discovery-section .container{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all 1s ease;
+}
+
+.annapurna-discovery-section .container.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+
+
+/*  ya bata aannapurna circuit trek ko lagi css ho  */
+
+/* ===============================
+   ANNAPURNA CIRCUIT HERO SECTION
+================================ */
+
+.annapurna-circuit-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/ana_circuit.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.annapurna-circuit-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+
+.annapurna-circuit-section .container{
+    position: relative;
+    z-index: 2;
+}
+
+/* HERO TEXT */
+
+.annapurna-circuit-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.annapurna-circuit-section p{
+    max-width: 800px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* HERO ANIMATION */
+
+.annapurna-circuit-section .container{
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.annapurna-circuit-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* annapurna half circuit ko lagi css */
+
+/* ===============================
+   ANNAPURNA HALF CIRCUIT HERO
+================================ */
+
+.annapurna-half-circuit-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/annapurna_half_circuit.webp") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.annapurna-half-circuit-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.annapurna-half-circuit-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.annapurna-half-circuit-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* HERO TEXT */
+
+.annapurna-half-circuit-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.annapurna-half-circuit-section p{
+    max-width: 800px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* ===============================
+   TREK INFO BAR BUTTON FIX
+================================ */
+
+.trek-info-bar .btn{
+    font-weight: 600;
+    border-radius: 30px;
+}
+
+.trek-info-bar .book-btn{
+    background: #ffb400;
+    color: black;
+    border: none;
+}
+
+.trek-info-bar .book-btn:hover{
+    background: white;
+    color: black;
+}
+
+/* ===============================
+   RESPONSIVE HERO
+================================ */
+
+@media(max-width:768px){
+
+.annapurna-half-circuit-section h1{
+    font-size: 36px;
+}
+
+.annapurna-half-circuit-section p{
+    font-size: 15px;
+}
+
+}
+
+/* yo luxury ko lagi  */
+
+
+/* ===============================
+   ANNAPURNA LUXURY HERO SECTION
+================================ */
+
+.annapurna-luxury-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/ana_luxury.webp") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.annapurna-luxury-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.annapurna-luxury-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.annapurna-luxury-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* HERO TEXT */
+
+.annapurna-luxury-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.annapurna-luxury-section p{
+    max-width: 800px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* ===============================
+   RESPONSIVE HERO
+================================ */
+
+@media(max-width:768px){
+
+.annapurna-luxury-section h1{
+    font-size: 36px;
+}
+
+.annapurna-luxury-section p{
+    font-size: 15px;
+}
+
+}
+
+/* aaba ya bata jomsom muktinath ko lagi css */
+
+/* ===============================
+   JOMSOM MUKTINATH HERO SECTION
+================================ */
+
+.jomsom-muktinath-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/jomsom.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.jomsom-muktinath-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.jomsom-muktinath-section .container {
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.jomsom-muktinath-section .container.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.jomsom-muktinath-section h1 {
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.jomsom-muktinath-section p {
+    max-width: 800px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* ===============================
+   RESPONSIVE HERO
+================================ */
+
+@media(max-width:768px){
+    .jomsom-muktinath-section h1{
+        font-size: 36px;
+    }
+    .jomsom-muktinath-section p{
+        font-size: 15px;
+    }
+}
+
+/* ===============================
+   MARDI HIMAL HERO SECTION
+================================ */
+
+.mardi-himal-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/mardi.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.mardi-himal-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.mardi-himal-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.mardi-himal-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* HERO TEXT */
+
+.mardi-himal-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.mardi-himal-section p{
+    max-width: 800px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media(max-width:768px){
+
+.mardi-himal-section h1{
+    font-size: 36px;
+}
+
+.mardi-himal-section p{
+    font-size: 15px;
+}
+
+}
+
+/* ===============================
+   EVEREST CIRCUIT HERO SECTION
+================================ */
+
+.everest-circuit-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/everest_circuit.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.everest-circuit-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.everest-circuit-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.everest-circuit-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* HERO TEXT */
+
+.everest-circuit-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.everest-circuit-section p{
+    max-width: 850px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* ===============================
+   RESPONSIVE HERO
+================================ */
+
+@media(max-width:768px){
+
+.everest-circuit-section h1{
+    font-size: 36px;
+}
+
+.everest-circuit-section p{
+    font-size: 15px;
+}
+
+}
+
+/* ===============================
+   EVEREST BASE CAMP HERO SECTION
+================================ */
+
+.everest-basecamp-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/everest_basecamp.jpeg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.everest-basecamp-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.everest-basecamp-section .container {
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.everest-basecamp-section .container.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* HERO TEXT */
+.everest-basecamp-section h1 {
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.everest-basecamp-section p {
+    max-width: 800px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* ===============================
+   RESPONSIVE HERO
+================================ */
+@media(max-width:768px) {
+    .everest-basecamp-section h1 {
+        font-size: 36px;
+    }
+
+    .everest-basecamp-section p {
+        font-size: 15px;
+    }
+}
+
+/* ===============================
+   EVEREST HIGH PASSES HERO SECTION
+================================ */
+
+.everest-high-passes-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/everest_high_passes.webp") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.everest-high-passes-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.everest-high-passes-section .container {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.everest-high-passes-section .container.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.everest-high-passes-section h1 {
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: white;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.everest-high-passes-section p {
+    max-width: 800px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    color: white;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* ===============================
+   INCLUSIONS SPECIFIC STYLING
+================================ */
+
+.inclusions-section {
+    background: #f9f9f9;
+    padding: 60px 20px;
+    border-radius: 10px;
+}
+
+.inclusions-section h2 {
+    color: #222;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.inclusion-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 20px 25px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    background: #fff;
+    transition: all 0.3s ease;
+}
+
+.inclusion-row:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.inclusion-icon {
+    font-size: 32px;
+    color: #f5a623;
+    min-width: 50px;
+}
+
+.inclusion-details h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.inclusion-details ul {
+    padding-left: 18px;
+}
+
+.inclusion-details li {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media(max-width:768px) {
+    .everest-high-passes-section h1 {
+        font-size: 36px;
+    }
+
+    .everest-high-passes-section p {
+        font-size: 15px;
+    }
+
+    .inclusion-row {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .inclusion-icon {
+        margin-bottom: 10px;
+    }
+}
+
+/* ===============================
+   GOKYO & RENJO LA HERO SECTION
+================================ */
+
+.gokyo-renjola-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/gokyo_renjola.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.gokyo-renjola-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.gokyo-renjola-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.gokyo-renjola-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* HERO TEXT */
+
+.gokyo-renjola-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.gokyo-renjola-section p{
+    max-width: 800px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.gokyo-renjola-section h1{
+    font-size: 36px;
+}
+
+.gokyo-renjola-section p{
+    font-size: 15px;
+}
+
+}
+
+
+/* ===============================
+   EVEREST & GOKYO HERO SECTION
+================================ */
+
+.everest-gokyo-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/everest_gokyori.gif") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.everest-gokyo-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.everest-gokyo-section .container{
+    position: relative;
+    z-index: 2;
+}
+
+/* TEXT */
+
+.everest-gokyo-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.everest-gokyo-section p{
+    max-width: 800px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* BUTTON */
+
+.everest-gokyo-section .book-btn{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    border-radius: 30px;
+    background: #ffb400;
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.everest-gokyo-section .book-btn:hover{
+    background: white;
+    color: black;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.everest-gokyo-section h1{
+    font-size: 36px;
+}
+
+.everest-gokyo-section p{
+    font-size: 15px;
+}
+
+}
+
+
+/* ===============================
+   EVEREST TREK HERO SECTION
+================================ */
+
+.everest-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/everest_trek.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.everest-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.everest-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.everest-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* HERO TEXT */
+
+.everest-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.everest-section p{
+    max-width: 800px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.everest-section h1{
+    font-size: 36px;
+}
+
+.everest-section p{
+    font-size: 15px;
+}
+
+}
+
+/* =====================================
+   AMA DABLAM BASE CAMP HERO SECTION
+===================================== */
+
+.ama-dablam-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/amadablam.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.ama-dablam-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.ama-dablam-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.ama-dablam-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* HERO TEXT */
+
+.ama-dablam-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.ama-dablam-section p{
+    max-width: 850px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media(max-width:768px){
+
+.ama-dablam-section h1{
+    font-size: 36px;
+}
+
+.ama-dablam-section p{
+    font-size: 15px;
+}
+
+}
+
+
+/* =====================================
+   TREK INFO BAR (AMA STYLE FIX)
+===================================== */
+
+.trek-info-bar{
+    background:#4b4b4b;
+    color:white;
+    padding:20px 0;
+    border-bottom:4px solid #ff2b7a;
+}
+
+.trek-info-bar h2{
+    font-size:30px;
+    margin:0;
+}
+
+.trek-info-bar h5{
+    font-size:14px;
+    margin:0;
+}
+
+.trek-info-bar .book-btn{
+    background:#ffb400;
+    color:black;
+    border:none;
+}
+
+.trek-info-bar .book-btn:hover{
+    background:white;
+    color:black;
+}
+
+
+/* =====================================
+   TAB FIX (IMPORTANT)
+===================================== */
+
+.tabs{
+    display:flex;
+    gap:20px;
+    border-bottom:2px solid #eee;
+    margin-bottom:30px;
+}
+
+.tab-link{
+    background:none;
+    border:none;
+    font-size:15px;
+    font-weight:600;
+    padding:12px 0;
+    cursor:pointer;
+    color:#666;
+    position:relative;
+    transition:0.3s;
+}
+
+.tab-link.active{
+    color:#000;
+}
+
+.tab-link.active::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-2px;
+    width:100%;
+    height:3px;
+    background:#f5a623;
+}
+
+
+/* =====================================
+   CONTENT SECTIONS
+===================================== */
+
+.content-section{
+    line-height:1.8;
+    font-size:15px;
+    color:#444;
+}
+
+.content-section h2{
+    font-size:26px;
+    margin-bottom:15px;
+    font-weight:700;
+}
+
+/* ya bata langtang range ko lagi css */
+
+/* =====================================
+   TAMANG HERITAGE HERO SECTION
+===================================== */
+
+.tamang-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/tamang_heritage.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.tamang-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.tamang-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.tamang-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* HERO TEXT */
+
+.tamang-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.tamang-section p{
+    max-width: 800px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media(max-width:768px){
+
+.tamang-section h1{
+    font-size: 36px;
+}
+
+.tamang-section p{
+    font-size: 15px;
+}
+
+}
+
+/* =====================================
+   LANGTANG VALLEY TREK WITH GANJA LA PASS
+   (ONLY ADD THIS)
+===================================== */
+
+/* HERO SECTION */
+.langtang-ganjala-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/langtang_ganjala_trek.webp") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.langtang-ganjala-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.langtang-ganjala-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.langtang-ganjala-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* HERO TEXT */
+.langtang-ganjala-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.langtang-ganjala-section p{
+    max-width: 850px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* INFO BAR BUTTON */
+.trek-info-bar .book-btn{
+    background: #ff6b00;
+    color: white;
+    border: none;
+}
+
+.trek-info-bar .book-btn:hover{
+    background: white;
+    color: black;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .langtang-ganjala-section{
+        height: 70vh;
+    }
+
+    .langtang-ganjala-section h1{
+        font-size: 36px;
+    }
+
+    .langtang-ganjala-section p{
+        font-size: 15px;
+    }
+}
+
+/* =====================================
+   LANGTANG VALLEY TREK HERO SECTION
+===================================== */
+
+.langtang-valley-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/langtang_valley.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.langtang-valley-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.langtang-valley-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.langtang-valley-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.langtang-valley-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.langtang-valley-section p{
+    max-width: 850px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+@media(max-width:768px){
+    .langtang-valley-section h1{
+        font-size: 36px;
+    }
+
+    .langtang-valley-section p{
+        font-size: 15px;
+    }
+}
+
+/* =====================================
+   LANGTANG VALLEY TREK HERO SECTION
+===================================== */
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/gosainkunda.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.hero-section .container.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hero-section h1 {
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.hero-section p {
+    max-width: 850px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+@media(max-width: 768px) {
+    .hero-section h1 {
+        font-size: 36px;
+    }
+
+    .hero-section p {
+        font-size: 15px;
+    }
+}
+
+
+/* =====================================
+   HELAMBU TREK HERO SECTION
+===================================== */
+
+.helambu-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/helambu.webp") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.helambu-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.helambu-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.helambu-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.helambu-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.helambu-section p{
+    max-width: 850px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+@media(max-width:768px){
+    .helambu-section h1{
+        font-size: 36px;
+    }
+
+    .helambu-section p{
+        font-size: 15px;
+    }
+}
+
+/* =====================================
+   KANCHENJUNGA TREK HERO SECTION
+===================================== */
+
+.kanchenjunga-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/kanchenjunga.webp") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.kanchenjunga-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.kanchenjunga-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.kanchenjunga-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.kanchenjunga-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.kanchenjunga-section p{
+    max-width: 850px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+@media(max-width:768px){
+    .kanchenjunga-section h1{
+        font-size: 36px;
+    }
+
+    .kanchenjunga-section p{
+        font-size: 15px;
+    }
+}
+
+/* =====================================
+   LOWER DOLPO TREK HERO SECTION
+===================================== */
+
+.lower-dolpo-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/lower_dolpo.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lower-dolpo-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.lower-dolpo-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.lower-dolpo-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.lower-dolpo-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.lower-dolpo-section p{
+    max-width: 850px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+@media(max-width:768px){
+    .lower-dolpo-section h1{
+        font-size: 36px;
+    }
+
+    .lower-dolpo-section p{
+        font-size: 15px;
+    }
+}
+
+/* ===============================
+   UPPER DOLPO TREK HERO SECTION
+================================ */
+
+.upper-dolpo-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/upperdolpo.webp") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.upper-dolpo-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.upper-dolpo-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.upper-dolpo-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* HERO TEXT */
+
+.upper-dolpo-section h1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.upper-dolpo-section p{
+    max-width: 800px;
+    margin: 20px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media(max-width:768px){
+    .upper-dolpo-section{
+        height: 70vh;
+    }
+
+    .upper-dolpo-section h1{
+        font-size: 36px;
+    }
+
+    .upper-dolpo-section p{
+        font-size: 15px;
+    }
+}
+
+/* ===============================
+TSUM VALLEY TREK HERO SECTION
+================================ */
+
+.tsum-valley-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/tsumvalley.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.tsum-valley-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.tsum-valley-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.tsum-valley-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.narphu-valley-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/narphu.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.narphu-valley-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.narphu-valley-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.narphu-valley-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===============================
+MANASLU CIRCUIT TREK HERO SECTION
+================================ */
+
+.manaslu-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/manaslu.webp") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.manaslu-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.manaslu-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.manaslu-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+ /* ===============================
+UPPER MUSTANG TREK HERO SECTION
+================================ */
+
+.upper-mustang-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../Images/upper_mustang.webp") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.upper-mustang-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.upper-mustang-section .container{
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.upper-mustang-section .container.show{
+    opacity: 1;
+    transform: translateY(0);
+}

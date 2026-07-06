@@ -1,0 +1,412 @@
+/* Google Font */
+
+body{
+font-family: 'Poppins', sans-serif;
+margin:0;
+padding:0;
+background:#f1f5f9;
+overflow-x:hidden;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.custom-navbar{
+background:rgba(15,23,42,0.6);
+backdrop-filter:blur(12px);
+transition:all 0.4s ease;
+}
+
+.custom-navbar .nav-link{
+color:white;
+font-weight:500;
+letter-spacing:0.5px;
+transition:0.3s;
+}
+
+.custom-navbar .nav-link:hover{
+color:#38bdf8;
+}
+
+/* Navbar scroll effect */
+
+.navbar.scrolled{
+background:#0f172a;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+
+/* ================= DROPDOWN ================= */
+
+.dropdown-menu{
+border:none;
+border-radius:12px;
+padding:10px 0;
+box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+
+.dropdown-item{
+padding:10px 20px;
+font-size:14px;
+transition:0.3s;
+}
+
+.dropdown-item:hover{
+background:linear-gradient(135deg,#38bdf8,#0ea5e9);
+color:white;
+}
+
+
+/* ================= HERO SECTION ================= */
+
+
+.hero-section{
+    width:100%;
+    height:100vh;   
+
+    background-image:url("../images/background.jpg");
+    background-size:cover;        /* FULL COVER */
+    background-position:center;   /* center मा राख्छ */
+    background-repeat:no-repeat;
+
+    position:relative;
+
+    display:flex;
+    align-items:center;
+}
+
+
+
+/* Dark overlay */
+.hero-section::before{
+
+content:"";
+position:absolute;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,0.45);
+
+}
+
+/* Text */
+
+.hero-section .container{
+position:relative;
+z-index:2;
+max-width:1200px;
+}
+
+
+.hero-section h1{
+font-size:3.6rem;
+font-weight:700;
+letter-spacing:1px;
+}
+
+.hero-section p{
+font-size:1.2rem;
+opacity:0.9;
+}
+
+/* Hero button */
+
+.hero-section .btn{
+
+background: linear-gradient(135deg, #11998e, #38ef7d);
+
+border:none;
+
+padding:13px 30px;
+
+border-radius:35px;
+
+font-weight:500;
+
+transition:0.4s;
+
+}
+
+.hero-section .btn:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+
+}
+
+
+/* ================= PACKAGES SECTION ================= */
+
+.packages{
+
+background:white;
+
+border-radius:20px;
+
+margin-top:-70px;
+
+padding-top:80px;
+
+box-shadow:0 15px 40px rgba(0,0,0,0.08);
+
+}
+
+.packages h2{
+font-weight:700;
+color:#0f172a;
+}
+
+
+/* ================= CARD DESIGN ================= */
+
+.card{
+
+border:none;
+
+border-radius:18px;
+
+overflow:hidden;
+
+transition:all 0.4s ease;
+
+background:white;
+
+}
+
+.card img{
+
+height:230px;
+
+object-fit:cover;
+
+transition:0.5s;
+
+}
+
+/* Image zoom */
+
+.card:hover img{
+transform:scale(1.08);
+}
+
+/* Card hover */
+
+.card:hover{
+
+transform:translateY(-12px);
+
+box-shadow:0 20px 50px rgba(0,0,0,0.25);
+
+}
+
+.card-body{
+padding:20px;
+}
+
+/* Title */
+
+.card-title{
+font-weight:600;
+font-size:18px;
+color:#0f172a;
+}
+
+/* Description */
+
+.card-text{
+font-size:14px;
+color:#555;
+}
+
+/* Button */
+
+.card .btn{
+
+background: linear-gradient(135deg,#667eea,#764ba2);
+
+border:none;
+
+border-radius:30px;
+
+padding:9px 22px;
+
+font-size:14px;
+
+color:white;
+
+position:relative;
+
+overflow:hidden;
+
+transition:0.4s ease;
+
+}
+
+/* Hover Effect */
+
+.card .btn:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+
+}
+
+
+
+/* Shine Animation */
+
+.card .btn::after{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-100%;
+
+width:100%;
+
+height:100%;
+
+background:linear-gradient(
+120deg,
+transparent,
+rgba(255,255,255,0.4),
+transparent
+);
+
+transition:0.5s;
+
+}
+
+.card .btn:hover::after{
+
+left:100%;
+
+}
+
+
+
+
+/* ================= FOOTER ================= */
+
+.footer-section{
+
+background:linear-gradient(135deg,#0f172a,#1e293b);
+
+color:white;
+
+}
+
+.footer-section h5{
+font-weight:600;
+margin-bottom:15px;
+}
+
+.footer-section a{
+color:#cbd5f5;
+text-decoration:none;
+transition:0.3s;
+}
+
+.footer-section a:hover{
+color:#38bdf8;
+}
+
+
+/* Social icons */
+
+.social-icon{
+font-size:22px;
+color:white;
+transition:0.3s;
+}
+
+.social-icon:hover{
+color:#38bdf8;
+transform:scale(1.2);
+}
+
+
+/* Footer line */
+
+.footer-section hr{
+border-color:#334155;
+}
+
+
+/* ================= SCROLL ANIMATION ================= */
+
+.reveal{
+opacity:0;
+transform:translateY(60px);
+transition:all 0.8s ease;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media(max-width:992px){
+
+.hero-section h1{
+font-size:2.6rem;
+}
+
+}
+
+
+@media(max-width:768px){
+
+.hero-section{
+height:70vh;
+}
+
+.hero-section h1{
+font-size:2.2rem;
+}
+
+.hero-section p{
+font-size:1rem;
+}
+
+.card img{
+height:180px;
+}
+
+}
+
+.animated-title{
+
+font-weight:700;
+
+color:#0f172a;
+
+animation:fadeUp 1.2s ease-in-out;
+
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}

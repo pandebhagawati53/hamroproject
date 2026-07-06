@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Nepal Travel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="assets/css/annapurna_details_places.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="home.html">
+            <img src="assets/Images/logo.png" alt="Nepal Travel Logo" height="45">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+         <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+
+            <ul class="navbar-nav gap-4 text-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">HOME</a>
+                </li>
+
+                <!-- TREK DROPDOWN -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link d-flex align-items-center gap-1" href="#">
+                        TREK <span class="chevron"></span>
+                    </a>
+
+                    <ul class="dropdown-menu">
+
+                        <!-- Annapurna -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="annapurna.html">
+                                Annapurna Range <span class="submenu-arrow"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="anna1.html">Annapurna base camp trek</a></li>
+                                <li><a class="dropdown-item" href="gorepani.html">Ghorepani Poonhill Trek</a></li>
+                                <li><a class="dropdown-item" href="anna3.html">Annapurna Discovery Trek</a></li>
+                                <li><a class="dropdown-item" href="anna_circuit.html">Annapurna circuit trek</a></li>
+                                <li><a class="dropdown-item" href="anna_half_circuit.html">Annapurna half circuit trek</a></li>
+                                <li><a class="dropdown-item" href="anna-luxury.html">Annapurna luxury trek</a></li>
+                                <li><a class="dropdown-item" href="jomsom-muktinath.html">Jomsom Muktinath trek</a></li>
+                                <li><a class="dropdown-item" href="mardi-himal.html">Mardi Himal trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Everest -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="everest.html">
+                                Everest Range <span class="submenu-arrow"></span>
+                            </a>
+                           <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="everest1.html">Everest circuit & The Chola & Kalapattar</a></li>
+                                <li><a class="dropdown-item" href="everest2.html">Everest base camp trek</a></li>
+                                <li><a class="dropdown-item" href="everest3.html">Everest High Passes Trek</a></li>
+                                <li><a class="dropdown-item" href="everest4.html">Gokyo and the Renjola Trek</a></li>
+                                <li><a class="dropdown-item" href="everest5.html">Everest and Gokyo Ri Trek</a></li>
+                                <li><a class="dropdown-item" href="everest6.html">Everest trek</a></li>
+                                <li><a class="dropdown-item" href="everest7.html">Amadablam basecamp trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Langtang -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="langtang.html">
+                                Langtang Range <span class="submenu-arrow"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="langtang1.html">Tamang heritage trek</a></li>
+                                <li><a class="dropdown-item" href="langtang2.html">Langtang Valley Trek with Ganja la Pass</a></li>
+                                <li><a class="dropdown-item" href="langtang3.html">Langtang valley trek</a></li>
+                                <li><a class="dropdown-item" href="langtang4.html">Langtang, Gosainkunda and Helambu Trek</a></li>
+                                <li><a class="dropdown-item" href="langtang5.html">Helambu trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Other -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="others.html">
+                                Other <span class="submenu-arrow"></span>
+                            </a>
+                             <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="other1.html">Kanchanjunga trek</a></li>
+                                <li><a class="dropdown-item" href="other3.html">Upper Dolpo trek</a></li>
+                                <li><a class="dropdown-item" href="other2.html">Lower Dolpo trek</a></li>
+                                <li><a class="dropdown-item" href="other4.html">Tsum Valley trek</a></li>
+                                <li><a class="dropdown-item" href="other5.html">Narphu Valley trek</a></li>
+                                <li><a class="dropdown-item" href="other6.html">Manaslu trek</a></li>
+                                <li><a class="dropdown-item" href="other7.html">Upper Mustang trek</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </li>
+
+             <!-- TOUR DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        TOUR <span class="chevron"></span>
+    </a>
+
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Bardia Jungle Safari Tour</a></li>
+        <li><a class="dropdown-item" href="#">Buddhist Cultural Tour</a></li>
+        <li><a class="dropdown-item" href="#">Chitwan Jungle Safari Tour</a></li>
+        <li><a class="dropdown-item" href="#">Highlights of Kathmandu and Pokhara</a></li>
+        <li><a class="dropdown-item" href="#">Nepal's Golden Triangle Tour</a></li>
+    </ul>
+</li>
+
+               <!-- PACKAGES DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        PACKAGES <span class="chevron"></span>
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#popular-packages">Everest Base Camp Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Annapurna Circuit Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Pokhara Adventure & Lakes</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Chitwan Jungle Safari</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Lumbini Pilgrimage Tour</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Bandipur & Tanahun Hills</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Ilam Tea Gardens Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Kathmandu & Patan Durbar Squares</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Rara & Gosaikunda Lakes</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Upper Mustang Trek</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#travel-guides">TRAVEL GUIDE</a>
+                </li>
+
+               <!-- ABOUT DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        ABOUT <span class="chevron"></span>
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#about-us">About Us</a></li>
+        <li><a class="dropdown-item" href="#about-nepal">About Nepal</a></li>
+        <li><a class="dropdown-item" href="#terms-conditions">Terms & Conditions</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">CONTACT US</a>
+                </li>
+
+                <!-- LOGOUT -->
+<li class="nav-item">
+    <a class="nav-link text-white" href="index.html">LOGOUT</a>
+</li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- UPPER MUSTANG TREK HERO SECTION -->
+
+<section class="upper-mustang-section d-flex align-items-center justify-content-center text-center">
+
+    <div class="upper-mustang-overlay"></div>
+
+    <div class="container position-relative text-white">
+        
+        <h1 class="display-4 fw-bold">
+            Upper Mustang Trek
+        </h1>
+
+        <p class="lead mt-3">
+            The Upper Mustang Trek is one of Nepal’s most unique and restricted trekking routes, located in the trans-Himalayan region north of the Annapurna range. Often called the “Last Forbidden Kingdom of Nepal,” this trek takes you into the ancient walled city of Lo Manthang.
+
+            The landscape here is completely different from other Himalayan treks — dry, desert-like terrain with dramatic cliffs, deep canyons, and colorful rock formations. The region is strongly influenced by Tibetan culture, traditions, and ancient Buddhist monasteries.
+
+            This trek offers a rare opportunity to explore centuries-old caves, royal palaces, and untouched villages that preserve their ancient lifestyle. The journey is culturally rich and visually stunning.
+
+            Ideal for cultural explorers and adventure seekers, the Upper Mustang Trek provides a magical experience in one of Nepal’s most mysterious and preserved regions.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- BREADCRUMB BOX (UPPER MUSTANG TREK) -->
+
+<div class="breadcrumb-box">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item">
+                    <a href="home.html" class="text-decoration-none">Home</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="others.html" class="text-decoration-none">Others Range</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    Upper Mustang Trek
+                </li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+<!-- TREK INFO BAR (MANASLU CIRCUIT TREK) -->
+
+<section class="trek-info-bar">
+    <div class="container">
+        <div class="row align-items-center text-center text-md-start">
+
+            <div class="col-md-3">
+                <p class="small-title">Best Season</p>
+                <h5>March – May<br>September – November</h5>
+            </div>
+
+            <div class="col-md-2">
+                <h2>14–18</h2>
+                <p>Days</p>
+            </div>
+
+            <div class="col-md-3 text-md-center">
+                <a href="assets/pdf/manaslu-circuit-trek.pdf" 
+                   class="btn btn-outline-light" 
+                   target="_blank">
+                    DOWNLOAD PDF
+                </a>
+            </div>
+
+            <div class="col-md-3 text-md-end">
+                <a href="#booking" class="btn book-btn">BOOK NOW</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<br><br>
+
+<main class="container">
+
+    <div class="tabs">
+
+        <button class="tab-link active" data-tab="overview">OVERVIEW</button>
+
+        <button class="tab-link" data-tab="itinerary">ITINERARY</button>
+
+        <button class="tab-link" data-tab="inclusions">INCLUSIONS</button>
+
+    </div>
+
+    <!-- OVERVIEW SECTION -->
+    <section id="overview" class="content-section">
+        <h2>Overview</h2>
+
+       <p>
+The Upper Mustang Trek is one of Nepal’s most unique and restricted trekking experiences, located in the trans-Himalayan region north of the Annapurna range. Often called the “Last Forbidden Kingdom of Nepal,” this trek leads you into the ancient walled city of Lo Manthang, where Tibetan-influenced culture has remained preserved for centuries.
+
+Unlike most Himalayan treks, Upper Mustang features a dramatic desert-like landscape with red cliffs, deep canyons, and wind-swept valleys. The region lies in the rain-shadow of the Himalayas, making it one of the best trekking areas even during the monsoon season.
+
+The trail passes through ancient cave dwellings, centuries-old monasteries, and traditional villages where local people still follow a lifestyle closely connected to Tibetan Buddhism. Prayer flags, chortens, and mani walls are common throughout the journey.
+
+A major highlight of the trek is exploring Lo Manthang, the historic capital of Mustang, along with visits to sacred sites like monasteries, royal palaces, and hidden sky caves.
+
+This trek is moderately challenging and requires a special restricted area permit, but it is less physically demanding compared to high-pass treks like Manaslu or Everest.
+
+Overall, the Upper Mustang Trek offers a rare combination of cultural depth, ancient history, and surreal Himalayan desert landscapes, making it one of Nepal’s most extraordinary trekking adventures.
+</p>
+
+    </section>
+
+</main>
+
+<section id="itinerary" class="itinerary-section">
+    <h2>Itinerary</h2>
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 1: Arrival in Kathmandu (1,400m)</h5>
+    <p>
+        Arrival at Tribhuvan International Airport, meet our representative and transfer to hotel in Kathmandu. 
+        Trek briefing, permit arrangement for Upper Mustang Restricted Area, and preparation for the journey. 
+        Overnight stay in Kathmandu.
+    </p>
+</div>
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 2: Fly to Pokhara / Preparation Day</h5>
+    <p>
+        Morning flight to Pokhara or drive depending on package. 
+        Free time to explore lakeside Pokhara and prepare for the flight to Jomsom. 
+        Enjoy views of Annapurna and Machhapuchhre. Overnight stay in Pokhara.
+    </p>
+</div>
+
+<!-- DAY 3 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 3: Fly to Jomsom and Trek to Kagbeni (2,810m)</h5>
+    <p>
+        Early morning scenic flight to Jomsom with views of Dhaulagiri and Nilgiri. 
+        Start trek through Kali Gandaki valley to Kagbeni, the gateway to Upper Mustang. 
+        Explore ancient village and monastery. Overnight stay in Kagbeni.
+    </p>
+</div>
+
+<!-- DAY 4 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 4: Trek from Kagbeni to Chele (3,050m)</h5>
+    <p>
+        Enter restricted Upper Mustang region after permit check. 
+        Trek through desert-like landscapes, canyon trails, and river crossings. 
+        Pass Tangbe and Chhusang villages before reaching Chele. Overnight stay in Chele.
+    </p>
+</div>
+
+<!-- DAY 5 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 5: Trek from Chele to Syanboche (3,800m)</h5>
+    <p>
+        Challenging ascent through steep cliffs, dry landscapes, and narrow gorges. 
+        Cross Taklam La Pass and Dajori La Pass with stunning views of Mustang valleys. 
+        Reach Syanboche village surrounded by red cliffs and Himalayan desert scenery. Overnight stay in Syanboche.
+    </p>
+</div>
+
+
+
+
+<!-- DAY 6 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 6: Trek from Syanboche to Ghami (3,520m)</h5>
+    <p>
+        The trail continues through dry Himalayan desert landscapes with deep canyons and red cliffs. 
+        Cross Yamda La Pass and enjoy panoramic views of Mustang valley. 
+        Ghami is one of the largest traditional villages in Upper Mustang, known for ancient mani walls. Overnight stay in Ghami.
+    </p>
+</div>
+
+<!-- DAY 7 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 7: Trek from Ghami to Tsarang (3,560m)</h5>
+    <p>
+        Walk through arid landscapes, barley fields, and long mani walls. 
+        Cross Tsarang La Pass and descend into Tsarang village. 
+        Visit ancient monastery and old royal palace. Overnight stay in Tsarang.
+    </p>
+</div>
+
+<!-- DAY 8 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 8: Trek to Lo Manthang (3,840m)</h5>
+    <p>
+        Today is a highlight of the trek as you enter Lo Manthang, the ancient walled capital of Upper Mustang. 
+        The trail offers stunning views of Nilgiri, Tilicho, and Mustang plateau. 
+        Explore royal palace surroundings and traditional Tibetan-style settlements. Overnight stay in Lo Manthang.
+    </p>
+</div>
+
+<!-- DAY 9 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 9: Exploration Day in Lo Manthang</h5>
+    <p>
+        Full day exploration of Lo Manthang including ancient monasteries (Thubchen, Jampa), 
+        royal palace, and local Tibetan culture. 
+        Optional visit to Chhoser cave and surrounding villages. Overnight stay in Lo Manthang.
+    </p>
+</div>
+
+<!-- DAY 10 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 10: Chhoser Cave Exploration</h5>
+    <p>
+        Visit ancient sky caves, meditation caves, and hidden settlements near Tibetan border. 
+        Learn about ancient Mustang civilization and Buddhist heritage. Return to Lo Manthang. Overnight stay.
+    </p>
+</div>
+
+
+<!-- DAY 11 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 11: Trek from Lo Manthang to Dhakmar</h5>
+    <p>
+        Start return journey through alternative scenic route. 
+        Pass Ghar Gompa, one of the oldest monasteries in the region. 
+        Reach Dhakmar village surrounded by dramatic red cliffs. Overnight stay.
+    </p>
+</div>
+
+<!-- DAY 12 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 12: Trek from Dhakmar to Ghiling</h5>
+    <p>
+        Descend through windy valleys and desert terrain. 
+        Enjoy views of Nilgiri and Mustang landscapes. 
+        Arrive at Ghiling village. Overnight stay.
+    </p>
+</div>
+
+<!-- DAY 13 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 13: Trek to Kagbeni</h5>
+    <p>
+        Gradual descent back toward lower Mustang region. 
+        Exit restricted area checkpoint and return to Kagbeni. 
+        Experience greener landscapes again. Overnight stay in Kagbeni.
+    </p>
+</div>
+
+<!-- DAY 14 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 14: Return to Kathmandu</h5>
+    <p>
+        Early morning flight from Jomsom to Pokhara and then to Kathmandu. 
+        End of Upper Mustang Trek with unforgettable Himalayan desert memories. Overnight stay or departure.
+    </p>
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+ <!-- INCLUSIONS SECTION START -->
+
+<section id="inclusions" class="inclusions-section py-5">
+    <div class="container">
+        <h2 class="mb-4 text-center">Package Inclusions</h2>
+
+        <!-- Airport Transfers -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">✈️</div>
+            <div class="inclusion-details">
+                <h4>Airport Transfers</h4>
+                <ul>
+                    <li>Airport pickup and drop-off at Kathmandu (Tribhuvan International Airport)</li>
+                    <li>Private vehicle transfers between airport and hotel in Kathmandu</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Ground Transport -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">🛻</div>
+            <div class="inclusion-details">
+                <h4>Ground Transportation</h4>
+                <ul>
+                    <li>Kathmandu – Machha Khola – Dharapani – Kathmandu by local bus/jeep or private vehicle (as per package)</li>
+                    <li>All required ground transportation as per itinerary</li>
+                    <li>Local transfers to trek starting and ending points</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Accommodation -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">🏨</div>
+            <div class="inclusion-details">
+                <h4>Accommodation</h4>
+                <ul>
+                    <li>2–3 nights hotel stay in Kathmandu with breakfast</li>
+                    <li>Teahouse accommodation during the Manaslu Circuit trek</li>
+                    <li>Twin-sharing basis in basic but comfortable mountain lodges</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Meals -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">🍽️</div>
+            <div class="inclusion-details">
+                <h4>Meals</h4>
+                <ul>
+                    <li>Daily breakfast in Kathmandu</li>
+                    <li>Full board meals (Breakfast, Lunch, Dinner) during trekking days</li>
+                    <li>Hygienic freshly prepared local meals in teahouses</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Guide & Porter -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">🧭</div>
+            <div class="inclusion-details">
+                <h4>Guide & Porter</h4>
+                <ul>
+                    <li>Experienced and licensed English-speaking trekking guide</li>
+                    <li>Porter service (1 porter for every 2 trekkers)</li>
+                    <li>All staff wages, insurance, food, and accommodation included</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Permits -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">📜</div>
+            <div class="inclusion-details">
+                <h4>Permits</h4>
+                <ul>
+                    <li>Manaslu Restricted Area Permit (MRAP)</li>
+                    <li>Manaslu Conservation Area Permit (MCAP)</li>
+                    <li>Annapurna Conservation Area Permit (ACAP)</li>
+                    <li>All government taxes and official charges included</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Safety & Support -->
+        <div class="inclusion-row d-flex align-items-start mb-4">
+            <div class="inclusion-icon fs-2 me-3">🩺</div>
+            <div class="inclusion-details">
+                <h4>Safety & Support</h4>
+                <ul>
+                    <li>Pre-trek briefing and safety orientation</li>
+                    <li>Basic first aid kit carried by guide</li>
+                    <li>24/7 emergency support during the trek</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- INCLUSIONS SECTION END -->
+
+ 
+</main>
+
+<!-- FOOTER -->
+<footer class="footer-section py-4">
+    <div class="container">
+        <div class="row text-center text-md-start">
+
+            <!-- Navigation Links -->
+            <div class="col-md-4 mb-3">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-md-4 mb-3">
+                <h5>Contact</h5>
+                <p class="mb-1"><i class="bi bi-envelope-fill"></i> info@nepaltravels.com</p>
+                <p class="mb-1"><i class="bi bi-telephone-fill"></i> +977-9841708209, +977-9841255236</p>
+                <p class="mb-0">Saraswatinagar, Boudha-6, Kathmandu</p>
+            </div>
+
+            <!-- Social Media -->
+            <div class="col-md-4 mb-3">
+                <h5>Follow Us</h5>
+                <div class="d-flex justify-content-center justify-content-md-start gap-3">
+                    <a href="https://facebook.com" target="_blank" class="social-icon"><i class="bi bi-facebook"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://youtube.com" target="_blank" class="social-icon"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="text-center mt-2" style="font-size: 14px;">
+            &copy; 2023 Nepal Travels. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap Icons (for social icons) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+// ===============================
+// NAVBAR SCROLL EFFECT
+// ===============================
+window.addEventListener("scroll", function () {
+    const nav = document.querySelector(".navbar");
+
+    if (window.scrollY > 50) {
+        nav.classList.add("scrolled");
+    } else {
+        nav.classList.remove("scrolled");
+    }
+
+    revealOnScroll();
+});
+
+
+// ===============================
+// HERO ANIMATION
+// ===============================
+document.addEventListener("DOMContentLoaded", function () {
+
+const heroSections = document.querySelectorAll(
+    ".annapurna-section .container, " +
+    ".everest-basecamp-section .container, " +
+    ".ghorepani-section .container, " +
+    ".annapurna-discovery-section .container, " +
+    ".annapurna-circuit-section .container, " +
+    ".annapurna-half-circuit-section .container, " +
+    ".annapurna-luxury-section .container, " +
+    ".jomsom-muktinath-section .container, " +
+    ".mardi-himal-section .container, " +
+    ".kanchenjunga-section .container, " +
+    ".upper-dolpo-section .container, " +
+    ".lower-dolpo-section .container, " +
+    ".tsum-valley-section .container, " +
+    ".narphu-valley-section .container, " +
+    ".manaslu-section .container, " +
+    ".upper-mustang-section .container"
+);
+
+    function showHero() {
+        heroSections.forEach(section => {
+            if (!section) return;
+
+            const windowHeight = window.innerHeight;
+            const elementTop = section.getBoundingClientRect().top;
+
+            if (elementTop < windowHeight - 100) {
+                section.classList.add("show");
+            }
+        });
+    }
+
+    window.addEventListener("scroll", showHero);
+    showHero();
+});
+
+
+// ===============================
+// TAB SYSTEM (Overview / Itinerary / Inclusions)
+// ===============================
+document.addEventListener("DOMContentLoaded", function () {
+
+    const tabs = document.querySelectorAll(".tab-link");
+const sections = document.querySelectorAll("#overview, #itinerary, #inclusions");
+
+    if (tabs.length > 0) {
+
+        tabs.forEach(tab => {
+
+            tab.addEventListener("click", function () {
+
+                tabs.forEach(btn => btn.classList.remove("active"));
+                this.classList.add("active");
+
+                sections.forEach(sec => {
+                    sec.style.display = "none";
+                });
+
+                const target = document.getElementById(this.dataset.tab);
+                if (target) {
+                    target.style.display = "block";
+                }
+
+            });
+        });
+
+        sections.forEach((sec, index) => {
+            sec.style.display = index === 0 ? "block" : "none";
+        });
+    }
+
+});
+
+
+// ===============================
+// SCROLL REVEAL EFFECT
+// ===============================
+function revealOnScroll() {
+    const reveals = document.querySelectorAll(".reveal");
+
+    reveals.forEach(element => {
+
+        const windowHeight = window.innerHeight;
+        const elementTop = element.getBoundingClientRect().top;
+
+        if (elementTop < windowHeight - 80) {
+            element.classList.add("active");
+        }
+    });
+}
+
+document.addEventListener("DOMContentLoaded", revealOnScroll);
+
+</script>
+
+</body>
+</html>

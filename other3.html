@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Nepal Travel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="assets/css/annapurna_details_places.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="home.html">
+            <img src="assets/Images/logo.png" alt="Nepal Travel Logo" height="45">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+         <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+
+            <ul class="navbar-nav gap-4 text-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">HOME</a>
+                </li>
+
+                <!-- TREK DROPDOWN -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link d-flex align-items-center gap-1" href="#">
+                        TREK <span class="chevron"></span>
+                    </a>
+
+                    <ul class="dropdown-menu">
+
+                        <!-- Annapurna -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="annapurna.html">
+                                Annapurna Range <span class="submenu-arrow"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="anna1.html">Annapurna base camp trek</a></li>
+                                <li><a class="dropdown-item" href="gorepani.html">Ghorepani Poonhill Trek</a></li>
+                                <li><a class="dropdown-item" href="anna3.html">Annapurna Discovery Trek</a></li>
+                                <li><a class="dropdown-item" href="anna_circuit.html">Annapurna circuit trek</a></li>
+                                <li><a class="dropdown-item" href="anna_half_circuit.html">Annapurna half circuit trek</a></li>
+                                <li><a class="dropdown-item" href="anna-luxury.html">Annapurna luxury trek</a></li>
+                                <li><a class="dropdown-item" href="jomsom-muktinath.html">Jomsom Muktinath trek</a></li>
+                                <li><a class="dropdown-item" href="mardi-himal.html">Mardi Himal trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Everest -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="everest.html">
+                                Everest Range <span class="submenu-arrow"></span>
+                            </a>
+                           <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="everest1.html">Everest circuit & The Chola & Kalapattar</a></li>
+                                <li><a class="dropdown-item" href="everest2.html">Everest base camp trek</a></li>
+                                <li><a class="dropdown-item" href="everest3.html">Everest High Passes Trek</a></li>
+                                <li><a class="dropdown-item" href="everest4.html">Gokyo and the Renjola Trek</a></li>
+                                <li><a class="dropdown-item" href="everest5.html">Everest and Gokyo Ri Trek</a></li>
+                                <li><a class="dropdown-item" href="everest6.html">Everest trek</a></li>
+                                <li><a class="dropdown-item" href="everest7.html">Amadablam basecamp trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Langtang -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="langtang.html">
+                                Langtang Range <span class="submenu-arrow"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="langtang1.html">Tamang heritage trek</a></li>
+                                <li><a class="dropdown-item" href="langtang2.html">Langtang Valley Trek with Ganja la Pass</a></li>
+                                <li><a class="dropdown-item" href="langtang3.html">Langtang valley trek</a></li>
+                                <li><a class="dropdown-item" href="langtang4.html">Langtang, Gosainkunda and Helambu Trek</a></li>
+                                <li><a class="dropdown-item" href="langtang5.html">Helambu trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Other -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="others.html">
+                                Other <span class="submenu-arrow"></span>
+                            </a>
+                           <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="other1.html">Kanchanjunga trek</a></li>
+                                <li><a class="dropdown-item" href="other3.html">Upper Dolpo trek</a></li>
+                                <li><a class="dropdown-item" href="other2.html">Lower Dolpo trek</a></li>
+                                <li><a class="dropdown-item" href="other4.html">Tsum Valley trek</a></li>
+                                <li><a class="dropdown-item" href="other5.html">Narphu Valley trek</a></li>
+                                <li><a class="dropdown-item" href="other6.html">Manaslu trek</a></li>
+                                <li><a class="dropdown-item" href="other7.html">Upper Mustang trek</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </li>
+
+             <!-- TOUR DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        TOUR <span class="chevron"></span>
+    </a>
+
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Bardia Jungle Safari Tour</a></li>
+        <li><a class="dropdown-item" href="#">Buddhist Cultural Tour</a></li>
+        <li><a class="dropdown-item" href="#">Chitwan Jungle Safari Tour</a></li>
+        <li><a class="dropdown-item" href="#">Highlights of Kathmandu and Pokhara</a></li>
+        <li><a class="dropdown-item" href="#">Nepal's Golden Triangle Tour</a></li>
+    </ul>
+</li>
+
+               <!-- PACKAGES DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        PACKAGES <span class="chevron"></span>
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#popular-packages">Everest Base Camp Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Annapurna Circuit Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Pokhara Adventure & Lakes</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Chitwan Jungle Safari</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Lumbini Pilgrimage Tour</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Bandipur & Tanahun Hills</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Ilam Tea Gardens Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Kathmandu & Patan Durbar Squares</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Rara & Gosaikunda Lakes</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Upper Mustang Trek</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#travel-guides">TRAVEL GUIDE</a>
+                </li>
+
+               <!-- ABOUT DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        ABOUT <span class="chevron"></span>
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#about-us">About Us</a></li>
+        <li><a class="dropdown-item" href="#about-nepal">About Nepal</a></li>
+        <li><a class="dropdown-item" href="#terms-conditions">Terms & Conditions</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">CONTACT US</a>
+                </li>
+
+                <!-- LOGOUT -->
+<li class="nav-item">
+    <a class="nav-link text-white" href="index.html">LOGOUT</a>
+</li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- UPPER DOLPO TREK HERO SECTION -->
+<section class="upper-dolpo-section d-flex align-items-center justify-content-center text-center">
+
+    <div class="upper-dolpo-overlay"></div>
+
+    <div class="container position-relative text-white">
+        
+        <h1 class="display-4 fw-bold">
+            Upper Dolpo Trek
+        </h1>
+
+        <p class="lead mt-3">
+            The Upper Dolpo Trek is one of the most remote and mystical trekking routes in the western Himalayas of Nepal, 
+            leading you through hidden valleys, barren landscapes, and ancient Tibetan-influenced settlements. 
+            This trek offers breathtaking views of snow-covered peaks, rugged terrain, and the stunning Shey Phoksundo Lake.
+
+            Along the journey, trekkers visit centuries-old monasteries, traditional villages, and sacred spiritual sites. 
+            Upper Dolpo is known for its preserved Tibetan culture, unique lifestyle, and rare wildlife, making it a truly untouched Himalayan region.
+
+            This trek is perfect for experienced adventurers seeking isolation, cultural depth, and a challenging high-altitude expedition far from modern civilization.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- BREADCRUMB BOX (UPPER DOLPO TREK) -->
+<div class="breadcrumb-box">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item">
+                    <a href="home.html" class="text-decoration-none">Home</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="others.html" class="text-decoration-none">Others Range</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    Upper Dolpo Trek
+                </li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+<!-- TREK INFO BAR (UPPER DOLPO TREK) -->
+<section class="trek-info-bar">
+    <div class="container">
+        <div class="row align-items-center text-center text-md-start">
+
+            <div class="col-md-3">
+                <p class="small-title">Best Season</p>
+                <h5>APRIL TO JUNE<br>SEPTEMBER TO OCTOBER</h5>
+            </div>
+
+            <div class="col-md-2">
+                <h2>24</h2>
+                <p>Days</p>
+            </div>
+
+            <div class="col-md-3 text-md-center">
+                <a href="assets/pdf/upper-dolpo-trek.pdf" 
+                   class="btn btn-outline-light" 
+                   target="_blank">
+                    DOWNLOAD PDF
+                </a>
+            </div>
+
+            <div class="col-md-3 text-md-end">
+                <a href="#" class="btn book-btn">BOOK NOW</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+  
+<br>
+<br>
+
+
+   <main class="container">
+        
+    <div class="tabs">
+
+        <button class="tab-link active" data-tab="overview">OVERVIEW</button>
+
+        <button class="tab-link" data-tab="itinerary">ITINERARY</button>
+
+        <button class="tab-link" data-tab="inclusions">INCLUSIONS</button>
+
+    </div>
+
+    <section id="overview" class="content-section">
+        <h2>Overview</h2>
+
+        <p>
+The Upper Dolpo Trek is one of the most remote and extraordinary trekking adventures in Nepal, taking you deep into the hidden regions of the western Himalayas. This trek offers breathtaking views of snow-capped peaks, vast barren landscapes, high mountain passes, and the stunning turquoise waters of Shey Phoksundo Lake.
+
+This journey leads trekkers into the mystical land of inner Dolpo, where ancient Tibetan culture is still preserved. Along the trail, you will pass through traditional villages, ancient monasteries like Shey Gompa, and sacred spiritual sites. The region is rich in unique culture, rare wildlife, and untouched natural beauty.
+
+Upper Dolpo is known for its high-altitude desert terrain, dramatic landscapes, and peaceful isolation far from modern civilization. The trek involves crossing challenging high passes and walking through remote trails, making it suitable for experienced trekkers seeking adventure and authenticity.
+
+Overall, the Upper Dolpo Trek offers a once-in-a-lifetime experience filled with cultural depth, spiritual richness, and raw Himalayan wilderness, making it one of Nepal’s most rewarding and unforgettable journeys.
+        </p>
+
+    </section>
+
+
+
+<section id="itinerary" class="itinerary-section">
+    <h2>Itinerary</h2>
+
+<!-- UPPER DOLPO TREK ITINERARY: DAYS 1-5 -->
+
+<!-- DAY 1 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 1: Arrival in Kathmandu (1,400m)</h5>
+    <p>
+        Welcome to Nepal! Upon arrival at Tribhuvan International Airport in Kathmandu, our representative will greet you and transfer you to your hotel. After check-in, take rest and prepare for the trek. In the evening, there will be a detailed briefing about the Upper Dolpo Trek. Overnight stay in Kathmandu.
+    </p>
+</div>
+
+<!-- DAY 2 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 2: Fly from Kathmandu to Nepalgunj (150m)</h5>
+    <p>
+        After breakfast, take a scenic flight to Nepalgunj, a city in western Nepal near the Indian border. This is a transit point for flights to Dolpo. Spend the rest of the day relaxing and preparing for the mountain flight. Overnight stay in Nepalgunj.
+    </p>
+</div>
+
+<!-- DAY 3 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 3: Fly from Nepalgunj to Juphal (2,500m) and Trek to Dunai (2,000m)</h5>
+    <p>
+        Take an early morning flight to Juphal with stunning views of the Himalayas. Upon arrival, begin your trek descending through local villages and terraced fields to reach Dunai, the administrative center of Dolpo. Overnight stay in Dunai.
+    </p>
+</div>
+
+<!-- DAY 4 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 4: Trek from Dunai to Chhepka (2,670m)</h5>
+    <p>
+        Start trekking along the Thuli Bheri River, passing through forests, suspension bridges, and small settlements. Enter Shey Phoksundo National Park and enjoy beautiful natural surroundings. Reach Chhepka, a small village surrounded by greenery. Overnight stay in Chhepka.
+    </p>
+</div>
+
+<!-- DAY 5 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 5: Trek from Chhepka to Jharana Hotel (3,170m)</h5>
+    <p>
+        Continue trekking through dense pine forests and narrow trails along cliffs. Enjoy views of waterfalls and rivers along the way. Reach Jharana Hotel, a scenic spot near a famous waterfall, offering stunning views of the surrounding landscape. Overnight stay at Jharana.
+    </p>
+</div>
+
+<!-- UPPER DOLPO TREK ITINERARY: DAYS 6-10 -->
+
+<!-- DAY 6 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 6: Trek from Jharana to Ringmo (3,750m)</h5>
+    <p>
+        Today’s trek takes you to one of the most beautiful highlights of Dolpo. After a short hike, you will witness the magnificent Phoksundo Waterfall, one of the highest in Nepal. Continue trekking to reach Ringmo village, located beside the stunning turquoise Phoksundo Lake. Overnight stay in Ringmo.
+    </p>
+</div>
+
+<!-- DAY 7 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 7: Acclimatization Day at Phoksundo Lake</h5>
+    <p>
+        Spend the day acclimatizing at the beautiful Phoksundo Lake. Explore Ringmo village, interact with locals, and visit nearby monasteries. You can also hike to viewpoints for panoramic views of the lake and surrounding peaks. Overnight stay in Ringmo.
+    </p>
+</div>
+
+<!-- DAY 8 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 8: Trek from Ringmo to Phoksundo Khola (3,600m)</h5>
+    <p>
+        Begin trekking along a narrow trail beside the lake with dramatic cliffside views. The trail offers breathtaking scenery as you walk above the turquoise waters. Descend towards Phoksundo Khola, passing through rugged terrain and remote landscapes. Overnight stay at Phoksundo Khola.
+    </p>
+</div>
+
+<!-- DAY 9 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 9: Trek from Phoksundo Khola to Phoksundo Bhanjyang (4,100m)</h5>
+    <p>
+        Trek through glacial valleys and rocky landscapes as you gradually gain altitude. The scenery becomes more barren and dramatic, showcasing the true beauty of Upper Dolpo. Reach Phoksundo Bhanjyang, a high-altitude campsite surrounded by mountains. Overnight stay at Phoksundo Bhanjyang.
+    </p>
+</div>
+
+<!-- DAY 10 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 10: Cross Kang La Pass (5,360m) and Trek to Shey Gompa (4,160m)</h5>
+    <p>
+        One of the most challenging and rewarding days of the trek. Start early to cross Kang La Pass, offering spectacular panoramic views of snow-capped peaks and vast valleys. Descend to reach the sacred Shey Gompa, an ancient monastery known as the spiritual heart of Dolpo. Overnight stay at Shey Gompa.
+    </p>
+</div>
+
+
+<!-- UPPER DOLPO TREK ITINERARY: DAYS 11-15 -->
+
+<!-- DAY 11 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 11: Acclimatization Day at Shey Gompa (4,160m)</h5>
+    <p>
+        Spend the day acclimatizing at Shey Gompa, one of the most sacred monasteries in Dolpo. Explore the monastery, interact with monks, and take short hikes around Crystal Mountain for stunning panoramic views. This rest day helps your body adjust to the high altitude. Overnight stay at Shey Gompa.
+    </p>
+</div>
+
+<!-- DAY 12 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 12: Trek from Shey Gompa to Namduna Gaun (4,800m) via Sela Pass (5,010m)</h5>
+    <p>
+        Begin an early trek crossing the high Sela Pass, which offers breathtaking views of the surrounding mountains and barren landscapes. Descend into a remote valley to reach Namduna Gaun, a traditional village with a beautiful monastery. Overnight stay in Namduna Gaun.
+    </p>
+</div>
+
+<!-- DAY 13 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 13: Trek from Namduna Gaun to Saldang (3,770m)</h5>
+    <p>
+        Descend gradually through dry landscapes and terraced fields to reach Saldang, one of the largest and most important villages in Upper Dolpo. The village reflects strong Tibetan culture and lifestyle. Explore monasteries and interact with locals. Overnight stay in Saldang.
+    </p>
+</div>
+
+<!-- DAY 14 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 14: Trek from Saldang to Yangze Gompa (4,960m)</h5>
+    <p>
+        Trek towards Yangze Gompa, an important spiritual site in the region. The trail passes through remote valleys and ancient paths used by traders. Visit the monastery and experience the peaceful spiritual environment. Overnight stay near Yangze Gompa.
+    </p>
+</div>
+
+<!-- DAY 15 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 15: Trek from Yangze Gompa to Sibu (4,000m)</h5>
+    <p>
+        Retrace part of the trail and then descend towards Sibu, a small settlement along the river. Enjoy the dramatic landscapes and quiet surroundings of this remote Himalayan region. Overnight stay in Sibu.
+    </p>
+</div>
+
+
+<!-- UPPER DOLPO TREK ITINERARY: DAYS 16-20 -->
+
+<!-- DAY 16 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 16: Trek from Sibu to Jeng La Phedi (4,480m)</h5>
+    <p>
+        Begin trekking along riverbanks and gradually ascend towards the base of Jeng La Pass. The trail passes through isolated landscapes with very few settlements. Enjoy the peaceful environment and prepare for the next day’s high pass crossing. Overnight stay at Jeng La Phedi.
+    </p>
+</div>
+
+<!-- DAY 17 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 17: Cross Jeng La Pass (5,110m) and Trek to Tokyu Gaun (4,200m)</h5>
+    <p>
+        Start early to cross Jeng La Pass, another challenging yet rewarding section of the trek. From the top, enjoy spectacular views of Dhaulagiri and surrounding peaks. Descend through rugged trails to reach Tokyu Gaun, a traditional village rich in culture. Overnight stay in Tokyu Gaun.
+    </p>
+</div>
+
+<!-- DAY 18 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 18: Trek from Tokyu Gaun to Dho Tarap (4,040m)</h5>
+    <p>
+        Trek through wide valleys and open landscapes to reach Dho Tarap, a beautiful high-altitude village surrounded by stone walls and fields. This village is known for its unique culture and Bon religion influence. Overnight stay in Dho Tarap.
+    </p>
+</div>
+
+<!-- DAY 19 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 19: Trek from Dho Tarap to Tarap Khola (3,500m)</h5>
+    <p>
+        Descend through narrow gorges and follow the Tarap Khola river. The trail becomes more dramatic with steep cliffs and winding paths. Enjoy the changing landscapes as you move towards lower altitude. Overnight stay near Tarap Khola.
+    </p>
+</div>
+
+<!-- DAY 20 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 20: Trek from Tarap Khola to Dunai (2,000m)</h5>
+    <p>
+        Continue descending along the river through forests and small villages. The air becomes warmer as you reach lower elevations. Arrive at Dunai, where you can relax after the long trekking journey. Overnight stay in Dunai.
+    </p>
+</div>
+
+
+<!-- UPPER DOLPO TREK ITINERARY: DAYS 21-24 -->
+
+<!-- DAY 21 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 21: Trek from Dunai to Juphal (2,500m)</h5>
+    <p>
+        Trek back along the familiar trail following the Bheri River. Pass through small villages, terraced fields, and forested areas. Reach Juphal, where the small airstrip is located. Overnight stay in Juphal.
+    </p>
+</div>
+
+<!-- DAY 22 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 22: Fly from Juphal to Nepalgunj (150m)</h5>
+    <p>
+        Take an early morning scenic flight from Juphal to Nepalgunj. After reaching the lowlands, enjoy a relaxed day and reflect on your incredible Upper Dolpo adventure. Overnight stay in Nepalgunj.
+    </p>
+</div>
+
+<!-- DAY 23 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 23: Fly from Nepalgunj to Kathmandu (1,400m)</h5>
+    <p>
+        Fly back to Kathmandu. Upon arrival, transfer to your hotel. You can spend the rest of the day shopping, relaxing, or exploring the city. Enjoy your final evening in Nepal. Overnight stay in Kathmandu.
+    </p>
+</div>
+
+<!-- DAY 24 -->
+
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 24: Final Departure</h5>
+    <p>
+        After breakfast, transfer to Tribhuvan International Airport for your final departure. Your unforgettable Upper Dolpo Trek journey comes to an end with wonderful memories of the Himalayas.
+    </p>
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <!-- INCLUSIONS SECTION START -->
+
+<section id="inclusions" class="inclusions-section py-5">
+    <div class="container">
+        <h2 class="mb-4 text-center">Package Inclusions</h2>
+
+    <!-- Airport Transfers -->
+    <div class="inclusion-row d-flex align-items-start mb-4">
+        <div class="inclusion-icon fs-2 me-3">✈️</div>
+        <div class="inclusion-details">
+            <h4>Airport Transfers</h4>
+            <ul>
+                <li>Airport pickup and drop-off at Kathmandu (Tribhuvan International Airport)</li>
+                <li>Private vehicle transfers between airport and hotel in Kathmandu</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Flights & Ground Transport -->
+    <div class="inclusion-row d-flex align-items-start mb-4">
+        <div class="inclusion-icon fs-2 me-3">🛩️</div>
+        <div class="inclusion-details">
+            <h4>Flights & Ground Transportation</h4>
+            <ul>
+                <li>Kathmandu – Nepalgunj – Juphal roundtrip flights</li>
+                <li>All ground transportation as per the trek itinerary</li>
+                <li>Local transfers to trailheads and back</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Accommodation -->
+    <div class="inclusion-row d-flex align-items-start mb-4">
+        <div class="inclusion-icon fs-2 me-3">🏨</div>
+        <div class="inclusion-details">
+            <h4>Accommodation</h4>
+            <ul>
+                <li>3 nights hotel stay in Kathmandu with breakfast</li>
+                <li>Teahouses, lodges, and camping in remote Upper Dolpo regions</li>
+                <li>Twin-sharing basis with best available facilities in high-altitude areas</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Meals -->
+    <div class="inclusion-row d-flex align-items-start mb-4">
+        <div class="inclusion-icon fs-2 me-3">🍽️</div>
+        <div class="inclusion-details">
+            <h4>Meals</h4>
+            <ul>
+                <li>Daily breakfast in Kathmandu</li>
+                <li>Full board meals (Breakfast, Lunch, Dinner) during trekking days</li>
+                <li>Freshly prepared meals in lodges and during camping in remote areas</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Guide & Porter -->
+    <div class="inclusion-row d-flex align-items-start mb-4">
+        <div class="inclusion-icon fs-2 me-3">🧭</div>
+        <div class="inclusion-details">
+            <h4>Guide & Porter</h4>
+            <ul>
+                <li>Experienced and licensed English-speaking Upper Dolpo trekking guide</li>
+                <li>Porter service (1 porter for every 2 trekkers)</li>
+                <li>All staff salary, insurance, food, and accommodation included</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Permits -->
+    <div class="inclusion-row d-flex align-items-start mb-4">
+        <div class="inclusion-icon fs-2 me-3">📜</div>
+        <div class="inclusion-details">
+            <h4>Permits</h4>
+            <ul>
+                <li>Upper Dolpo Restricted Area Permit</li>
+                <li>Shey Phoksundo National Park Entry Permit</li>
+                <li>All government taxes and service charges included</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Safety & Support -->
+    <div class="inclusion-row d-flex align-items-start mb-4">
+        <div class="inclusion-icon fs-2 me-3">🩺</div>
+        <div class="inclusion-details">
+            <h4>Safety & Support</h4>
+            <ul>
+                <li>Pre-trek briefing and orientation</li>
+                <li>Basic first aid kit carried by guide</li>
+                <li>24/7 support during the trek</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+</section>
+<!-- INCLUSIONS SECTION END -->
+
+  </main>
+
+
+
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-section py-4">
+    <div class="container">
+        <div class="row text-center text-md-start">
+
+            <!-- Navigation Links -->
+            <div class="col-md-4 mb-3">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-md-4 mb-3">
+                <h5>Contact</h5>
+                <p class="mb-1"><i class="bi bi-envelope-fill"></i> info@nepaltravels.com</p>
+                <p class="mb-1"><i class="bi bi-telephone-fill"></i> +977-9841708209, +977-9841255236</p>
+                <p class="mb-0">Saraswatinagar, Boudha-6, Kathmandu</p>
+            </div>
+
+            <!-- Social Media -->
+            <div class="col-md-4 mb-3">
+                <h5>Follow Us</h5>
+                <div class="d-flex justify-content-center justify-content-md-start gap-3">
+                    <a href="https://facebook.com" target="_blank" class="social-icon"><i class="bi bi-facebook"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://youtube.com" target="_blank" class="social-icon"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="text-center mt-2" style="font-size: 14px;">
+            &copy; 2023 Nepal Travels. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap Icons (for social icons) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+// ===============================
+// NAVBAR SCROLL EFFECT
+// ===============================
+window.addEventListener("scroll", function () {
+    const nav = document.querySelector(".navbar");
+
+    if (window.scrollY > 50) {
+        nav.classList.add("scrolled");
+    } else {
+        nav.classList.remove("scrolled");
+    }
+
+    revealOnScroll();
+});
+
+
+// ===============================
+// HERO ANIMATION
+// ===============================
+document.addEventListener("DOMContentLoaded", function () {
+
+const heroSections = document.querySelectorAll(
+    ".annapurna-section .container, " +
+    ".everest-basecamp-section .container, " +
+    ".ghorepani-section .container, " +
+    ".annapurna-discovery-section .container, " +
+    ".annapurna-circuit-section .container, " +
+    ".annapurna-half-circuit-section .container, " +
+    ".annapurna-luxury-section .container, " +
+    ".jomsom-muktinath-section .container, " +
+    ".mardi-himal-section .container, " +
+    ".kanchenjunga-section .container, " +
+    ".upper-dolpo-section .container", +
+    ".lower-dolpo-section .container"
+
+);
+
+    function showHero() {
+        heroSections.forEach(section => {
+            if (!section) return;
+
+            const windowHeight = window.innerHeight;
+            const elementTop = section.getBoundingClientRect().top;
+
+            if (elementTop < windowHeight - 100) {
+                section.classList.add("show");
+            }
+        });
+    }
+
+    window.addEventListener("scroll", showHero);
+    showHero();
+});
+
+
+// ===============================
+// TAB SYSTEM (Overview / Itinerary / Inclusions)
+// ===============================
+document.addEventListener("DOMContentLoaded", function () {
+
+    const tabs = document.querySelectorAll(".tab-link");
+const sections = document.querySelectorAll(".content-section, .itinerary-section, .inclusions-section");
+
+    if (tabs.length > 0) {
+
+        tabs.forEach(tab => {
+
+            tab.addEventListener("click", function () {
+
+                tabs.forEach(btn => btn.classList.remove("active"));
+                this.classList.add("active");
+
+                sections.forEach(sec => {
+                    sec.style.display = "none";
+                });
+
+                const target = document.getElementById(this.dataset.tab);
+                if (target) {
+                    target.style.display = "block";
+                }
+
+            });
+        });
+
+        sections.forEach((sec, index) => {
+            sec.style.display = index === 0 ? "block" : "none";
+        });
+    }
+
+});
+
+
+// ===============================
+// SCROLL REVEAL EFFECT
+// ===============================
+function revealOnScroll() {
+    const reveals = document.querySelectorAll(".reveal");
+
+    reveals.forEach(element => {
+
+        const windowHeight = window.innerHeight;
+        const elementTop = element.getBoundingClientRect().top;
+
+        if (elementTop < windowHeight - 80) {
+            element.classList.add("active");
+        }
+    });
+}
+
+document.addEventListener("DOMContentLoaded", revealOnScroll);
+
+</script>
+
+</body>
+</html>

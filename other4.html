@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Nepal Travel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="assets/css/annapurna_details_places.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="home.html">
+            <img src="assets/Images/logo.png" alt="Nepal Travel Logo" height="45">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+         <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+
+            <ul class="navbar-nav gap-4 text-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">HOME</a>
+                </li>
+
+                <!-- TREK DROPDOWN -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link d-flex align-items-center gap-1" href="#">
+                        TREK <span class="chevron"></span>
+                    </a>
+
+                    <ul class="dropdown-menu">
+
+                        <!-- Annapurna -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="annapurna.html">
+                                Annapurna Range <span class="submenu-arrow"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="anna1.html">Annapurna base camp trek</a></li>
+                                <li><a class="dropdown-item" href="gorepani.html">Ghorepani Poonhill Trek</a></li>
+                                <li><a class="dropdown-item" href="anna3.html">Annapurna Discovery Trek</a></li>
+                                <li><a class="dropdown-item" href="anna_circuit.html">Annapurna circuit trek</a></li>
+                                <li><a class="dropdown-item" href="anna_half_circuit.html">Annapurna half circuit trek</a></li>
+                                <li><a class="dropdown-item" href="anna-luxury.html">Annapurna luxury trek</a></li>
+                                <li><a class="dropdown-item" href="jomsom-muktinath.html">Jomsom Muktinath trek</a></li>
+                                <li><a class="dropdown-item" href="mardi-himal.html">Mardi Himal trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Everest -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="everest.html">
+                                Everest Range <span class="submenu-arrow"></span>
+                            </a>
+                           <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="everest1.html">Everest circuit & The Chola & Kalapattar</a></li>
+                                <li><a class="dropdown-item" href="everest2.html">Everest base camp trek</a></li>
+                                <li><a class="dropdown-item" href="everest3.html">Everest High Passes Trek</a></li>
+                                <li><a class="dropdown-item" href="everest4.html">Gokyo and the Renjola Trek</a></li>
+                                <li><a class="dropdown-item" href="everest5.html">Everest and Gokyo Ri Trek</a></li>
+                                <li><a class="dropdown-item" href="everest6.html">Everest trek</a></li>
+                                <li><a class="dropdown-item" href="everest7.html">Amadablam basecamp trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Langtang -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="langtang.html">
+                                Langtang Range <span class="submenu-arrow"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="langtang1.html">Tamang heritage trek</a></li>
+                                <li><a class="dropdown-item" href="langtang2.html">Langtang Valley Trek with Ganja la Pass</a></li>
+                                <li><a class="dropdown-item" href="langtang3.html">Langtang valley trek</a></li>
+                                <li><a class="dropdown-item" href="langtang4.html">Langtang, Gosainkunda and Helambu Trek</a></li>
+                                <li><a class="dropdown-item" href="langtang5.html">Helambu trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Other -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="others.html">
+                                Other <span class="submenu-arrow"></span>
+                            </a>
+                             <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="other1.html">Kanchanjunga trek</a></li>
+                                <li><a class="dropdown-item" href="other3.html">Upper Dolpo trek</a></li>
+                                <li><a class="dropdown-item" href="other2.html">Lower Dolpo trek</a></li>
+                                <li><a class="dropdown-item" href="other4.html">Tsum Valley trek</a></li>
+                                <li><a class="dropdown-item" href="other5.html">Narphu Valley trek</a></li>
+                                <li><a class="dropdown-item" href="other6.html">Manaslu trek</a></li>
+                                <li><a class="dropdown-item" href="other7.html">Upper Mustang trek</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </li>
+
+             <!-- TOUR DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        TOUR <span class="chevron"></span>
+    </a>
+
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Bardia Jungle Safari Tour</a></li>
+        <li><a class="dropdown-item" href="#">Buddhist Cultural Tour</a></li>
+        <li><a class="dropdown-item" href="#">Chitwan Jungle Safari Tour</a></li>
+        <li><a class="dropdown-item" href="#">Highlights of Kathmandu and Pokhara</a></li>
+        <li><a class="dropdown-item" href="#">Nepal's Golden Triangle Tour</a></li>
+    </ul>
+</li>
+
+               <!-- PACKAGES DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        PACKAGES <span class="chevron"></span>
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#popular-packages">Everest Base Camp Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Annapurna Circuit Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Pokhara Adventure & Lakes</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Chitwan Jungle Safari</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Lumbini Pilgrimage Tour</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Bandipur & Tanahun Hills</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Ilam Tea Gardens Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Kathmandu & Patan Durbar Squares</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Rara & Gosaikunda Lakes</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Upper Mustang Trek</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#travel-guides">TRAVEL GUIDE</a>
+                </li>
+
+               <!-- ABOUT DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        ABOUT <span class="chevron"></span>
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#about-us">About Us</a></li>
+        <li><a class="dropdown-item" href="#about-nepal">About Nepal</a></li>
+        <li><a class="dropdown-item" href="#terms-conditions">Terms & Conditions</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">CONTACT US</a>
+                </li>
+
+                <!-- LOGOUT -->
+<li class="nav-item">
+    <a class="nav-link text-white" href="index.html">LOGOUT</a>
+</li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- TSUM VALLEY TREK HERO SECTION -->
+<section class="tsum-valley-section d-flex align-items-center justify-content-center text-center">
+
+    <div class="tsum-valley-overlay"></div>
+
+    <div class="container position-relative text-white">
+        
+        <h1 class="display-4 fw-bold">
+            Tsum Valley Trek
+        </h1>
+
+        <p class="lead mt-3">
+            The Tsum Valley Trek is a hidden Himalayan gem located in the northern part of Gorkha district, Nepal. 
+            Known as the "Valley of Happiness," Tsum Valley is rich in ancient Tibetan Buddhist culture, untouched landscapes, 
+            and peaceful mountain villages.
+
+            This sacred valley was opened to trekkers only in 2008, which makes it one of the least crowded and well-preserved trekking regions in Nepal. 
+            The trail takes you through lush forests, deep gorges, suspension bridges, and traditional settlements like Chumling and Nile.
+
+            Trekkers can explore ancient monasteries such as Mu Gompa and Rachen Gompa, interact with local communities, 
+            and experience a unique lifestyle deeply influenced by Tibetan traditions.
+
+            Ideal for those seeking cultural immersion, spiritual peace, and off-the-beaten-path adventure, 
+            the Tsum Valley Trek offers a truly authentic Himalayan experience.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- BREADCRUMB BOX (TSUM VALLEY TREK) -->
+<div class="breadcrumb-box">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item">
+                    <a href="home.html" class="text-decoration-none">Home</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="others.html" class="text-decoration-none">Others Range</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    Tsum Valley Trek
+                </li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+<!-- TREK INFO BAR (TSUM VALLEY TREK) -->
+<section class="trek-info-bar">
+    <div class="container">
+        <div class="row align-items-center text-center text-md-start">
+
+            <div class="col-md-3">
+                <p class="small-title">Best Season</p>
+                <h5>MARCH TO MAY<br>SEPTEMBER TO NOVEMBER</h5>
+            </div>
+
+            <div class="col-md-2">
+                <h2>19</h2>
+                <p>Days</p>
+            </div>
+
+            <div class="col-md-3 text-md-center">
+                <a href="assets/pdf/tsum-valley-trek.pdf" 
+                   class="btn btn-outline-light" 
+                   target="_blank">
+                    DOWNLOAD PDF
+                </a>
+            </div>
+
+            <div class="col-md-3 text-md-end">
+                <a href="#" class="btn book-btn">BOOK NOW</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<br><br>
+
+<main class="container">
+        
+    <div class="tabs">
+
+        <button class="tab-link active" data-tab="overview">OVERVIEW</button>
+
+        <button class="tab-link" data-tab="itinerary">ITINERARY</button>
+
+        <button class="tab-link" data-tab="inclusions">INCLUSIONS</button>
+
+    </div>
+
+    <section id="overview" class="content-section">
+    <h2>Overview</h2>
+
+    <p>
+The Tsum Valley Trek is a peaceful and culturally rich trekking route located in the northern part of Gorkha district, Nepal. Often referred to as the "Hidden Valley," Tsum Valley offers a unique blend of natural beauty, ancient traditions, and spiritual serenity.
+
+Opened to trekkers only in 2008, this region remains less crowded and well-preserved compared to other popular trekking routes. The trail passes through lush forests, deep river gorges, suspension bridges, and traditional villages such as Chumling, Chhokangparo, and Nile.
+
+Tsum Valley is deeply influenced by Tibetan Buddhism. Along the journey, trekkers can visit sacred monasteries like Mu Gompa and Rachen Gompa, experience local culture, and witness a simple lifestyle that has remained unchanged for centuries.
+
+The trek offers stunning views of Ganesh Himal, Sringi Himal, and surrounding peaks. It is considered a moderate trek, suitable for those looking for a peaceful and off-the-beaten-path adventure.
+
+Overall, the Tsum Valley Trek provides a perfect combination of natural beauty, cultural immersion, and spiritual exploration, making it an unforgettable Himalayan experience.
+    </p>
+
+</section>
+
+
+<section id="itinerary" class="itinerary-section">
+    <h2>Itinerary</h2>
+
+<!-- TSUM VALLEY TREK ITINERARY: DAYS 1-6 -->
+
+<!-- DAY 1 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 1: Arrival in Kathmandu (1,400m)</h5>
+    <p>
+        Arrival at Tribhuvan International Airport, meet our representative and transfer to hotel. 
+        Trek briefing and preparation. Overnight stay in Kathmandu.
+    </p>
+</div>
+
+<!-- DAY 2 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 2: Drive from Kathmandu to Machha Khola (930m)</h5>
+    <p>
+        Scenic drive via Arughat and Soti Khola with views of hills, rivers, and villages. 
+        Overnight stay in Machha Khola.
+    </p>
+</div>
+
+<!-- DAY 3 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 3: Trek from Machha Khola to Jagat (1,340m)</h5>
+    <p>
+        Trek along Budhi Gandaki River, crossing suspension bridges and passing small settlements. 
+        Overnight stay in Jagat.
+    </p>
+</div>
+
+<!-- DAY 4 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 4: Trek from Jagat to Lokpa (2,240m)</h5>
+    <p>
+        Enter the restricted Tsum Valley region. Trek through forest trails and peaceful landscapes. 
+        Overnight stay in Lokpa.
+    </p>
+</div>
+
+<!-- DAY 5 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 5: Trek from Lokpa to Chumling (2,386m)</h5>
+    <p>
+        Descend and cross rivers before reaching Chumling village. Experience local culture and lifestyle. 
+        Overnight stay in Chumling.
+    </p>
+</div>
+
+<!-- DAY 6 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 6: Trek from Chumling to Chhokangparo (3,010m)</h5>
+    <p>
+        Trek through beautiful villages with stunning views of Ganesh Himal. 
+        Explore Chhokangparo village. Overnight stay.
+    </p>
+</div>
+
+
+<!-- TSUM VALLEY TREK ITINERARY: DAYS 7-13 -->
+
+<!-- DAY 7 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 7: Trek from Chhokangparo to Nile (3,361m)</h5>
+    <p>
+        Trek through Lamagaon and cross the Shiar Khola. Enjoy Tibetan-influenced culture and landscapes. 
+        Overnight stay in Nile.
+    </p>
+</div>
+
+<!-- DAY 8 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 8: Trek from Nile to Mu Gompa (3,700m)</h5>
+    <p>
+        Short trek to the highest settlement of Tsum Valley. Visit Mu Gompa monastery and explore surroundings. 
+        Overnight stay near Mu Gompa.
+    </p>
+</div>
+
+<!-- DAY 9 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 9: Exploration Day (Mu Gompa / Dhephu Doma)</h5>
+    <p>
+        Acclimatization day with short hikes to nearby monasteries and viewpoints. 
+        Experience peaceful Himalayan environment. Overnight stay.
+    </p>
+</div>
+
+<!-- DAY 10 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 10: Trek from Mu Gompa to Chhokangparo</h5>
+    <p>
+        Descend back through familiar trails and villages with scenic mountain views. 
+        Overnight stay in Chhokangparo.
+    </p>
+</div>
+
+<!-- DAY 11 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 11: Trek to Gumba Lungdang (3,200m)</h5>
+    <p>
+        Trek towards Gumba Lungdang monastery with gradual ascent and beautiful landscapes. 
+        Overnight stay at monastery.
+    </p>
+</div>
+
+<!-- DAY 12 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 12: Exploration Day (Ganesh Himal Base Area)</h5>
+    <p>
+        Short hike towards Ganesh Himal base area for stunning mountain views. 
+        Return and overnight stay at Gumba Lungdang.
+    </p>
+</div>
+
+<!-- DAY 13 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 13: Trek from Gumba Lungdang to Lokpa</h5>
+    <p>
+        Descend through forests and remote trails back towards Lokpa village. 
+        Overnight stay in Lokpa.
+    </p>
+</div>
+
+
+<!-- TSUM VALLEY TREK ITINERARY: DAYS 14-19 -->
+
+<!-- DAY 14 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 14: Trek from Lokpa to Jagat (1,340m)</h5>
+    <p>
+        Descend through forest trails and rejoin the main Manaslu route. 
+        Enjoy easier trails and village views. Overnight stay in Jagat.
+    </p>
+</div>
+
+<!-- DAY 15 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 15: Trek from Jagat to Machha Khola (930m)</h5>
+    <p>
+        Continue descending along the Budhi Gandaki River through villages and suspension bridges. 
+        Overnight stay in Machha Khola.
+    </p>
+</div>
+
+<!-- DAY 16 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 16: Trek from Machha Khola to Soti Khola (730m)</h5>
+    <p>
+        Final trekking day with gradual descent through forest trails and settlements. 
+        Overnight stay in Soti Khola.
+    </p>
+</div>
+
+<!-- DAY 17 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 17: Drive from Soti Khola to Kathmandu</h5>
+    <p>
+        Scenic drive back to Kathmandu via Arughat. Transfer to hotel and relax. 
+        Overnight stay in Kathmandu.
+    </p>
+</div>
+
+<!-- DAY 18 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 18: Free Day in Kathmandu</h5>
+    <p>
+        Leisure day for rest, shopping, or sightseeing around Kathmandu Valley. 
+        Optional cultural tours available. Overnight stay in Kathmandu.
+    </p>
+</div>
+
+<!-- DAY 19 -->
+<div class="itinerary-day mb-4">
+    <h5><i class="bi bi-geo-alt-fill text-warning"></i> DAY 19: Final Departure</h5>
+    <p>
+        Transfer to Tribhuvan International Airport for your final departure. 
+        End of your Tsum Valley Trek journey.
+    </p>
+</div>
+
+</section>
+
+
+
+
+
+
+
+ <!-- INCLUSIONS SECTION START -->
+
+<section id="inclusions" class="inclusions-section py-5">
+    <div class="container">
+        <h2 class="mb-4 text-center">Package Inclusions</h2>
+
+    <!-- Airport Transfers -->
+    <div class="inclusion-row d-flex align-items-start mb-4">
+        <div class="inclusion-icon fs-2 me-3">✈️</div>
+        <div class="inclusion-details">
+            <h4>Airport Transfers</h4>
+            <ul>
+                <li>Airport pickup and drop-off at Kathmandu (Tribhuvan International Airport)</li>
+                <li>Private vehicle transfers between airport and hotel in Kathmandu</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Flights & Ground Transport -->
+    <div class="inclusion-row d-flex align-items-start mb-4">
+        <div class="inclusion-icon fs-2 me-3">🛩️</div>
+        <div class="inclusion-details">
+            <h4>Ground Transportation</h4>
+            <ul>
+                <li>Kathmandu – Machha Khola – Kathmandu by private/shared vehicle</li>
+                <li>All ground transportation as per the trek itinerary</li>
+                <li>Local transfers to trailheads and back</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Accommodation -->
+    <div class="inclusion-row d-flex align-items-start mb-4">
+        <div class="inclusion-icon fs-2 me-3">🏨</div>
+        <div class="inclusion-details">
+            <h4>Accommodation</h4>
+            <ul>
+                <li>3 nights hotel stay in Kathmandu with breakfast</li>
+                <li>Teahouses and lodges during the Tsum Valley trek</li>
+                <li>Twin-sharing basis with best available facilities in remote villages</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Meals -->
+    <div class="inclusion-row d-flex align-items-start mb-4">
+        <div class="inclusion-icon fs-2 me-3">🍽️</div>
+        <div class="inclusion-details">
+            <h4>Meals</h4>
+            <ul>
+                <li>Daily breakfast in Kathmandu</li>
+                <li>Full board meals (Breakfast, Lunch, Dinner) during trekking days</li>
+                <li>Freshly prepared meals in teahouses along the trail</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Guide & Porter -->
+    <div class="inclusion-row d-flex align-items-start mb-4">
+        <div class="inclusion-icon fs-2 me-3">🧭</div>
+        <div class="inclusion-details">
+            <h4>Guide & Porter</h4>
+            <ul>
+                <li>Experienced and licensed English-speaking Tsum Valley trekking guide</li>
+                <li>Porter service (1 porter for every 2 trekkers)</li>
+                <li>All staff salary, insurance, food, and accommodation included</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Permits -->
+    <div class="inclusion-row d-flex align-items-start mb-4">
+        <div class="inclusion-icon fs-2 me-3">📜</div>
+        <div class="inclusion-details">
+            <h4>Permits</h4>
+            <ul>
+                <li>Tsum Valley Restricted Area Permit</li>
+                <li>Manaslu Conservation Area Permit (MCAP)</li>
+                <li>All government taxes and service charges included</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Safety & Support -->
+    <div class="inclusion-row d-flex align-items-start mb-4">
+        <div class="inclusion-icon fs-2 me-3">🩺</div>
+        <div class="inclusion-details">
+            <h4>Safety & Support</h4>
+            <ul>
+                <li>Pre-trek briefing and orientation</li>
+                <li>Basic first aid kit carried by guide</li>
+                <li>24/7 support during the trek</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+</section>
+<!-- INCLUSIONS SECTION END -->
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer-section py-4">
+    <div class="container">
+        <div class="row text-center text-md-start">
+
+            <!-- Navigation Links -->
+            <div class="col-md-4 mb-3">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-md-4 mb-3">
+                <h5>Contact</h5>
+                <p class="mb-1"><i class="bi bi-envelope-fill"></i> info@nepaltravels.com</p>
+                <p class="mb-1"><i class="bi bi-telephone-fill"></i> +977-9841708209, +977-9841255236</p>
+                <p class="mb-0">Saraswatinagar, Boudha-6, Kathmandu</p>
+            </div>
+
+            <!-- Social Media -->
+            <div class="col-md-4 mb-3">
+                <h5>Follow Us</h5>
+                <div class="d-flex justify-content-center justify-content-md-start gap-3">
+                    <a href="https://facebook.com" target="_blank" class="social-icon"><i class="bi bi-facebook"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://youtube.com" target="_blank" class="social-icon"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="text-center mt-2" style="font-size: 14px;">
+            &copy; 2023 Nepal Travels. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap Icons (for social icons) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+// ===============================
+// NAVBAR SCROLL EFFECT
+// ===============================
+window.addEventListener("scroll", function () {
+    const nav = document.querySelector(".navbar");
+
+    if (window.scrollY > 50) {
+        nav.classList.add("scrolled");
+    } else {
+        nav.classList.remove("scrolled");
+    }
+
+    revealOnScroll();
+});
+
+
+// ===============================
+// HERO ANIMATION
+// ===============================
+document.addEventListener("DOMContentLoaded", function () {
+
+const heroSections = document.querySelectorAll(
+    ".annapurna-section .container, " +
+    ".everest-basecamp-section .container, " +
+    ".ghorepani-section .container, " +
+    ".annapurna-discovery-section .container, " +
+    ".annapurna-circuit-section .container, " +
+    ".annapurna-half-circuit-section .container, " +
+    ".annapurna-luxury-section .container, " +
+    ".jomsom-muktinath-section .container, " +
+    ".mardi-himal-section .container, " +
+    ".kanchenjunga-section .container, " +
+    ".upper-dolpo-section .container, " +
+    ".lower-dolpo-section .container, " +
+    ".tsum-valley-section .container"
+);
+
+    function showHero() {
+        heroSections.forEach(section => {
+            if (!section) return;
+
+            const windowHeight = window.innerHeight;
+            const elementTop = section.getBoundingClientRect().top;
+
+            if (elementTop < windowHeight - 100) {
+                section.classList.add("show");
+            }
+        });
+    }
+
+    window.addEventListener("scroll", showHero);
+    showHero();
+});
+
+
+// ===============================
+// TAB SYSTEM (Overview / Itinerary / Inclusions)
+// ===============================
+document.addEventListener("DOMContentLoaded", function () {
+
+    const tabs = document.querySelectorAll(".tab-link");
+const sections = document.querySelectorAll(".content-section, .itinerary-section, .inclusions-section");
+
+    if (tabs.length > 0) {
+
+        tabs.forEach(tab => {
+
+            tab.addEventListener("click", function () {
+
+                tabs.forEach(btn => btn.classList.remove("active"));
+                this.classList.add("active");
+
+                sections.forEach(sec => {
+                    sec.style.display = "none";
+                });
+
+                const target = document.getElementById(this.dataset.tab);
+                if (target) {
+                    target.style.display = "block";
+                }
+
+            });
+        });
+
+        sections.forEach((sec, index) => {
+            sec.style.display = index === 0 ? "block" : "none";
+        });
+    }
+
+});
+
+
+// ===============================
+// SCROLL REVEAL EFFECT
+// ===============================
+function revealOnScroll() {
+    const reveals = document.querySelectorAll(".reveal");
+
+    reveals.forEach(element => {
+
+        const windowHeight = window.innerHeight;
+        const elementTop = element.getBoundingClientRect().top;
+
+        if (elementTop < windowHeight - 80) {
+            element.classList.add("active");
+        }
+    });
+}
+
+document.addEventListener("DOMContentLoaded", revealOnScroll);
+
+</script>
+
+</body>
+</html>

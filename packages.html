@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Langtang Range</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/home.css">
+        <link rel="stylesheet" href="assets/css/pacakages.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="home.html">
+            <img src="assets/Images/logo.png" alt="Nepal Travel Logo" height="45">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+         <div class="collapse navbar-collapse justify-content-end" id="navbarNav"></div>
+
+            <ul class="navbar-nav gap-4 text-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">HOME</a>
+                </li>
+
+                <!-- TREK DROPDOWN -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link d-flex align-items-center gap-1" href="#">
+                        TREK <span class="chevron"></span>
+                    </a>
+
+                    <ul class="dropdown-menu">
+
+                        <!-- Annapurna -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="annapurna.html">
+                                Annapurna Range <span class="submenu-arrow"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="anna1.html">Annapurna base camp trek</a></li>
+                                <li><a class="dropdown-item" href="gorepani.html">Ghorepani Poonhill Trek</a></li>
+                                <li><a class="dropdown-item" href="anna3.html">Annapurna Discovery Trek</a></li>
+                                <li><a class="dropdown-item" href="anna_circuit.html">Annapurna circuit trek</a></li>
+                                <li><a class="dropdown-item" href="anna_half_circuit.html">Annapurna half circuit trek</a></li>
+                                <li><a class="dropdown-item" href="anna-luxury.html">Annapurna luxury trek</a></li>
+                                <li><a class="dropdown-item" href="jomsom-muktinath.html">Jomsom Muktinath trek</a></li>
+                                <li><a class="dropdown-item" href="mardi-himal.html">Mardi Himal trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Everest -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="everest.html">
+                                Everest Range <span class="submenu-arrow"></span>
+                            </a>
+                           <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="everest1.html">Everest circuit & The Chola & Kalapattar</a></li>
+                                <li><a class="dropdown-item" href="everest2.html">Everest base camp trek</a></li>
+                                <li><a class="dropdown-item" href="everest3.html">Everest High Passes Trek</a></li>
+                                <li><a class="dropdown-item" href="everest4.html">Gokyo and the Renjola Trek</a></li>
+                                <li><a class="dropdown-item" href="everest5.html">Everest and Gokyo Ri Trek</a></li>
+                                <li><a class="dropdown-item" href="everest6.html">Everest trek</a></li>
+                                <li><a class="dropdown-item" href="everest7.html">Amadablam basecamp trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Langtang -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="langtang.html">
+                                Langtang Range <span class="submenu-arrow"></span>
+                            </a>
+                          <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="langtang1.html">Tamang heritage trek</a></li>
+                                <li><a class="dropdown-item" href="langtang2.html">Langtang Valley Trek with Ganja la Pass</a></li>
+                                <li><a class="dropdown-item" href="langtang3.html">Langtang valley trek</a></li>
+                                <li><a class="dropdown-item" href="langtang4.html">Langtang, Gosainkunda and Helambu Trek</a></li>
+                                <li><a class="dropdown-item" href="langtang5.html">Helambu trek</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Other -->
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item d-flex justify-content-between align-items-center" href="others.html">
+                                Other <span class="submenu-arrow"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="other1.html">Kanchanjunga trek</a></li>
+                                <li><a class="dropdown-item" href="other3.html">Upper Dolpo trek</a></li>
+                                <li><a class="dropdown-item" href="other2.html">Lower Dolpo trek</a></li>
+                                <li><a class="dropdown-item" href="other4.html">Tsum Valley trek</a></li>
+                                <li><a class="dropdown-item" href="other5.html">Narphu Valley trek</a></li>
+                                <li><a class="dropdown-item" href="other6.html">Manaslu trek</a></li>
+                                <li><a class="dropdown-item" href="other7.html">Upper Mustang trek</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </li>
+             <!-- TOUR DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        TOUR <span class="chevron"></span>
+    </a>
+
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Bardia Jungle Safari Tour</a></li>
+        <li><a class="dropdown-item" href="#">Buddhist Cultural Tour</a></li>
+        <li><a class="dropdown-item" href="#">Chitwan Jungle Safari Tour</a></li>
+        <li><a class="dropdown-item" href="#">Highlights of Kathmandu and Pokhara</a></li>
+        <li><a class="dropdown-item" href="#">Nepal's Golden Triangle Tour</a></li>
+    </ul>
+</li>
+
+               <!-- PACKAGES DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        PACKAGES <span class="chevron"></span>
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#popular-packages">Everest Base Camp Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Annapurna Circuit Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Pokhara Adventure & Lakes</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Chitwan Jungle Safari</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Lumbini Pilgrimage Tour</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Bandipur & Tanahun Hills</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Ilam Tea Gardens Trek</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Kathmandu & Patan Durbar Squares</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Rara & Gosaikunda Lakes</a></li>
+        <li><a class="dropdown-item" href="#popular-packages">Upper Mustang Trek</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#travel-guides">TRAVEL GUIDE</a>
+                </li>
+
+               <!-- ABOUT DROPDOWN -->
+<li class="nav-item dropdown">
+    <a class="nav-link d-flex align-items-center gap-1" href="#">
+        ABOUT <span class="chevron"></span>
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#about-us">About Us</a></li>
+        <li><a class="dropdown-item" href="#about-nepal">About Nepal</a></li>
+        <li><a class="dropdown-item" href="#terms-conditions">Terms & Conditions</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">CONTACT US</a>
+                </li>
+
+                <!-- LOGOUT -->
+<li class="nav-item">
+    <a class="nav-link text-white" href="index.html">LOGOUT</a>
+</li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-section text-center text-white d-flex align-items-center">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Explore Nepal’s Travels</h1>
+    <p class="lead mt-3">Mountains, Rivers, Culture, Adventure & Scenic Beauty Await</p>
+    <a href="#popular-packages" class="btn btn-success btn-lg mt-3">View Packages</a>
+  </div>
+</section>
+
+  <!-- Popular Packages -->
+   <br>
+   <br>
+   <br>
+  <section id="popular-packages" class="packages py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 animated-title">
+Nepal's Top 40+ Travel Destinations
+</h2>
+      
+      <div class="row g-4">
+       
+        <!-- Card template 1-->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/everest.avif" class="card-img-top" alt="Everest Base Camp">
+            <div class="card-body">
+              <h5 class="card-title">Solukhumbu – Everest Base Camp</h5>
+              <p class="card-text">Trek to the world's highest peak. Stunning Himalayan landscapes and Sherpa culture. Ideal for adventure seekers and photographers.</p>
+              <a href="package-details.html" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+       
+         <!-- Card 2 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/annapurna.jpg" class="card-img-top" alt="Annapurna Circuit">
+            <div class="card-body">
+              <h5 class="card-title">Kaski – Annapurna Circuit</h5>
+              <p class="card-text">Iconic trekking route offering panoramic mountain views, diverse ecosystems, and cultural villages along the way.</p>
+              <a href="package-details.html" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/pokhara.webp" class="card-img-top" alt="Pokhara">
+            <div class="card-body">
+              <h5 class="card-title">Pokhara – Lakes & Adventure</h5>
+              <p class="card-text">Boating in Phewa Lake, paragliding over the valley, and breathtaking sunset views of Annapurna range. Adventure and serenity combined.</p>
+              <a href="package-details.html" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/chitwan.jpeg" class="card-img-top" alt="Chitwan Safari">
+            <div class="card-body">
+              <h5 class="card-title">Chitwan – Jungle Safari</h5>
+              <p class="card-text">Experience wildlife safaris in Chitwan National Park, home to tigers, rhinos, elephants, and diverse bird species.</p>
+              <a href="package-details.html" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/lumbini.webp" class="card-img-top" alt="Lumbini">
+            <div class="card-body">
+              <h5 class="card-title">Rupandehi – Lumbini</h5>
+              <p class="card-text">Birthplace of Lord Buddha, UNESCO World Heritage Site. Peaceful monasteries and spiritual atmosphere attract pilgrims worldwide.</p>
+              <a href="package-details.html" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/bandipur.jpg" class="card-img-top" alt="Bandipur">
+            <div class="card-body">
+              <h5 class="card-title">Tanahun – Bandipur</h5>
+              <p class="card-text">Charming hilltop town with preserved Newari culture, panoramic mountain views, and peaceful streets perfect for relaxation.</p>
+              <a href="package-details.html" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/ilam.jpg" class="card-img-top" alt="Ilam Tea Gardens">
+            <div class="card-body">
+              <h5 class="card-title">Ilam – Tea Gardens</h5>
+              <p class="card-text">Rolling green tea plantations, misty hills, and serene atmosphere ideal for photography, relaxation, and nature walks.</p>
+              <a href="package-details.html" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/kathmandu.jpg" class="card-img-top" alt="Kathmandu">
+            <div class="card-body">
+              <h5 class="card-title">Kathmandu – Durbar Square</h5>
+              <p class="card-text">Capital city with rich history, temples, palaces, bustling markets, and a hub of culture and festivals.</p>
+              <a href="package-details.html" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 9 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/patan.webp" class="card-img-top" alt="Patan">
+            <div class="card-body">
+              <h5 class="card-title">Lalitpur – Patan Durbar Square</h5>
+              <p class="card-text">Famous for Newari architecture, artisan workshops, ancient temples, and vibrant cultural heritage.</p>
+              <a href="package-details.html" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 10 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/bhaktapur.webp" class="card-img-top" alt="Bhaktapur">
+            <div class="card-body">
+              <h5 class="card-title">Bhaktapur – Durbar Square</h5>
+              <p class="card-text">Ancient city with preserved architecture, pottery squares, medieval streets, and traditional festivals.</p>
+              <a href="package-details.html" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 11 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/rara.webp" class="card-img-top" alt="Rara Lake">
+            <div class="card-body">
+              <h5 class="card-title">Mugu – Rara Lake</h5>
+              <p class="card-text">Nepal’s largest lake surrounded by mountains, crystal clear water, serene environment, and perfect for nature lovers.</p>
+              <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 12 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/gosaikunda.jpg" class="card-img-top" alt="Gosaikunda">
+            <div class="card-body">
+              <h5 class="card-title">Rasuwa – Gosaikunda</h5>
+              <p class="card-text">Sacred alpine lake, popular trekking destination, surrounded by hills, snow, and Buddhist shrines.</p>
+              <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 13 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/halesi.jpeg" class="card-img-top" alt="Halesi Mahadev">
+            <div class="card-body">
+              <h5 class="card-title">Khotang – Halesi Mahadev</h5>
+              <p class="card-text">Famous religious temple and pilgrimage site set amidst beautiful hills and rivers.</p>
+              <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 14 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/janakpur.jpg" class="card-img-top" alt="Janakpur">
+            <div class="card-body">
+              <h5 class="card-title">Dhanusha – Janakpur</h5>
+              <p class="card-text">Cultural city with famous Janaki Temple, vibrant festivals, and historical significance.</p>
+              <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 15 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/dhulikhel.jpg" class="card-img-top" alt="Dhulikhel">
+            <div class="card-body">
+              <h5 class="card-title">Kavrepalanchok – Dhulikhel</h5>
+              <p class="card-text">Hills with panoramic Himalayan views, ideal for sunrise, resorts, and peaceful walks.</p>
+              <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 16 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/daman.jpg" class="card-img-top" alt="Daman">
+            <div class="card-body">
+              <h5 class="card-title">Makwanpur – Daman</h5>
+              <p class="card-text">Hill station known for sunrise views, forests, and peaceful resorts.</p>
+              <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 17 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/bhedetar.png" class="card-img-top" alt="Bhedetar">
+            <div class="card-body">
+              <h5 class="card-title">Dhankuta – Bhedetar</h5>
+              <p class="card-text">Hill station with panoramic views, cool climate, and ideal for trekking and relaxation.</p>
+              <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 18 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/poonhill.jpg" class="card-img-top" alt="Poon Hill">
+            <div class="card-body">
+              <h5 class="card-title">Ghorepani – Poon Hill</h5>
+              <p class="card-text">Famous sunrise viewpoint in Annapurna region with panoramic Himalayan views.</p>
+              <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 19 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/langtang.jpg" class="card-img-top" alt="Langtang Valley">
+            <div class="card-body">
+              <h5 class="card-title">Langtang – Langtang Valley</h5>
+              <p class="card-text">Trekking paradise with glaciers, rivers, and remote villages rich in culture and natural beauty.</p>
+              <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 20 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/khaptad.png" class="card-img-top" alt="Khaptad National Park">
+            <div class="card-body">
+              <h5 class="card-title">Sudurpashchim – Khaptad</h5>
+              <p class="card-text">National park with lush meadows, forests, and spiritual sites, ideal for trekking and meditation.</p>
+              <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 21 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/shivapuri.jpeg" class="card-img-top" alt="Shivapuri National Park">
+            <div class="card-body">
+              <h5 class="card-title">Shivapuri – National Park</h5>
+              <p class="card-text">Hiking and wildlife near Kathmandu. Offers panoramic views, monasteries, and nature trails.</p>
+              <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 22 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/barun.jpeg" class="card-img-top" alt="Barun Valley">
+            <div class="card-body">
+              <h5 class="card-title">Barun Valley – Makalu</h5>
+              <p class="card-text">Remote trekking valley with natural beauty, waterfalls, alpine forest, and wildlife.</p>
+              <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 23 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/tansen.webp" class="card-img-top" alt="Tansen">
+            <div class="card-body">
+              <h5 class="card-title">Palpa – Tansen</h5>
+              <p class="card-text">Historic hill town with Newari culture, arts, crafts, and scenic mountain views.</p>
+              <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- CARD 24 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/barhabise.jpg" class="card-img-top" alt="Barhabise">
+            <div class="card-body">
+              <h5 class="card-title">Sindhupalchok – Barhabise</h5>
+              <p class="card-text">Gateway town to Langtang trekking with rivers, hills, and cultural villages nearby.</p>
+              <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 25 -->
+        <div class="col-md-4">
+          <div class="card shadow">
+            <img src="assets/images/kusma.jpg" class="card-img-top" alt="Kusma">
+            <div class="card-body">
+              <h5 class="card-title">Parbat – Kusma</h5>
+              <p class="card-text">Hill town famous for suspension bridge, river gorge, and scenic sunset views.</p>
+              <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+            </div>
+          </div>
+        </div>
+
+       <!-- CARD 26 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/dharan.jpg" class="card-img-top" alt="Dharan">
+    <div class="card-body">
+      <h5 class="card-title">Sunsari – Dharan</h5>
+      <p class="card-text">Hill city famous for temples, viewpoints, parks, cultural diversity, and nearby tea gardens.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- CARD 27 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/laliguras.webp" class="card-img-top" alt="Laliguras Trek">
+    <div class="card-body">
+      <h5 class="card-title">Ilam – Laliguras Trek</h5>
+      <p class="card-text">Walk through rhododendron forests, tea gardens, and serene hills with scenic views.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- CARD 28 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/karnali.jpg" class="card-img-top" alt="Karnali Bridge">
+    <div class="card-body">
+      <h5 class="card-title">Karnali Bridge Chisapani</h5>
+      <p class="card-text">Famous bridge in Sudurpashchim, scenic views, and river surroundings.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 29 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/pathivara.webp" class="card-img-top" alt="Taplejung">
+    <div class="card-body">
+      <h5 class="card-title">Taplejung – Pathibhara Trek</h5>
+      <p class="card-text">Trekking route to Pathibhara Temple with panoramic mountain views and spiritual atmosphere.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 30 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/phoksundo.jpg" class="card-img-top" alt="Dolpa">
+    <div class="card-body">
+      <h5 class="card-title">Dolpa – Shey Phoksundo Lake</h5>
+      <p class="card-text">Remote Himalayan district with pristine lakes, high mountains, and Tibetan influenced culture.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 31 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/upper_mustang.webp" class="card-img-top" alt="Upper Mustang">
+    <div class="card-body">
+      <h5 class="card-title">Upper Mustang – Trekking & Culture</h5>
+      <p class="card-text">Desert landscapes, ancient Tibetan villages, monasteries, and panoramic mountain views.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- CARD 32 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/panchthar_maipokhari.jpg" class="card-img-top" alt="Mai Pokhari">
+    <div class="card-body">
+      <h5 class="card-title">Panchthar – Mai Pokhari</h5>
+      <p class="card-text">Sacred pond surrounded by lush hills and rhododendron forests, ideal for trekking and nature lovers.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 33 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/terathum_tmj.jpg" class="card-img-top" alt="TMJ Trek">
+    <div class="card-body">
+      <h5 class="card-title">Terhathum – Tinjure-Milke-Jaljale (TMJ)</h5>
+      <p class="card-text">Panoramic rhododendron trail offering spectacular sunrise views and vibrant flora.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 34 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/kailali_shuklaphanta.jpg" class="card-img-top" alt="Shuklaphanta National Park">
+    <div class="card-body">
+      <h5 class="card-title">Kailali – Shuklaphanta National Park</h5>
+      <p class="card-text">Wildlife sanctuary with elephants, rhinos, swamp deer, and rich biodiversity in the Terai plains.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 35 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/panchthar_tumlingtar.jpg" class="card-img-top" alt="Tumlingtar">
+    <div class="card-body">
+      <h5 class="card-title">Panchthar – Tumlingtar</h5>
+      <p class="card-text">Gateway town to Eastern hills with scenic landscapes, rivers, and hill trekking trails.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 36 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/barahakshetra.jpg" class="card-img-top" alt="Barahakshetra">
+    <div class="card-body">
+      <h5 class="card-title">Barahakshetra – Kosi</h5>
+      <p class="card-text">Holy site near Kosi river with temples, religious significance, and serene nature surroundings.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 37 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/ramkot.jpg" class="card-img-top" alt="Ramkot">
+    <div class="card-body">
+      <h5 class="card-title">Ramkot – Pokhara</h5>
+      <p class="card-text">Peaceful hilltop near Begnas Lake with temples, scenic lake views, and sunset viewpoints.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 38 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/syangja.jpg" class="card-img-top" alt="Syangja">
+    <div class="card-body">
+      <h5 class="card-title">Syangja – Kali Gandaki Valley</h5>
+      <p class="card-text">Hilly district with rivers, traditional villages, and access to trekking trails in Annapurna region.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 39 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/makwanpur.jpg" class="card-img-top" alt="Makwanpur">
+    <div class="card-body">
+      <h5 class="card-title">Makwanpur – Fortress & Hills</h5>
+      <p class="card-text">Historic fort with panoramic views, hill landscapes, and local culture experience.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 40 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/sankhuwasabha2.jpg" class="card-img-top" alt="Sankhuwasabha Makalu">
+    <div class="card-body">
+      <h5 class="card-title">Sankhuwasabha – Makalu Region</h5>
+      <p class="card-text">Himalayan trekking region with Makalu views, traditional villages, and riverside landscapes.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 41 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/dolakha.jpg" class="card-img-top" alt="Dolakha">
+    <div class="card-body">
+      <h5 class="card-title">Dolakha – Bhimeshwar</h5>
+      <p class="card-text">Historic district with ancient temples, rivers, and trekking paths in central Nepal.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 42 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/lamjung3.jpg" class="card-img-top" alt="Lamjung">
+    <div class="card-body">
+      <h5 class="card-title">Lamjung – Rainy Hills</h5>
+      <p class="card-text">Serene hills, trekking trails, river valleys, and panoramic views of Annapurna and surrounding mountains.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- CARD 43 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/nuwakot2.jpg" class="card-img-top" alt="Nuwakot">
+    <div class="card-body">
+      <h5 class="card-title">Nuwakot – Historic Durbar</h5>
+      <p class="card-text">Historic fort town with panoramic views, temples, and local cultural experiences.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- CARD 44 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/chandragiri.jpg" class="card-img-top" alt="Chandragiri Hills">
+    <div class="card-body">
+      <h5 class="card-title">Chandragiri Hills</h5>
+      <p class="card-text">Hill station near Kathmandu with cable car, panoramic Himalayan views, and recreational parks.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 45 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/tilicho.jpg" class="card-img-top" alt="Tilicho Lake">
+    <div class="card-body">
+      <h5 class="card-title">Manang – Tilicho Lake</h5>
+      <p class="card-text">High-altitude lake, scenic trekking destination with surrounding mountains and glaciers.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 46 -->
+<div class="col-md-4">
+  <div class="card shadow">
+    <img src="assets/images/bajhang.jpg" class="card-img-top" alt="Bajhang">
+    <div class="card-body">
+      <h5 class="card-title">Bajhang – Saipal Himal</h5>
+      <p class="card-text">Remote far-western district with majestic mountains, glaciers, and untouched natural landscapes.</p>
+      <a href="#" class="btn btn-success" style="background: linear-gradient(to right, #3CB371, #2E8B57);">View Details</a>
+    </div>
+  </div>
+</div>
+
+
+      </div>
+    </div>
+  </section>
+
+ <!-- FOOTER -->
+<footer class="footer-section py-4">
+    <div class="container">
+        <div class="row text-center text-md-start">
+
+            <!-- Navigation Links -->
+            <div class="col-md-4 mb-3">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-md-4 mb-3">
+                <h5>Contact</h5>
+                <p class="mb-1"><i class="bi bi-envelope-fill"></i> info@nepaltravels.com</p>
+                <p class="mb-1"><i class="bi bi-telephone-fill"></i> +977-9841708209, +977-9841255236</p>
+                <p class="mb-0">Saraswatinagar, Boudha-6, Kathmandu</p>
+            </div>
+
+            <!-- Social Media -->
+            <div class="col-md-4 mb-3">
+                <h5>Follow Us</h5>
+                <div class="d-flex justify-content-center justify-content-md-start gap-3">
+                    <a href="https://facebook.com" target="_blank" class="social-icon"><i class="bi bi-facebook"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://youtube.com" target="_blank" class="social-icon"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="text-center mt-2" style="font-size: 14px;">
+            &copy; 2023 Nepal Travels. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap Icons (for social icons) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+    window.addEventListener("scroll", function() {
+        let nav = document.querySelector(".navbar");
+        if (window.scrollY > 50) { nav.classList.add("scrolled"); } 
+        else { nav.classList.remove("scrolled"); }
+        reveal();
+    });
+
+    function reveal() {
+        var reveals = document.querySelectorAll(".reveal");
+        for (var i = 0; i < reveals.length; i++) {
+            var windowHeight = window.innerHeight;
+            var elementTop = reveals[i].getBoundingClientRect().top;
+            if (elementTop < windowHeight - 100) {
+                reveals[i].classList.add("active");
+            }
+        }
+    }
+    document.addEventListener("DOMContentLoaded", reveal);
+</script>
+
+</body>
+</html>
